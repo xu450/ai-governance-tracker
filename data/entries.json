@@ -1,5 +1,2673 @@
 [
   {
+    "id": "news-a112362176a2",
+    "title": "Scott Wiener says elected officials, not corporations, should decide AI rules - Cryptonews.net",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JTm5GSW5HN3Z6eVNzSTVodTFtSS1HTHU2blhDVWpOYnhhT1JsNk5JSTRkOE81RVFlcm1OSFlvVzVxOV9OX0dnREoyblFfbHFhZ2lHZVNn?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-04",
+    "date_last_action": "2026-12-04",
+    "last_action_summary": "",
+    "summary": "Scott Wiener says elected officials, not corporations, should decide AI rules  Cryptonews.net",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-13c9b7f36004",
+    "title": "Scoping review identifies governance gaps for generative AI in health professions education - Bioengineer.org",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTE1qd1pOYWNJSktjX1JHUFpYYjN3SU95UEYwMW94Z1pRWF9WS1JoWVAwR0dSYkhLZ1pvYW52WHBIdTFqYU1DZHA1SUtrZEZJSVNZamJLS3BYRmhhT0hBUlRjVHdXSld5U0lkajVERHpVLXdDY19vYWRIdE1RTUJpa1EwSzVESGRpUEtveDBDTFJpWW9QaGFKRmhSM1NiaFBtMW5nMjR4ZTdaUVlhbnNRQkl2SzlUZms?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Healthcare",
+      "Education"
+    ],
+    "date_introduced": "2026-12-04",
+    "date_last_action": "2026-12-04",
+    "last_action_summary": "",
+    "summary": "Scoping review identifies governance gaps for generative AI in health professions education  Bioengineer.org",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-b09643f0d8aa",
+    "title": "Would a special session speed up AI guardrails legislation in California? - Sacramento Bee",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTERpc0hZRm1qWGIyWDdCaVA1eF9fY25ad1ZQdUJMLW5peEw2ZjJVNWNxQ0ducFhLaHhVZ1NONXpocEphY1hJd2JpbHpqTGpkNk9MN2gzcVdHZkVRMHZvUmtaOHRGTGsyTFN3STVFQXRqcGhJemRZVVdVd292SUNSOWdMVHpfbkI2OGZF0gGLAUFVX3lxTFBZMDhsQ3c5U2JBbFpteHZUZXRTTXc3ZkhOall0QUF0ZHhja2ljSnFhaFhtWnFBSlR3bzd0UHQwQnFsd0N5R25kbEN4Q1VaQXZaZVlHeURwdDhvNE9ibUdVazczSk5KVTlaSkNCM3lzMFA4MGlKcF9GTzVhQl9EVkJGRFV3SnFud3FuY2M?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-03",
+    "date_last_action": "2026-12-03",
+    "last_action_summary": "",
+    "summary": "Would a special session speed up AI guardrails legislation in California?  Sacramento Bee",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-37262edc5e44",
+    "title": "Panelists Debate Federal Preemption as States Take Lead on AI Regulation - Broadband Breakfast",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPel9JeVNLSEFiZVhtdHg0NGF5d0RHdUVacjVXRnJpMVdCY29IaWNLaFN3eHVRam13VnVDWVdXT3BmX0JveGFySzkzM2c5Mm9BUzV2eGEyRGZ4dlpWRkJqdXh4SlZQOVJ2U25zem94bGFZT0lpUkNpcHZKMXlaZWx5Q05BY3lVVU5RdUJBYWoyWUhoSjV1WDM4eVAtcVdZNjRaM3BjVXBjNA?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-03",
+    "date_last_action": "2026-12-03",
+    "last_action_summary": "",
+    "summary": "Panelists Debate Federal Preemption as States Take Lead on AI Regulation  Broadband Breakfast",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-35799dd67a0a",
+    "title": "House Lawmakers Clash Over AI Regulation Amid Cyberattack Threats - Legis1",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtaVVma19oQldCQndxSVk0QkN5bURCLWdTT3ZJUElKWHFsakNFQXVDRW14cTdRbjlkWl9tZlVEOC1sZl96SDl3UXUzdnREMDllMzNpR0FJT2w4WHdvOTBCTDJkTXkwX1NuU0RyempoR2NFNlo0OTEtZmpMdw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-03",
+    "date_last_action": "2026-12-03",
+    "last_action_summary": "",
+    "summary": "House Lawmakers Clash Over AI Regulation Amid Cyberattack Threats  Legis1",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-e8153ec2c096",
+    "title": "Washington Post. . Sen. Bernie Sanders (I-VT) spoke on the Senate floor on Dec. 2, warning that artificial intelligence was a “national emergency” and calling on Congress to pass legislation that pauses advanced AI and bans superintelligence. - Facebook",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRmlzWWhmVzdlRzl6eVpOT0JDQWZiOFJMdnIzUlhWWHpncHM4NjRjZXpLTFdSYmtSTmJuNVQ4cGlhelpzRmhUSG01VWJKdHFodFNQU1JNMFZDS0VkWjNIZk1TZ3l5MFdqVThlbEJWUkdDa1BNQ0N2Q2JjR0xJTksyekhZd3hONEVxNXZ4Mm9DYWJUTkM4U0dFOWVuTVNZYWVfRU9qX3pZeUNNSE52U1ZVUGJ5Ni1nalFQTzM3S0NxQnR2SmtlOVdSclJtX25BWjc3MFZEamwtQXEzUzFsR1E?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-03",
+    "date_last_action": "2026-12-03",
+    "last_action_summary": "",
+    "summary": "Washington Post. . Sen. Bernie Sanders (I-VT) spoke on the Senate floor on Dec. 2, warning that artificial intelligence was a “national emergency” and calling on Congress to pass legislation that pauses advanced AI and bans superintelligence.  Facebook",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-433df6bc928b",
+    "title": "Boutique asset managers are worried about cyber risks as AI models improve - Pensions & Investments",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1o3TlIxLTZSeHB5b1UzTE4xQ2RYYWVtZEdIM29mVGM1MVVGaHk1dkdnWm1aNG5TSGo1VVhRSGNzUVFyWGFnMkZzUkY3bmhYX3Y3WGstSmF3aG13dVlSa3pleUVLakV5cTJHWDNiRHdkLUNTYy1xR1BFNjBmSDR3c3U2SVJCdmRBeVpjeGdtbm1GSWUxNFhLTXV0M3c0ejlTNTBRRExuV25wZw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-03",
+    "date_last_action": "2026-12-03",
+    "last_action_summary": "",
+    "summary": "Boutique asset managers are worried about cyber risks as AI models improve  Pensions & Investments",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-59de124ee208",
+    "title": "Senior Australian public servants navigate generative AI governance through public service values - Bioengineer.org",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdDZvSW0wSG13QWc5WjdEV1hhRDRXMVV5Qzh2VXZpaU5YLXViZnlObTVqY3FxQ1dmWHRYcnpZdjhsTUFndVUzVWRlcDhnZEkzbGFEWnBlR1RpcTJrZGNST0Q5SUpNNHAyV1RCVjdKSlotYmZvT1REM2s3ME1idU5DYWhuUEVydDFmc1ZvSmxxbGFzMThXUnBPNGVpdDFsN2dZOE1NOGhkX2w3RndITHpvcnFDQ29RVmVTOTQ3ZTZLTQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-03",
+    "date_last_action": "2026-12-03",
+    "last_action_summary": "",
+    "summary": "Senior Australian public servants navigate generative AI governance through public service values  Bioengineer.org",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-13d1e5bfc641",
+    "title": "New York Attorney General Creates Dedicated AI Enforcement Unit - JD Supra",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaHJqRFliTS1HQlNsUlFjN0h2SzdvWFAta1VxRlVNOWc5WXdtOWF3MnA0QXBLckgxbnpGX1Zpdlp0cnBxM291MmtSZUtuTjhZM2hNbHEycGY1eDEyQ0FXZTNoUDB0aVl4a0NOOFI3bjVsVmVHNWZCaHpYbTRtbnJac3JR?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-03",
+    "date_last_action": "2026-12-03",
+    "last_action_summary": "",
+    "summary": "New York Attorney General Creates Dedicated AI Enforcement Unit  JD Supra",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-2356c12eafad",
+    "title": "Answering the call for AI oversight - Brookings",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRNjNnTG96WGZ6Sm0zOTl5YndKd29FX2hMRDdJTjJRRFU2cmU2cVk5TkprTUpTVEZmN3JXdDU1WmFUbWZHUzdlS29Qel84OXZqLUtONXpJejN5NXdxNGpPOEZZTU8tNXVESXd4ay0zMzZUNzlPM1UwaUxPbw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-03",
+    "date_last_action": "2026-12-03",
+    "last_action_summary": "",
+    "summary": "Answering the call for AI oversight  Brookings",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-838dbf4da991",
+    "title": "AI Safety Has a Lot to Learn From Aviation - IEEE Spectrum",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Jem9xdjFtNXQzOXdrdGhIZGVhQ0RQUEo5MFNfSjU4cnVCQzVIWlNJWExXSko3ZF9JSVZQZ05lYmIyNmxaWkdYdXp1UndLZnU2QnR4WmVqLUpDZUpSMkxSYjdn?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Transportation"
+    ],
+    "date_introduced": "2026-12-03",
+    "date_last_action": "2026-12-03",
+    "last_action_summary": "",
+    "summary": "AI Safety Has a Lot to Learn From Aviation  IEEE Spectrum",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-10f123d2661d",
+    "title": "The real reasons AI companies are claiming they are going to kill us all - New York Post",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWFQ2UFBVeDdVdmlRMmt3N3J4bmJ6c214M0M1aUFEa3prOGR1dU5McVB3ZXV6SV9fVVFTcmMwa1ZJMU9MMmNKYzdJaUN1UDFqWGZBNWZfdXdGanhQZkl2a1ZMbUZ1SThuXzZGRGllTmVrNVQySkk1MnhMeFJGdUlaZlBacmVWLTBHUGE5MVo3cVBQcTRaYWJKZGU3dFpEZkp1bm5mVk1RdGlxZE9h?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-03",
+    "date_last_action": "2026-12-03",
+    "last_action_summary": "",
+    "summary": "The real reasons AI companies are claiming they are going to kill us all  New York Post",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-c88ab92c8d99",
+    "title": "EU bans non-consensual AI nudes, but major nudifier sites remain online - Cybernews",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hMTNjREpqOVAxWGw3czJ6MDZEdE1GSmRQY0p4VXBGbjhwUVlSS1E1RHRqRG81T0pvbjJmbW9sT19EYXotbDhONzZYcG40QmVQVS1acXEwN01rbFhDUVA4RVhUT29qM1UwU2c?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-03",
+    "date_last_action": "2026-12-03",
+    "last_action_summary": "",
+    "summary": "EU bans non-consensual AI nudes, but major nudifier sites remain online  Cybernews",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-b503972fcdc9",
+    "title": "What the AI Act actually adds to clinical AI - healthcare-in-europe.com",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYWMwVVBIRWZ6NkI4SVRudjRicVNmQkNkZHRkOU8tb3BadjJWWEJtQXR1SnF0MjVueXIwSTRkN1pDVU8xRHRfSmlpVzJNek1fb3hUNk41MDl0dERxWWdZMzZqaWhxZHFlYmg3WlRqdnFrcVFLSGtDWDk1LWVyVmZ0VFhoN1BhMHYwLXJOZTVEY196cVQ2?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Healthcare"
+    ],
+    "date_introduced": "2026-12-03",
+    "date_last_action": "2026-12-03",
+    "last_action_summary": "",
+    "summary": "What the AI Act actually adds to clinical AI  healthcare-in-europe.com",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-f1c82dac7b84",
+    "title": "Notes from the IAPP Europe: New digital initiatives, AI litigation and developments in cyber - IAPP",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbXZDcFV1OVY1YzBqVUN2VjdHdWNfZV9JeEVxYzNyWElSY0d1U0hMdlZXVGZqMXBYTFRCZkJlcVpIZWl3MmVZdEw4TkxTVS1tbG9vZ3BNNEs0NUNBZEgzT2NrWGhWajlIX1cwRDVDekg0LWR1NGRMX0ZRdEQ0dzRFYlhKT3F0SXJ2Ynkyc2Zkb0w4WmtkOWRvbUJVME1va1FVc2dkcXlJbVBTUXd2Wmt4SFhnRWc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-03",
+    "date_last_action": "2026-12-03",
+    "last_action_summary": "",
+    "summary": "Notes from the IAPP Europe: New digital initiatives, AI litigation and developments in cyber  IAPP",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-28ce78d95aa4",
+    "title": "EU Ban on AI Nudification Apps Takes Effect With Fines Up to €35 Million - Technology Org",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUDhJMno2eThMMDdseEVlRXltUU1Ka2pJUG55a0JBajVlVklidXYteDY0aWY0Yk5VVDAtdTRYR3Bjc083c2lpZFNjRXFUOXp0eHpWX0J6dWxkRW9XcmJIQVlVZHFHMms4RjVYbUR6WkRObVUzcGpjcnZyZ0ZvdmV0eEFMNnVlX0ZmSlZuSnRkZGcyTWhLZlJtZC0zR2dKM1k?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-03",
+    "date_last_action": "2026-12-03",
+    "last_action_summary": "",
+    "summary": "EU Ban on AI Nudification Apps Takes Effect With Fines Up to €35 Million  Technology Org",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-0a6636b622be",
+    "title": "The EU's new AI ban targets the software behind nonconsensual deepfake nudes—not just the platforms hosting them - Latin Times",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83VkxGZ3ItdzBpSWp4ZVJzb094aEh4YnRqVGRZZi05QWQ5bkJ3elhmWGNFMkZoTVlPLU9HaDQ2LTdKRzJOZVBLM1kydXkyVjJOX3dCdWgxN0VPSnZNTmdiOVNJRGhsdzRUZ2J2SXp3dklZOFBveGlmZFMwUQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-03",
+    "date_last_action": "2026-12-03",
+    "last_action_summary": "",
+    "summary": "The EU's new AI ban targets the software behind nonconsensual deepfake nudes—not just the platforms hosting them  Latin Times",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-4e03535b2446",
+    "title": "Clinical AI under the EU AI Act: routes and deadlines - NeoTeo",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRVNfZG1yY0FKUkhPTGRXY0h5U2doUVVxWVU4QWxXeUZ5eVRqcTN2YmZveDhhSWQxQ0xqNVh0a2RPUDctYWZiVGVrbGFHU2dsTWRLMjA0bkRKbnB6QTBpYndteE5OZGtGLUYyazlfYTNZcnhwTUlFSEYwSWxzRnJOZQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Healthcare"
+    ],
+    "date_introduced": "2026-12-03",
+    "date_last_action": "2026-12-03",
+    "last_action_summary": "",
+    "summary": "Clinical AI under the EU AI Act: routes and deadlines  NeoTeo",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-404c5097f493",
+    "title": "With Becerra in the wings, Newsom moves to speed up new AI safety rules - CalMatters",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdm1iSVNhREgza1hNbDVHSnBGUlNBWmJ6SHVaZTZadTlTS3NUOW45OXY5Ylo0cmlnMVZPRDdUN09aY3hGX0hTampQeXBmaXV4RUdZeXBrU29MQWV2N0ZycllEMW1hdDE1RURBLWNkcEV6ckJYV1ViZmFPWVhLX3FnZmNPUXRNNnFqbTRZQ1pfa0NjcDdVak40SjdTeFVFRUFPcTFDLXJRT1Jzd3NKRk1zVkR5bmw1dw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "With Becerra in the wings, Newsom moves to speed up new AI safety rules  CalMatters",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-2cc6d6ede2fa",
+    "title": "Louisiana Should Not Import Other States’ AI Mistakes - Pelican Institute",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUWdDMXNiUFNvb0h0QWdtck45ZENTMkFCUVRiV0ZiTzVyT2hpZ1FHcU1kWldVUEs1U3poYXo2ZHVJN3NFeTRsLWVJZ1NYd2d3NjVFbk1KTGR6VG1FQ21INjFoQnRTbkI2OFJNWTVWQ0JGRVF4aXJYc0tZeGhSbndYMEpVQVBEcTI0ZTI2ZWpWRVNQRzhzZHV0a3ZhMFd2YzY4QlhJ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "Louisiana Should Not Import Other States’ AI Mistakes  Pelican Institute",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-b2db2147e9a6",
+    "title": "Newsom plans executive order to fast-track AI safety laws — before they pass - Jefferson Public Radio",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNlVWUmFZS1RlcmtyQTh3U3dPM0dBNDF0WFB4RWRaZVNRMWUtR0lpMXc4RnZtSTBzeThPX2VHSExkNUxOUzhpTmF4RE5XRUNtRllLVU45Z2hZZ19SWlBmRTNzSkl0MlF6ZWRFczFOYThnd3JaTFpnc3FSbmxkS0lWSWd3c0NURFBTeUozdXFZckFYTlhYSUYyMXp0QmktX2dYaWVmV2UzSGhuamtXcElhM3lMMmhKRDRtcHp3RGpCaDhnZkdV?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "Newsom plans executive order to fast-track AI safety laws — before they pass  Jefferson Public Radio",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-63e00bad1daf",
+    "title": "Italy’s New AI Framework: Liability, Litigation and Enforcement - Watson Farley & Williams",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX2J0TzFJcFlfcFI1UENKeTlMUWZRcUZHNFFrbndLd09NcUQ4amFQZHBBalRKV2VSbVVBa1FhbFJ4LURnbnVHR21zUGNzYzlrYmxycERjejZPRFlEVGthemFxTklORE55SkhGcW02WHJSRWpndVNaTXFWcDA4cHMwSWszcFdqVE1aX0M5cTROSU0zZHFL?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "Italy’s New AI Framework: Liability, Litigation and Enforcement  Watson Farley & Williams",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-5861c6f17e16",
+    "title": "EU Nudify Ban Dec 2: Article 5 and App Store Duties - explainx.ai",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3Q3Y2bUFpLUdkYjlCOHY2S0pPb0Z3SXJQLWl0eEp2ZC1hdU85QmVZMVZEOEN6REd5WEY3WnNwbGlZdkVvZ0M0OVVBc2xUcXhlNWdlYTVkYUp0QzBvMDlRcnhiNkwyWEoyV0dOdTBsRklDSGc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "EU Nudify Ban Dec 2: Article 5 and App Store Duties  explainx.ai",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-2f18965a0da8",
+    "title": "Reps.-elect Wiener and Jones discuss next steps for AI safety and regulation - Politico",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV1FPSEtMNU4wZThNdzBJOTJTQkJUYVh6YWFtWF9YQkhVVklIOTNXRURhTElOUW1UdEpZQ3RmaUZ4TGFWYlVmUTAyR2JWWmlnYUhEMlhEV05FbldWLVZIS3pIUEx2MWRJVnk1M2ZjNlhxZUlFR3A4MnRkbmJYNFlaWFFWT0tuOTRuNUxFUVlTclk2U184OGRkTl9vTlBOSWFEdkFSQklJTjFyeGFURTlQSUR4RmxteWw3TFFDX0VJdU1VRTQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "Reps.-elect Wiener and Jones discuss next steps for AI safety and regulation  Politico",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-f129ee82aa93",
+    "title": "How can we make AI safer? - Deseret News",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmUtZEtOX21saEYxYU1LUmgxVURYeHZwV1FJbEdCNTdiWjJnSE1ZcVFac1hJM1BvQnNWQ3ZQNkZNcENMNjN1RWdUdk9XbEp4dkllcXVQOWxWdHg2Y1VPWjhIbUI5VmZCdVZPZzlTOS04cjBnclY3X0VvRDV1c3BDQzYtWThpOVFGdDVNYU1hWUR6SHNoX3RnTg?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "How can we make AI safer?  Deseret News",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-c009d703eff0",
+    "title": "When AI Agents Act, Who Answers? - Just Security",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Cd3BKY2drdm9vVkE0a1BlR01VT2lUNlpkREFZOXR4Yk55MFhHcWlNUXR0dGNiZnIzZTRWOFo0elJFWFZWU2d3R0hYQkZfdE10UHowRTdHSmxRR3pEb1hrU0hZVVlSd2dIY0hUNndxSGNGaDc1Vmc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "When AI Agents Act, Who Answers?  Just Security",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-1b033e09c1fa",
+    "title": "UNICEF Chief Urges AI Regulation for Child Safety - CASRAI",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGp0QWQwOXFxblZISlBQVWwyTGRsQm95RXVCLXlGR2VfMFdVQU1Cc3RqNWU5MDNqeDZ6Z0pnVXlPQVh0UWNoRzNOSE9aY243UXEybGhhR2o5dWQ3dWYtT0tuemJmMWtucTZVMUpESXNpcjdvMFBQNWZrU1JjMDJobVA4N3ZkUlVjOHFMYUhB?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "UNICEF Chief Urges AI Regulation for Child Safety  CASRAI",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-95093f03b76b",
+    "title": "AI safety laws - LAist",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRkg3UVNsRXBmd2p5WWNUX2VqN2dHZFpFS2c4MllTUkwtZ2JXRk5OMDNBdlBZQ18xWGw5YnR2d19TWk1LRDhzQzdMdGRGT0ZKWUh4ZldTdlNuTUhELV8wVWpZYmNhTTEtUFFfRWQyMjFXcjh4emtPcGtmY3BNN3l1dXNaMGJBc20yU1dMajR4VjNPRGxwSjdUWDNVMVotSzBPeEZsNXBVQ1NRRy1jTU1FZEdn?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "AI safety laws  LAist",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-93a93d215092",
+    "title": "Reps. Sara Jacobs, Celeste Maloy, Don Beyer Release Discussion Draft Text of Bold, Bipartisan AI Safety Legislation - Jacobs, Sara (.gov)",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQT1NLZTFtLU9GWks2Q09oUjJLem5xMHdweWhjZS1Jajg3SG1BdkZubWpHSjBpVTdiY2pHZFMwSThtb0ZOa1hmWDZIUThEZHBTNHpHQTlhWDF1LW1sbUhPbnRUUTVTcFVBNzA4cXZ1Z1hOTkhyTjhlVGU5aGoxUGxUcTNnUHpQRU5TUzBPZ3Qzb1RSS3VGTHVlY1AzWDl6VXd2My1ZeERsMWRBbHpybFBTNW1SSG1QV01SY3Rzb1NIWWlWdloxblBCTGxmdVh1dzU4Y0owT1lISXBxSmt4bXpyb05GWFpSQmdWeTJ2RFphX2dFQQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "Reps. Sara Jacobs, Celeste Maloy, Don Beyer Release Discussion Draft Text of Bold, Bipartisan AI Safety Legislation  Jacobs, Sara (.gov)",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-8785e3fd17e2",
+    "title": "AI Act ban on nudification apps starts applying - European Commission",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQVMtSzNWVWVrUGxPdUFaQU9SN3RuWEhNenRBMXFjMUhPT0lvUVYtbkVQVEpHbkJlTHdBMGlldlhjME1wODhhVFRwLUVaejM4RkFHOUlKYUpSckVFWWtSYmNsRzJLWUpzakk4QTZ1aDJZTFppa0psY2Y3blhtcUF1N1hsQ0o2TlJaOVZuY3VHc1M0TjR3dEhjMmc4bXQyd3pYZ1p0WEpOX3lGd1E?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "AI Act ban on nudification apps starts applying  European Commission",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-91961e35737f",
+    "title": "EU AI Act’s 2 new bans on sexual deepfakes take effect - Digital Watch Observatory",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rOHBIUGRNUWdoRTlLSDBkRWZta0NfX0ZTNVMxVTFmVjdwNlVraVFGeDE1cXRkd2UyMUNsNnRITW1TYkc0OVN2UERKeWFXbkc5aGFGMWN1cjltWmFtWUtnYkprSFB3aUppOG9uN1prQm9UUjJ0?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "EU AI Act’s 2 new bans on sexual deepfakes take effect  Digital Watch Observatory",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-f08ba9436373",
+    "title": "EU AI Act Dec 2 Deadline: Art 50 Marking & Bans - CASRAI",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWUhUUlBqYTdJNnZWUTRxS2NfYklrU0ZNa3dnS29GRUZ5bGZBanp2eTNUVnc4em1JZWVRaC15aTV6RjZKRnBjY09TWjZNb0k5eDFXbEs1S1FqeE1UeEZlX3loakJwaDNad0JsVWhLdV9VTFBqWHdCTmFNenRSd210bUs5Vmtvc3dZajg1VXY0S1NLRmkzUEpwM2FDbw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "EU AI Act Dec 2 Deadline: Art 50 Marking & Bans  CASRAI",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-9ecee955c010",
+    "title": "Further EU AI Act provisions come into force - Research Live",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTWQxdkduaFA2N0JqS3QwQXF6ejZpWmdub211cl95cDZvamZJaWNyTTRHN0NjZ1ZJUlRwZk03Y3I3ZHFpMjN0X1dxekxOVDg5Sy02TGtLb3RwUVZ4Q0V5Y2JiLVBoazJIeE5nN2d2TkRGajN4WlZlMVNkazFEbzJYYXJyRmc4M2xBYmZSRzkwNXEzdmMyR2pfTEFZMUZLMkU?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "Further EU AI Act provisions come into force  Research Live",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-2a546efe7214",
+    "title": "EU’s AI crackdown is here: Nudifier apps banned, content labelling kicks in - EU Perspectives",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYnBub1BVaW55T3lkSWJHQ1JxMG5hWFhpOThmMlE5RlZsOXVzV1EwaE9XWkNyZ0RXZ29jaGtBVkRBOTNWSzRaWWlXU2JBRzlSNGd5cGxaYnhRSENyRU9fZEppdFVndGxUMmJVVkRSbGVUUG1wTDJwTFkwMjJxM0NxYkRWbTNuUFVqZk1tcG9aRDNob1E4VU5WTw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "EU’s AI crackdown is here: Nudifier apps banned, content labelling kicks in  EU Perspectives",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-3a6d417b50cb",
+    "title": "The EU’s Regulatory Reflex Will Keep It Playing Catch-Up on AI - Center for Data Innovation",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVWpEdjJhRmtRU3B5VjlQb2llLUh5X2pDSGhJekRDbk05TGk4czVMdThKNmZNZmp0MzRUNEhLVmRnZFkxczY2NEdXQnBOWmVvTWVGRnFCMXA0b0RUODlYUWxZd3BKTW9lT283a1Rsc3hRa1FTVjVEVlN6Z3g2TEc3MUlON3RmTUswV0N0a0J5UGJYRU9xRW9qN3dvNG1nOVBBZFZRSA?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "The EU’s Regulatory Reflex Will Keep It Playing Catch-Up on AI  Center for Data Innovation",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-fc3291393558",
+    "title": "New AI Labeling Rules Take Effect for Fashion: What Fashion Companies Need to Know - WWD",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVVFPNG1oWXhaVXBwMHFGUEVPMThTTkRyZ2t2cmVOdHF3Z1dzNmt0ZnNNZUZKTXZpbUhzUFFNNUI1RVhDaXMwR2haOTVOa0s3bTF4V3JzeWNxQ3N1elFfZklaMTRDbjBsUl9XS3lKaUZaRjNDLTAzU0dhN0JFSjRjQWNSMWVfYVJ0RXM4UzNZUTczV2ZMa041UzJDSXExaUdyeDBnN3JuX1lBdmc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "New AI Labeling Rules Take Effect for Fashion: What Fashion Companies Need to Know  WWD",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-f8ce86df45c8",
+    "title": "Biometric features in smart glasses could trigger AI Act rules, EU commissioner warns - Biometric Update",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNekZrYzJSX0kyN2o2aTE4VnlCYTdnQ0ktNXpITjVQeUE5YVk4TGtNT1l1dW5LX0NpeF9WN28zUlF5aUJEdWQ2VDVjQVhyREp1OGN0VXlRbHViSkhLQmJmWnpHcDFDbjdFUjg2ZXRaVmVfZWExemFyZkJ3b3pNaWpNQWdVWVJ0M1BOdjB3eVFfdnFod2VHV1VILVlVaGZkc25IVWREMW8zS080RHo2MThsM1lKSThVdWpXQXhEWVhCM3Y?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Privacy"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "Biometric features in smart glasses could trigger AI Act rules, EU commissioner warns  Biometric Update",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-60722af83253",
+    "title": "Sen. Sue Rezin Discusses AI Regulation and Concerns Over Job Displacement - WCSJ News",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRmd1dXVrazhxUHFQUUMtMDFvSmJuUHNtY20teVl4cjVVR3hMaXJ3eTU1SElyRDBOcm1tYU8wQktCbVJ0SjFjMk45dDUxZWJNSzktNFZxeU5TSElFODFual9mQUViOFFpYV9pQ19lUFUxZVo5cDdkbFZ5VU1GMFh0TVlfQ3VXN3l5R3RocVJ3czV4OW1WZkxVSGNyb2lnWTRWSlhOVXc0Rnd1dk56WEdVazk1TmhvZWx5cy1YSG9EbEpHT3NVZEN1YTZ6VXhWSjA0eUVHaWVId0xkaktCdUZQWnlvN041SXlnVEhiRGZxNA?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Employment"
+    ],
+    "date_introduced": "2026-12-01",
+    "date_last_action": "2026-12-01",
+    "last_action_summary": "",
+    "summary": "Sen. Sue Rezin Discusses AI Regulation and Concerns Over Job Displacement  WCSJ News",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-55c06fd84d15",
+    "title": "Anthropic pauses frontier model releases, seeks AI regulation - Computerworld",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNFhWbDVBSzFhRGJBWnYtZWFJMWpRdFlfTVVHQ3hSVWUtLXJMQjVlTmxvdENyZV9taHRUT255U3BQZzRURVljQTR1LUFXU1RaS3ljTHhPbE12RnhKdUlLUTJnaURzdndKZmpOX2NRYW95eTY4YU50dm95LTBGVzl2U0E0c081MzVKcExnenJhVzhQcmw4Q05mN0g4SWVWMHRaQTNkTkd5RXNWdm96bHZiMA?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-01",
+    "date_last_action": "2026-12-01",
+    "last_action_summary": "",
+    "summary": "Anthropic pauses frontier model releases, seeks AI regulation  Computerworld",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-500075c9ecc5",
+    "title": "Poland Activates December 2 EU AI Act Prohibitions and Generative Marking Enforcement Under KRiBSI - CASRAI",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMTV2VGh2UlZRYTBIVkJ6MlFmVy1wVzlmMkc2UjBWRVprS0RuSkVSU01VMUJSal9xT0NNRDhkNWJVT1dLXzdlbmluNGliT3lyRXhwSGZ4MFhhck9zY1dRMk14cnZiejFvS0tVMm9SRkNvUXprNHl3QTBBeWd2bkR6ZGRub1B2UldI?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-01",
+    "date_last_action": "2026-12-01",
+    "last_action_summary": "",
+    "summary": "Poland Activates December 2 EU AI Act Prohibitions and Generative Marking Enforcement Under KRiBSI  CASRAI",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-c408efa3a505",
+    "title": "Anthropic's Dario Amodei calls for AI safety legislation with 5 key features - Mashable",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRUFCNFF5Rk9YTTd3MW1mMFZBbWo4RHoxRE9HdDZnMVBLbFdJUGRfQUVPU0NWYWxVMW1uU3loYUlLQi1zak91aXVTTkFPMnF3bHprQ3hBNTBRY1dRaHFHYjlkT0F6QTB6UkJ4VHB3WEczdTNOYXNvU0s4SU5fWUFGc2NZdnVaUUEwSUVWWg?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-01",
+    "date_last_action": "2026-12-01",
+    "last_action_summary": "",
+    "summary": "Anthropic's Dario Amodei calls for AI safety legislation with 5 key features  Mashable",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-28bcf244c5f8",
+    "title": "Watch Sacks Questions Anthropic's Approach to AI Safety - Bloomberg",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTDhXdHRBYXMzQ3RPbU9iVXg4TVBCWnR6eGZnZUwyaFZDamNZZmdZbTNtdE1vSjdkdWNpZEFpVkpRX1JMUVZBSkg0UE9lcjg2amZPS1FsU2JBc2ZqS25tOUNac3U1V0QwUzItSElCYm5TT0dXbjhQWXU5bTFhUXhvUXVSSkpveTZYU00tUE5zSkROSVc2Ym8tbTEwRTdBTDVlV1hIa2ZCZw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-01",
+    "date_last_action": "2026-12-01",
+    "last_action_summary": "",
+    "summary": "Watch Sacks Questions Anthropic's Approach to AI Safety  Bloomberg",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-2e15c58be4d0",
+    "title": "Canada Faces Cyber Attack Using AI Tools - iHeart",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRlk5XzNyWWhwN2VBWnBUSDRnVmtBZjdXejI4Zl9mSzlkMEtoTU96WDN4YV9iZW44c1hLcENzZWNGUWFQdmloYlBEdjl5QWJRQmhjYXVhYUNFNDA0YmFfTUFJblFwc1N0V2VSX0dXbWxOazNFNGh6b3I4NmlMZUFCd0d2aEFQUlF1LTU40gGTAUFVX3lxTE5KTktLbW9rckdmYUIyeUk3YWRKUldyUVBLSHVNeGRRQXRpNmJ0SlNkX0VXcG9tR2VXWTZTNnZic2daY0p1Q05RNWZkMXp4N1ZYN0xjZjBoTHNxOEVucmxFdjV1eXBPRHVMSHdYdFBwWUpwbVAwT0RHZnd6Nml0TFVVbzlBUDVjVlpTalVtVE1oV0IwTQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-01",
+    "date_last_action": "2026-12-01",
+    "last_action_summary": "",
+    "summary": "Canada Faces Cyber Attack Using AI Tools  iHeart",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-8f0c54e90863",
+    "title": "FM Academy | Free AI Training on EU AI Act and Governance - Finance Magnates",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcko3bjdhS0VnMEN3LTVCVHpVQzdhOG5EcXNCamt2eHF0cjNiMDlmdF9sX182ZEJ0ZlN1MVF2RGFhWm5hdkpVMEVBS2haVExwZjBnZ2s3VXRIUTVFRDBCSHVMMXE3akdsTWt4bU80NklfV0o5TmdvTzNMWUUyQWhuSlR3UmZ5UHJlNGFmQ0duc1o1d2ZyR3BOeXM0OXJKWEVUbUs5eFhsbHBwZDZfODUxLUh0Y2l4WV9QbGFBLXl2RUg5V245eFNvOW13OUo?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-01",
+    "date_last_action": "2026-12-01",
+    "last_action_summary": "",
+    "summary": "FM Academy | Free AI Training on EU AI Act and Governance  Finance Magnates",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-417c4d684379",
+    "title": "Anthropic CEO outlines 5 principles for AI legislation - The Hill",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZjMxSGtNRFNsRE1DblBuUkp3Uzl1MjVSYVc3YTdlc2o1ejJnV3Q0ZHpDSXR6ZWtIMXVvSFFsemJHcUkyZFhaOVlHNUlYd05QWnFOQXpGWTA2MFVEbEcwYXZBbUF0TkxqdXdBTE9TYUdiaV9mbzV3X3Y0Vkw0aHYzZmswR0zSAYoBQVVfeXFMTWJXMWRqM3Q4VGxiU0VkZG5PODkwbEFERm1wcVVsX3ZEdVZzYTJwRDVLRG54VlFJeGVMZHpJcV84MDJ0Z3Y3bGlvaGI4b0l1R1lRdmJnYjFDSnR5cmNXZE43Smt1VzRLeWJDUFNHeGlhbGx5MVE0QnJRYjMtb0VKb3NRX28ycFZqQkdn?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-30",
+    "date_last_action": "2026-11-30",
+    "last_action_summary": "",
+    "summary": "Anthropic CEO outlines 5 principles for AI legislation  The Hill",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-c5c6761a1a58",
+    "title": "The ADM moment: Why privacy law, not AI law, will govern AI agents - IAPP",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ3ZkWGY3OVpSRWpRc21aOUN6SEhmUmRaa245S2Z5aEZpcVpXaEJiWUNqblVPZ3RNM2p3SUVoczMzTGlRLTlqeGhRd3hjc2prVFR0eTJqcE5pWEIwN1JRcHBsMGtFRjV5WHFzUE5qbGRldTE3aG1JNkZod2MzdXN4dURub2JpNElaUnVSaEtKd0Y?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Privacy"
+    ],
+    "date_introduced": "2026-11-30",
+    "date_last_action": "2026-11-30",
+    "last_action_summary": "",
+    "summary": "The ADM moment: Why privacy law, not AI law, will govern AI agents  IAPP",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-14b5987299f0",
+    "title": "AI regulation will be a key topic in State of the State address, Hochul says - Route Fifty",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZHItcGQtb1UwNGJfbjNLUnFMRmZoRDlDZ0Y0V2ktOUV5ZXRMUW5icWJkTEluZEpraEhOUHdOdEpCN0MyWmlQcUVrSFY1VVBHTDRVdndYMWxPeDNxT2o1elFJV2lqRVFndWxPRGFUZTFlVTFlNy1aX2dFSXdXalJlMUJMTGZvdUFGVm5UeE1WemJiWlRjLTFVckpiYnIwVnhKS01TLThROU9hNXUwTXNpS1B3aGlZR09iZUtoUU84UUF6WmFoekd4V09wczdkd3NLSTNjcUxnbFRzaXBZc0ZveVhuU0N3RHRrUGc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-30",
+    "date_last_action": "2026-11-30",
+    "last_action_summary": "",
+    "summary": "AI regulation will be a key topic in State of the State address, Hochul says  Route Fifty",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-b4664fc99f05",
+    "title": "Can Your AI Survive An Audit? Why AI Governance Needs To Be Auditable - Legal 500",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU3BSMFMyeGpxaElQRklaYkVVSEtJMGFGT0loZlN6MGVYX3U5QjdkQ05Pand2bXVieFYyN2dxdVZVdVZ0NUNvbVd4SVNUdWdwbzJiX2FidVJ3aEZ3eXZROHZjYzRPeElQRWtzV1JBaXN2MHFEd1p1anlhUUU4ekVZUTFpRTBtNzBXSVV4bVhLeWV5QWEtQ0FTYzZIYVRaZUdzWkZEQ1VMenJORWtDNEp0SFU3TF9TcXRPYlNtU0JZaFlDVEJwV2ExUU5ER0dtdktGWlZ2U3VLNVhQSG5f?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-30",
+    "date_last_action": "2026-11-30",
+    "last_action_summary": "",
+    "summary": "Can Your AI Survive An Audit? Why AI Governance Needs To Be Auditable  Legal 500",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-035f137cd1fc",
+    "title": "New 2027 Illinois laws address e-bike regulation, AI safety, healthcare | See list - ABC7 Chicago",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVDN2aFZfRVVVNGFubzFuM0tjbW56aEFxRFc2UnZYWkx4OFJLZWc1NFhPRDM1bVdnRjNUSW12NHJYRHUtbkxxdTZkNi1ISkRBdGJRTlhITGl3RmVJZ0RYUlcyZVMwTVdVYmZmQi0xdG44dllDY3daUnRQUDRQZWhBdU96V2g2b3dZamlpSm1NWVF3UEU3TUxvZklwWk5wYjNlcWUxT1RVenloMFQ1bjB6RUlySHZ3S0ZaQm5vc2N5M1p3ZngzWThFWEIxUk1sZkdpaWZ6ZXNZcVh1N2pJR2xCZHBYSE1kQUJTU1pIa2h6Q2IteTQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-27",
+    "date_last_action": "2026-11-27",
+    "last_action_summary": "",
+    "summary": "New 2027 Illinois laws address e-bike regulation, AI safety, healthcare | See list  ABC7 Chicago",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-6abbf982d7a4",
+    "title": "Bipartisan Desire to Regulate A.I. Faces Obstacles in Congress - The New York Times",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdm5vVlNYSU1RdnJub1pDc2hpOHhGZWNRWDBubnlHTURaQ3FHSEdXcjFyVkdkLTJyeWJWWHNzU3F0ckdTcHBqcUhtR2tyd3ZXSDVVWHlEVUctRThyLUFmS1FtWnpUYTlKWF9LOGRhR2VobFVVQy0xY0szVEpheHBhZm9kVHhvTjNW?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-26",
+    "date_last_action": "2026-11-26",
+    "last_action_summary": "",
+    "summary": "Bipartisan Desire to Regulate A.I. Faces Obstacles in Congress  The New York Times",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-2ba19a48d2c1",
+    "title": "Canada’s AI Playbook: How a Middle Power Can Rely Less on U.S. Tech Giants - Council on Foreign Relations",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOFQzWk95NlREMnRXWENaRDh3Zi04R0NzekhhNGxLaVFxamNqTEd2cVdQdjJUUElkaTE5UzlFSFJDczFZWFJTYVp1Z2J6QXJjTWFkSlZFWU1WcmRJOUoxaFdkOEZRSVdYMDk5XzdkQ3UwZlFXQ2dmWGZyVmdXVklDSWotS0d3NjZQOHQyM1IxXy1EaDU2QkZWZG5ZMDRSb3NYdnc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-23",
+    "date_last_action": "2026-11-23",
+    "last_action_summary": "",
+    "summary": "Canada’s AI Playbook: How a Middle Power Can Rely Less on U.S. Tech Giants  Council on Foreign Relations",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-608d88c250a5",
+    "title": "X.AI sues, DOJ intervenes, enforcement of Colorado’s AI Act suspended | United States | Global law firm - Norton Rose Fulbright",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRXRrUDFFUHEzb2hOU3Fpa1NYTmJMcXNvUFhNSVQ4YVlCRjh2bnpydE45Nk5PRDNaVUVCOGM2VXg2VUg2UnJYV1RtNmROd2lLdWxqS1BBeUcwaHY0a1Zpamk5a0FnMHJESVFqTnhXa3Axdm4tZC1rcm9IY2E4RkZZemNjN3dnMWoxeldCWnBKVmhvTUVuTmR6MXRYdlBIRl9INmNCV3hHbU9JUlAyWWVQMGptYU1lRGktaDlkZHVZbmhzblNfcGVqODNmd3ZNM0pBZFE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-22",
+    "date_last_action": "2026-11-22",
+    "last_action_summary": "",
+    "summary": "X.AI sues, DOJ intervenes, enforcement of Colorado’s AI Act suspended | United States | Global law firm  Norton Rose Fulbright",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-a9b0c3ccd2f6",
+    "title": "Proxy season 2026: Action items to consider | Canada | Global law firm - Norton Rose Fulbright",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTWhPcGU3c3hRLWJPLUtCMy1STkRnUXhiaEFVZ0o4emJUcTZ3a3djZlZRRy0xZG1OcDJ1SlZLQzQ1LU0taDdUb3ZtSnl0Q1FJSDMzMGFVTElFc2c4U3czTW5Idmo0Y3V3cW1MMkNXZllEdVU0NnVQU2czN0c4bEtZaTZJenlpbmUwU21KZ0FLQml1N2dBTTNLWTlmdkN4RVRkbUJYY1lldTB0VW56OEJsWGtRMkE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-22",
+    "date_last_action": "2026-11-22",
+    "last_action_summary": "",
+    "summary": "Proxy season 2026: Action items to consider | Canada | Global law firm  Norton Rose Fulbright",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "fed-register-2026-23539",
+    "title": "Policies on the Use of Generative Super Intelligence in Agency Adjudication; Request for Comments",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23539/policies-on-the-use-of-generative-super-intelligence-in-agency-adjudication-request-for-comments",
+    "source_name": "Federal Register",
+    "type": "legislation",
+    "status": "In Progress",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-19",
+    "date_last_action": "2026-11-19",
+    "last_action_summary": "Notice; request for comments.",
+    "summary": "The Office of the Chairman of ACUS is requesting public input on the development of policies regarding the use of generative super intelligence, previously referenced as generative artificial intelligence,\\1\\ by agency adjudicators, other agency personnel, parties, representatives, and other participants in federal agency adjudications. Responses to this request may inform an ongoing ACUS project, Policies on the Use of Generative Super Intelligence in Agency Adjudication, which will recommend best practices for agencies. ---------------------------------------------------------------------------",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-8af274cc2a9f",
+    "title": "WHO highlights responsible AI governance as a public health priority at RC73 - World Health Organization (WHO)",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSm5DUkhVbkRFZmNEeVhEX3JiaEdrSEZwcnBuRlVncTh2TV9IbDdVZkVsc2lCS2NPMFl0Qnc4OURTNzQ0di04TnRMVW9aUXppek50S3BRM0ZtOW5CZzZKdzhPaU5QSGNiWFFwOUExX2pLcUYwN1gtT3J6V0U0cGxEUjA0dTV5SHg3OHF1dHVIX0Y3cE1iY0tNUFhBZGZiUVhxZHFJWWxVbWVIZjNJOFZ5dlR3QmdCdmhT?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Healthcare"
+    ],
+    "date_introduced": "2026-11-19",
+    "date_last_action": "2026-11-19",
+    "last_action_summary": "",
+    "summary": "WHO highlights responsible AI governance as a public health priority at RC73  World Health Organization (WHO)",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-d34118917266",
+    "title": "Bipartisan trio unveils new AI safety framework - Politico",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY0ZTdmNnZWgzRGVDb0VBeXR5MmUyM0NsZVlZR2diTDdJUV9YRlkwS3ZpZ3FtOTdwMFduT2hLeWwzQXdZS3ZDb3prek5USldhenJvLVR0ZHh5cHphc1VNV0VSVjVEeXhLMTNRZ0E1a1FrTWsyWlJURGJBRHNxeUotcHhRb3R0ZDhnbk16eFlSa1U3YVVncGswbnJOS0ZBMi1BZXlnUGxHRVFmVUZpSWg1TG1zQVI?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-19",
+    "date_last_action": "2026-11-19",
+    "last_action_summary": "",
+    "summary": "Bipartisan trio unveils new AI safety framework  Politico",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-4763f9ffef73",
+    "title": "Governor Newsom’s nation-leading AI safety framework is getting even stronger as California releases next steps on mandatory safety standards and oversight - California State Portal | CA.gov",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOSTExb21JRlBpZTFvNUlRZFhncGQzNzdSYUR5WWdpSmFzbTlYMnp3M25qVGhjUk1nTXJJdThUMmVpMmpLVWdmZ296R2xxckVlYTJoRjY5ZHBRUXNybGxaN2xTWVA4X2FIZGh4cTB6NTlieHBMb3gwbGh6b2xLbHRmamJZcnlDZmxsRGgtcDB0dzJpRGRYdXVRVGhnSzN5Rlg1TU5FRjJFbTJtbTZMTFlpSXE5MjVOSkJhSXE3MHVaOTFtMFV1ZVNaT2hHSjg1ZlIzbF9hbDNlYkpFSDZVOTdnY0pVeXF1OTdRWFItdGdSTUJKTTVudjVRcGtCakxraFJxbWFWRGlqZi0tbjg4TnZmU0EzX0pZQTc1?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-18",
+    "date_last_action": "2026-11-18",
+    "last_action_summary": "",
+    "summary": "Governor Newsom’s nation-leading AI safety framework is getting even stronger as California releases next steps on mandatory safety standards and oversight  California State Portal | CA.gov",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-8d3b4307820d",
+    "title": "New Civil Procedure Rules For AI-Generated Evidence Arriving Soon - Legal 500",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMHNFdThrNDRBa3BfSTJpT2RIZDVfWWgtYXBOeEFFcnlaRnIzVndwbzU4TnVkWFR3cFdXN3p0SllMUEhKQ2hOWTFIbGNYZmRSbmdPaGJUMHBBTnF4SUtiSTMxU3JGb2g0dmE1Rm1ocGtzbHV0NmR4V0xLc081RkNVS21iRi1ZdzhBZ3VycDM1QmpoQ2xJT2xrZnpOMkFuYWk4ME5oYWNpUjhUOWg0cmV5cUt4Qy02WmV6Q1VUUTdB?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-18",
+    "date_last_action": "2026-11-18",
+    "last_action_summary": "",
+    "summary": "New Civil Procedure Rules For AI-Generated Evidence Arriving Soon  Legal 500",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-ff26993d2de1",
+    "title": "AI Legislation in the New Congress: Data Centers, Frontier AI, Cybersecurity & More - Crowell & Moring LLP",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGJpWmp4VFUwV3J3eWRkU0JUUFNIbkJFTmF4eFpXbzFvSURkYWJuc0Rjd2hrc1RGS2dBdGVfcXJJNm9IdldyUGxxTzU2Um1TSmttZWdWS0s0eW14aFFYVEZtRVk1NERRN3pNdE1mMGcyUlFKMzUtRjNnZXJESGpqR2U4R1AzNi1qLWp0NVdtdUhwTEt5NDlGQk9lU3dZRUlPVXpFOXBRMHR5Wks5WnZvNVU3bw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Defence/National Security"
+    ],
+    "date_introduced": "2026-11-17",
+    "date_last_action": "2026-11-17",
+    "last_action_summary": "",
+    "summary": "AI Legislation in the New Congress: Data Centers, Frontier AI, Cybersecurity & More  Crowell & Moring LLP",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-f7a4c9033960",
+    "title": "AI Ethics and Governance: The 6 Key Principles Explained - iSchool | Syracuse University",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EVnNvWlg4XzdKVWtmUHRkS1ZvLUlYTUx2aE5KYy1PRHZDcFNSM2h2YmNVYm1vaFlDVnZsLWZkV3JZd2ZyRUx1a0ZpOVBIMXhZaW1BVTBOLXhxMVlfN1FPcnhSZVk?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Education"
+    ],
+    "date_introduced": "2026-11-17",
+    "date_last_action": "2026-11-17",
+    "last_action_summary": "",
+    "summary": "AI Ethics and Governance: The 6 Key Principles Explained  iSchool | Syracuse University",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-3f52dcdbc67c",
+    "title": "Process as assurance: AI governance in the UK and Canada - Stephenson Harwood",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNWpYV0JRVlVGdmY2THpKWmtxY3BBUV9wZFZLQ0xnOE5MVWtBbkt3R0RiZ2luYmx2YnFGTTVYQkRsYTRoQkZNODBkc1l3cHM1dWNCUnF6Z0U1c3JTQVhZUFdPQmhKYk1Mc0wwOEZzSFQ1WUZaSzE2UnUwVWFfbmFUbkl4OTVnUVpsV0xPRjBrcGRfYWZsTjI5NGgwNmNUYlJvLVNKV2VR?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-16",
+    "date_last_action": "2026-11-16",
+    "last_action_summary": "",
+    "summary": "Process as assurance: AI governance in the UK and Canada  Stephenson Harwood",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-9ca36a4c772f",
+    "title": "What will it take for the world's superpowers to agree on AI regulations in war? - CBC",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQlZBTDZfQWtNR1VBdG1kRDJyWTN6OUg4ZVZVbHpaTTR1SUNZN216S3AxdXJrcS1vV21aSFE2MGVlR01WMXdoZnpLdjVHR09Xb1VrOHdMdkVXcnFuNDlLZkY5anBORmI1QlBLQU82dlFVcDdjbGR6NlBiSDMxUWNINEtn?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-16",
+    "date_last_action": "2026-11-16",
+    "last_action_summary": "",
+    "summary": "What will it take for the world's superpowers to agree on AI regulations in war?  CBC",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-81e07fe27b63",
+    "title": "Why Canada needs AI regulation in criminal justice - CBA National Magazine",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcXJtc1lzN0hQemNvOFRRZ3Z4cXVVejB0eF9RZHFYcnd2ZGdjWmNpVHpCbnRSUHVTc3NDM19ZYlVMSVhMU1plQ2ZaeTBkeWd3NnpZZXRUcGkzTDFBWGJMcEllMkx3UlpmU1pQUnRzS3ZJTEZka2pPeUphMTNHVi05ZGZ0NHVVM3ZoSmQ4V2NWR0xfZWl5N1R2dmpKbmxrbm1GYlNlTlk1TkVsdXBqS3RpUUFNMWpzS0JYQzQtcw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Criminal Justice"
+    ],
+    "date_introduced": "2026-11-13",
+    "date_last_action": "2026-11-13",
+    "last_action_summary": "",
+    "summary": "Why Canada needs AI regulation in criminal justice  CBA National Magazine",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-854e4a3488c8",
+    "title": "AI Governance Fragmentation Cause For Concern - CIO Africa",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwTlJHNC10aFZZUHU5UUhpN0JMZ1pLRXJyQ0JKRjcxbFBzZlc5UE9nWmJid0lxQmRnbGEwa3FWZEQtelZSUzc0a3g0S1JmSlNyNmR3dHFidlowVXE2WWhQSWY5UHR1c09mV3RJOFpGZzNiRkpNMmc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-12",
+    "date_last_action": "2026-11-12",
+    "last_action_summary": "",
+    "summary": "AI Governance Fragmentation Cause For Concern  CIO Africa",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-33bb2ce8997e",
+    "title": "Opinion: U.S. voters rejected AI and so will Canadians - The Globe and Mail",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWWM0RmNnX3R4SHVwaVVJUzh2UnZBVkh2UXhESldlS0ctSjhhOXJVX3BoNEVaRkF3WlN5S3FULWtNRnJ5X0Jpb0Y1UFZUa3dlM21JTEFpNFVKLWNySHg1cnBzdDBrQmpUaVNvaUM4LUJ0SHZEY21JTmd3ekZWMndVekRNRQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-12",
+    "date_last_action": "2026-11-12",
+    "last_action_summary": "",
+    "summary": "Opinion: U.S. voters rejected AI and so will Canadians  The Globe and Mail",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-a264c1a0f294",
+    "title": "How to align AI governance framework with NIST AI RMF, ISO/IEC 42001 - TechTarget",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZHhzYnlyWHE3RVB4akk5NWlHNFBJaWtiVzNPbjdUaDJ5bG9zTUZ5c3pSb1R3VTM0V09hZjJGajh4c3M1ZGp2c3lHSVlYNWxsTTI3alFsVmxENThuQW9sQ1dyaGNKM1I2OVZkellqbEdWRWlObW1uSEp1RHFxQjJmOU81ZHdOWVlEbjZvQ2o4TTZrTk5WUGF4Z1JvWUJUWXpZdzdPamxKVVNvdw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-11",
+    "date_last_action": "2026-11-11",
+    "last_action_summary": "",
+    "summary": "How to align AI governance framework with NIST AI RMF, ISO/IEC 42001  TechTarget",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-132604b500bf",
+    "title": "USX Cyber Introduces GUARDIENT AI Governance - Oshkosh Northwestern",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR0o2ZEtweEdyXzdINFdhTm05ZnZBX0lQS05OdlpkeElsTFNFMTdDTDF6SHZXZHE4ckJrZUNvMy1YdGJSMmI0ZWVMX1RPbk9LMXhtQTdISnI2d2xDMXBjampDRzFoaV94ZlJuaHplWW55M0NWMDFuRklGdC1tZU1TcE1DUGtqeExGQnUtSi1aUzZObEtQWEpmT1hYZUN2V01kN090cnc1cw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-10",
+    "date_last_action": "2026-11-10",
+    "last_action_summary": "",
+    "summary": "USX Cyber Introduces GUARDIENT AI Governance  Oshkosh Northwestern",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-7debaa11717a",
+    "title": "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect - TechCrunch",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSVhqV2gyYlFPU1FIZlNHRkp4SGJHQVJmMzB3cHE0a29DRHpzS09Obzh5NmlQRFFQd25aaE90ZlVxMXJCaUI0Y1FsOEltc09rX0VRTlJZZ01oUlZXN05KV3NxRXpYclhwb0g1VFE4WFEwZ2tZNllMTkpjdFQ3RVBLeWZMTWVJN3B1OVQtWVM1NkNYbER5a2NwNm1HVmI3R1pjOHFoSzJOdzBucW8tZU53?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-10",
+    "date_last_action": "2026-11-10",
+    "last_action_summary": "",
+    "summary": "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect  TechCrunch",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-46b3b54fbfab",
+    "title": "Canada joins AI safety declaration but without ‘teeth,’ what can it do? - Global News",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JUG5UZXVZY1lhSmd0YVpIYVZDOTlyXzhtZlpjM29hV0FRa242TjM4bmwzclNtOEg5SW9yU0pfS3pFUDVpY0ROcjNFWjZvem1NNWlqdFBhRXdueENLNXhfNS1KTk1IWWV2cUttS2Z2NVZJN25tMlg3OQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-10",
+    "date_last_action": "2026-11-10",
+    "last_action_summary": "",
+    "summary": "Canada joins AI safety declaration but without ‘teeth,’ what can it do?  Global News",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-a38ebc2f5380",
+    "title": "As Ottawa Gambles on AI, Canadians Live with the Mistakes - The Walrus",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43NjE0enFRS1Zud3kxZXJfWlNEaUZWUnVqb0pFdkREVUJJOU1Sdk1Iencxd0lkWXRFNllpUTN0SHphd0VhdGJianpVUUp0ZGJLdS1NOEt6RXhpYmFicy1lT3Zn?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-10",
+    "date_last_action": "2026-11-10",
+    "last_action_summary": "",
+    "summary": "As Ottawa Gambles on AI, Canadians Live with the Mistakes  The Walrus",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "fed-register-2026-22799",
+    "title": "Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22799/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights",
+    "source_name": "Federal Register",
+    "type": "legislation",
+    "status": "In Progress",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-09",
+    "date_last_action": "2026-11-09",
+    "last_action_summary": "Announcement of meetings.",
+    "summary": "Notice is hereby given, pursuant to the provisions of the rules and regulations of the U.S. Commission on Civil Rights (Commission) and the Federal Advisory Committee Act, that the Maryland Advisory Committee (Committee) to the Commission will hold public meetings via Zoom. The purpose is for the committee to begin hearing expert testimony and continue briefing planning on the committee's chosen topic of artificial intelligence and its application in voting administration.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "fed-register-2026-22615",
+    "title": "Proposed Priorities and Definitions-Secretary's Supplemental Priorities and Definitions",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.federalregister.gov/documents/2026/11/05/2026-22615/proposed-priorities-and-definitions-secretarys-supplemental-priorities-and-definitions",
+    "source_name": "Federal Register",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Education"
+    ],
+    "date_introduced": "2026-11-05",
+    "date_last_action": "2026-11-05",
+    "last_action_summary": "Proposed priorities and definitions.",
+    "summary": "The Secretary proposes to amend the Notice of Final Priorities and Definitions--Secretary's Supplemental Priorities and Definitions on Evidence-Based Literacy, Education Choice, and Returning Education to the States published in the Federal Register on September 9, 2025, the Notice of Final Priority and Definitions--Secretary's Supplemental Priority and Definitions on Meaningful Learning Opportunities published in the Federal Register on February 12, 2026, the Notice of Final Priority and Definitions--Secretary's Supplemental Priority and Definitions on Career Pathways and Workforce Readiness published in the Federal Register on April 13, 2026, and the Notice of Final Priority and Definitions--Secretary's Supplemental Priority and Definitions on Advancing Artificial Intelligence in Education published in the Federal Register on April 13, 2026. The proposed amendments are needed to ensure that the U.S. Department of Education (ED, or the Department) has priorities that represent the ...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "fed-register-2026-22593",
+    "title": "Medical Devices; Hematology and Pathology Devices; Classification of the Digital Cervical Cytology Slide Imaging System With Artificial Intelligence Algorithm",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.federalregister.gov/documents/2026/11/05/2026-22593/medical-devices-hematology-and-pathology-devices-classification-of-the-digital-cervical-cytology",
+    "source_name": "Federal Register",
+    "type": "legislation",
+    "status": "In Force",
+    "domains": [
+      "Healthcare"
+    ],
+    "date_introduced": "2026-11-05",
+    "date_last_action": "2026-11-05",
+    "last_action_summary": "Final amendment; final order.",
+    "summary": "The Food and Drug Administration (FDA) is classifying the digital cervical cytology slide imaging system with artificial intelligence algorithm into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the digital cervical cytology slide imaging system with artificial intelligence algorithm. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "fed-register-2026-22385",
+    "title": "Adjusting Imports of Robotics, Industrial Machinery, and Their Parts and Components Into the United States",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.federalregister.gov/documents/2026/11/02/2026-22385/adjusting-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united",
+    "source_name": "Federal Register",
+    "type": "legislation",
+    "status": "In Force",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-02",
+    "date_last_action": "2026-11-02",
+    "last_action_summary": "Published as Presidential Document",
+    "summary": "Adjusting Imports of Robotics, Industrial Machinery, and Their Parts and Components Into the United States",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "fed-register-2026-21710",
+    "title": "Notice of Public Meetings of the Michigan Advisory Committee to the U.S. Commission on Civil Rights",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.federalregister.gov/documents/2026/10/23/2026-21710/notice-of-public-meetings-of-the-michigan-advisory-committee-to-the-us-commission-on-civil-rights",
+    "source_name": "Federal Register",
+    "type": "legislation",
+    "status": "In Progress",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-10-23",
+    "date_last_action": "2026-10-23",
+    "last_action_summary": "Notice of virtual committee meetings,",
+    "summary": "Notice is hereby given, pursuant to the provisions of the rules and regulations of the U.S. Commission on Civil Rights (Commission) and the Federal Advisory Committee Act, that the Michigan Advisory Committee (Committee) to the U.S. Commission on Civil Rights will hold public meetings via Zoom. The purpose of the first meeting is to continue to hear from experts on the committee's study topic of Artificial Intelligence and Civil Rights in Michigan, and continue briefing discussion and planning at the second meeting.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-bf874a78459a",
+    "title": "How to write an AI governance policy - ACAMS",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sY0U3T2JCUEdrcDFtQWF2RDh5c2psYTE4b0dWR3EtZEtPMkt2bUVDUFcxelU4QUMwdkpQMjNZU3FSN2NOcXNkSG03OGxPTmtDRjhmTTkxQjhGQXdUU3lzOE94QUg4ZFBRMXhvQk4wNjc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-10-21",
+    "date_last_action": "2026-10-21",
+    "last_action_summary": "",
+    "summary": "How to write an AI governance policy  ACAMS",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "fed-register-2026-21447",
+    "title": "Notice of Order Regarding Exclusion and Removal of DeepSeek Products From Federal Civilian Executive Branch Information Technology Systems and Procurements",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.federalregister.gov/documents/2026/10/20/2026-21447/notice-of-order-regarding-exclusion-and-removal-of-deepseek-products-from-federal-civilian-executive",
+    "source_name": "Federal Register",
+    "type": "legislation",
+    "status": "In Progress",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-10-20",
+    "date_last_action": "2026-10-20",
+    "last_action_summary": "Notice of order.",
+    "summary": "The Department of Homeland Security is publishing notice of the Secretary of Homeland Security's issuance of an order (1) excluding information technology products and services developed by Hangzhou DeepSeek Artificial Intelligence Co., Ltd (DeepSeek), to include affiliated entities as defined in applicable regulations, from federal civilian agency procurements; and, (2) removing all DeepSeek and DeepSeek-affiliate products, and third-party products and services developed using DeepSeek implementations, from civilian agency information technology.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "fed-register-2026-20891",
+    "title": "Division of Program Coordination, Planning, and Strategic Initiatives, Office of the Director Notice of Proposed Reorganization",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.federalregister.gov/documents/2026/10/14/2026-20891/division-of-program-coordination-planning-and-strategic-initiatives-office-of-the-director-notice-of",
+    "source_name": "Federal Register",
+    "type": "legislation",
+    "status": "In Progress",
+    "domains": [
+      "Healthcare"
+    ],
+    "date_introduced": "2026-10-14",
+    "date_last_action": "2026-10-14",
+    "last_action_summary": "Notice.",
+    "summary": "The Division of Program Coordination, Planning, and Strategic Initiatives (DPCPSI) in the Office of the Director (OD), National Institutes of Health (NIH) is seeking public comment regarding its proposal to establish the Office of the NIH Chief Artificial Intelligence Officer (OCAIO) within DPCPSI and move the Office of Dietary Supplements (ODS) under the Office of Nutrition Research (ONR) within DPCPSI in OD, NIH.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-2873e191627d",
+    "title": "EU’s AI rules face first enforcement test over lab incidents - Euronews.com",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMk9CcWVrMzRxVXg1ZDJ1akhpOENsWURUREhrcXlaVkRTZjQxdERQM2JHLVVsVm1MYWcxOWRaTUZJbWJfUWhZMy1iTVYwSm5aX1V0RDFseXRIMVFYTTlLaldhTkM0T0VNaGhnZTI5cTYxaUV2YTBVaExUS0c0Ny1taG1HVVA4cm1wR0lWWWpQVXl6NkVGdkVBcUlnQQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-10-14",
+    "date_last_action": "2026-10-14",
+    "last_action_summary": "",
+    "summary": "EU’s AI rules face first enforcement test over lab incidents  Euronews.com",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-21bf912b4fbe",
+    "title": "AI governance needs more than a policy document - Sophos",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ3g0YTF4MlVTb0pvS0ZSc1pQWXg4ekhuMWlxUVhXRWMwWEItSkR1TjdBMWxJcVBpSHpSVElGemc0UnlTc2o2ZW5IMlZiMUZjalFmUGk2VXlOZG5qRUljc1RoZ0VYRi1NTUctVXZmdUh4MWRJZEdxaHRvemtsX1NkRUwwVkFmeU5G?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-10-13",
+    "date_last_action": "2026-10-13",
+    "last_action_summary": "",
+    "summary": "AI governance needs more than a policy document  Sophos",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-cdf25b4255b2",
+    "title": "AI Governance Is Being Decided Now, and the Public Isn’t in the Room - Tech Policy Press",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSEpWaDFZa0YtN0ZKZVk2blFHTng4cjBMNVVvXzRVQm5fNm1qQk5mLUlPUWlWV2VsbGdJRktXc1h4WU81anBOY3RzUlBnN0VGTUdPYzFFQzYwZzNlQVNYUy1HU3RKNTJSTF9DcWk0LUppN3BBMTk5VDdHVGJnNzdwYy1ueHdwVHZpUXpSRlo5aXNCVmZ5NFE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-10-12",
+    "date_last_action": "2026-10-12",
+    "last_action_summary": "",
+    "summary": "AI Governance Is Being Decided Now, and the Public Isn’t in the Room  Tech Policy Press",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-2721d21d3be4",
+    "title": "Global AI and Data Compliance: Why U.S. Employers Can’t Afford a U.S.-Only Lens - Ogletree",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOFoyeURldFAzUmRLd3M0U2ZuV3VXeXhCM0thck5qN1RZQTdGdUNoMHJHaEdCXzgyX2dTYkYtMXluazVlN05tN3M1UkFuMHNiMW12WXhRd1dqOUZNbGRCNHU1M0JqNGk1aTBZMk9ZMWw1MlRpQnp3SEpJZjV6bFVaVGdRM2lPYlhtWG9FanROZDN4YjZTWmRvV1BLR1BCc242cDBZLV83eGMxV2tSWF9MSm4zZHFTRUVxbU9qdGtvZEZNOGRpcFE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-10-07",
+    "date_last_action": "2026-10-07",
+    "last_action_summary": "",
+    "summary": "Global AI and Data Compliance: Why U.S. Employers Can’t Afford a U.S.-Only Lens  Ogletree",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-25f78fd7f06e",
+    "title": "AI Governance Has Arrived in Mortgage Finance. What Comes Next? - Urban Institute",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR3pSRzNqdHVfVGxQQ0pSRlZNa21fSWRYaXBHQkQ5YzlYUUdZUnlNcTY3Mnc0NTd3aURCeEIxVTV5NkE5blVBckVDZVZhaTJ1QVFFaFVlZHBvOGlUc21xdFVNOXdvR1ZFYUQtZS1BNHZkSHZjRjl0WVZ5V2hzcXJCcHNoejZ5SnBHMnhyY1BZYUN5Smh6RUE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-09-28",
+    "date_last_action": "2026-09-28",
+    "last_action_summary": "",
+    "summary": "AI Governance Has Arrived in Mortgage Finance. What Comes Next?  Urban Institute",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-3c8c220e831f",
+    "title": "From Human Fault To Algorithmic Accountability: Tort Law In The AI Era - Legal 500",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZEpTbXdzNUVfYWhrU1FTbDdxZFVNcmpuMmNFbERVYlEtUVlZNFRzcXUyQjcxandQeklnQkVReUtaRUt5QjFQV0g5dW51V1kzZ2xMSTB1UGQ4WlBnNTQzUFRMYURvb2dZemJ0WlF3Ylk5ZHhNRVpQNU9BUVM2UHdkbzFKX0hPeUpqU01kblZZZkNGaWNaaVJRZzE2OXNZN0FOVDBPaGFUS2tMMFRUZHQ4TXEySFBKa0J1Q3RJdWdxOVpoZw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-09-26",
+    "date_last_action": "2026-09-26",
+    "last_action_summary": "",
+    "summary": "From Human Fault To Algorithmic Accountability: Tort Law In The AI Era  Legal 500",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-3cdbc9e6296a",
+    "title": "The EU AI Act: Key Dates for Compliance - Orrick",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcUZhOWNXcEJZcFU3V2NYQUNSMTQ2U2lxdFFCR1lmQzJfaG11d3ZGZVF4cEVIZ2VteFBlRFY0eHdNV190NzZHRUh4QmdTTjhiYjVGMzFaRUEyV3VRMktmaGJwMFVUQmk0ZWhJWHpIRDZoTlEwNW1sOGJBX1BzU3p0ZVFhR3dDWXpY?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-09-23",
+    "date_last_action": "2026-09-23",
+    "last_action_summary": "",
+    "summary": "The EU AI Act: Key Dates for Compliance  Orrick",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-e1e3e057a885",
+    "title": "Article | Canada pushes for global AI oversight board, weighs further rules - POLITICO Pro",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLW01SjUydjBTMmNtamQ4MGRNeUN3MDJET0djWmRZTUlZSWEtQTB3ZnZWakdud2o5YldaaTlJQ1V2c2g0T2dnSjBHb21ZS3VCX0d5STBXSVJESW81b3pqS2dnRDJ3UEhfaFB2M1NaeTU1T2F6QUlQdHBvdTlNeFhBTHl3RkRhbDYzZmRFSmtmdzlNN3k5cGJSMUFhRDFrb294Z2VXaEFJVjNmMl9seGlqbF9yanUzM2xVaFk1UWM0dE5FUQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-09-23",
+    "date_last_action": "2026-09-23",
+    "last_action_summary": "",
+    "summary": "Article | Canada pushes for global AI oversight board, weighs further rules  POLITICO Pro",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-f8a6b81849ed",
+    "title": "Carney Says Risk of an A.I. Catastrophe Is ‘Above Zero’ - The New York Times",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5NGhRNXN1THpJallNcWdlVkZ6dXhoa2RZYlhSYnRRRHJaMTFNMUR6bEw1VnZEOUoySFREZUV1SlN5V29hRFpuNVdobEVTeTNFT0VKY2hyMFZGVFY5RTBHSVhLV2Q2Z2xqYVpmcVRTVlp6dmU0Q1E?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-09-23",
+    "date_last_action": "2026-09-23",
+    "last_action_summary": "",
+    "summary": "Carney Says Risk of an A.I. Catastrophe Is ‘Above Zero’  The New York Times",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-df1799c48eab",
+    "title": "The State of AI Global Governance and Its Implications for the U.S.-China Summit - CSIS | Center for Strategic and International Studies",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbFFBMHFLWG9laklSXzVCN1QwN2NSbTVpQjNNcFE2NVJ4c3FxeFJLMWxZaVNNcmEwV0pwN1U5bEJvSnVCa3hPM0Y3Y3ltbTJ5RDgtT01FVThFWkpCT3RpUlQtT3dCZjZxcVFONUxsVmlzVzlSVFJXTEttX2FPbENrRVp1cHlPMXZOWllLT1ZXcjRwNDJxQ2pZUw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-09-21",
+    "date_last_action": "2026-09-21",
+    "last_action_summary": "",
+    "summary": "The State of AI Global Governance and Its Implications for the U.S.-China Summit  CSIS | Center for Strategic and International Studies",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-74c52845c28c",
+    "title": "Businesses sidestep AI governance policies as concerns mount - ESG Dive",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CNEJTbXkyeURMT1h0dTRnaDVKRmtoQ1JPLW4wS0xYV01qOVFRQTdXNXV5MFJ2OW95WUVvajlUc1Z4S3Z3TzVjcC1WY1E1M19RWlJrOEZKMm1waGlQaFdBUE5WWjN4U0wxeWhwOTljZWRndnZaYzMwTXlkTQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-09-21",
+    "date_last_action": "2026-09-21",
+    "last_action_summary": "",
+    "summary": "Businesses sidestep AI governance policies as concerns mount  ESG Dive",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-8830dd974d0c",
+    "title": "The Algorithmic Accountability Act: What the Federal Bill Would Require - CASRAI",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOMnoxa3NYZW9yQmxsOE5obnpWYTQ4SDc5ZEFfbTc1eTlVYmRYUjE5TXo3MDI5djlkOEtvQlB3Zk05U0tnTFJweDIwY0lxQUwyRFpMNUNzOHVPM2c0UkZXUERpTmNQdTg?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-09-20",
+    "date_last_action": "2026-09-20",
+    "last_action_summary": "",
+    "summary": "The Algorithmic Accountability Act: What the Federal Bill Would Require  CASRAI",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-035cc6086f2d",
+    "title": "When the Algorithm Recommends, Who Decides? - Modern Ghana",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSXdrRHdqRGpCQzNyVExpZkRfalhaTlVzWEgyQy1vWmEyRVZfWC1OZkJfNDA1NmtTaE93cW8zSVJOMnVHV1dKTnp3TlBHbHU0UXAwcUJ2X0p3ZzRkMnNJZEtpZzhFenprcmdyakduZTNvRWVjamNMSWx1R3d1eDU2NmNHVDFvVnpKcXNFdERic23SAY8BQVVfeXFMUEtwdHE2VTJLVHFXVkxVWEZlT2dfaVJ4OTNRYTVKdl9JQ0E0Z2pKYlRDWWtrZzc5NkpJVjRXVjN5N3lGSmNZcTAzM0M5cnkyM1F2UlFBMXVmT0VQNmtKUTFCQnlrRDFia0NmTlZnVHB3aGRCZkI2OUNDVjB6ZGRGcHU5NzFEMmlMOV9MM0pOTG8?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-09-15",
+    "date_last_action": "2026-09-15",
+    "last_action_summary": "",
+    "summary": "When the Algorithm Recommends, Who Decides?  Modern Ghana",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "fed-register-2026-18612",
+    "title": "Medical Devices; Cardiovascular Devices; Classification of the Cardiovascular Machine Learning-Based Notification Software",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.federalregister.gov/documents/2026/09/11/2026-18612/medical-devices-cardiovascular-devices-classification-of-the-cardiovascular-machine-learning-based",
+    "source_name": "Federal Register",
+    "type": "legislation",
+    "status": "In Force",
+    "domains": [
+      "Healthcare"
+    ],
+    "date_introduced": "2026-09-11",
+    "date_last_action": "2026-09-11",
+    "last_action_summary": "Final amendment; final order.",
+    "summary": "The Food and Drug Administration (FDA) is classifying the cardiovascular machine learning-based notification software into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the cardiovascular machine learning- based notification software. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-9975a8dd739d",
+    "title": "Canada’s AI Strategy for Health Care Won't Work without Oversight to Match - Centre for International Governance Innovation",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbWdKSWJvdzhyNEZwV1pXUW5ZaENQclBtaWZ3bHBWS0FJRzZCMmZEQmpVYnlBZ2pBcWJ2YVNLXzF0OHJZUURNZmY2YllLcVFsX25oWDRxY01BRXZ4dmVvd2otUG5lNVRUdDZLcTA0SHBoMi10T0hOODU4VmpwMW52TkxPQUl0UmZ1RE9NLTVqX01nZ21TWGU5ZDFnaHNLMEFtb2R6alpleTFRYzRncHc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Healthcare"
+    ],
+    "date_introduced": "2026-09-10",
+    "date_last_action": "2026-09-10",
+    "last_action_summary": "",
+    "summary": "Canada’s AI Strategy for Health Care Won't Work without Oversight to Match  Centre for International Governance Innovation",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-b2c1c5b23d39",
+    "title": "Governing Finance in the Algorithmic Era: India's Delicate Balance Between Innovation and Regulation - SCC Online",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUWFTT0RKcExTVU5CVmhHWGQ3NzlsZVBaY2MyTGZyNEE5c1UxWmZTOTc3VXp2Wk1kTnNqcXRLdDJocDRwN3U5TU1neEtHTHk0WVJ0WDNXcDY5Z0IxYkg3VzAxMHY5UVEzMEU4ckRrVFdlMzBsQ2UzazJVNTRIZTNSN1Q1bEk1X05JU0gxcklEOGg?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-09-04",
+    "date_last_action": "2026-09-04",
+    "last_action_summary": "",
+    "summary": "Governing Finance in the Algorithmic Era: India's Delicate Balance Between Innovation and Regulation  SCC Online",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-hr10152-119",
+    "title": "Open-Source AI Leadership Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10152",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Defence/National Security"
+    ],
+    "date_introduced": "2026-08-27",
+    "date_last_action": "2026-08-27",
+    "last_action_summary": "Introduced in House",
+    "summary": "Open-Source AI Leadership ActThis bill requires the Department of Commerce to assess and publish information about risks related to use of certain foreign adversary artificial intelligence (AI) models. The bill also authorizes Commerce to take specified actions to support adoption of U.S. AI models.Specifically, the bill requires Commerce to identify, assess, and make public (as appropriate) any risk associated with the adoption and use of open AI models developed or made available by China, Iran, North Korea, or Russia, or an individual or entity subject to the control thereof. This includes risks related to the confidentiality of personal or proprietary information, the efficacy of features intended to prevent misuse of a model, or the economic or national security of the United States.(An open AI model is an AI model (1) with model weights that are publicly released for download or distribution; or (2) that is distributed under an open license that permits use, modification, and ...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-a93828605001",
+    "title": "Between law and code: Operationalizing responsible AI in public administration - Cambridge University Press & Assessment",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPRkNLWjlJcGVRTFdFdlI3RnFROHV2UjF4UGlOaWUwVEoxbjBkcHlXNVNGSl80dFZGOWtwNVB6bUVxQzZvZ1VWR0g0QWdzUUNza2FtV3d0S2lyYXJYTzFjcGpDenlxY0lTc01zRkQ2dUNiQTM4YWh2ZFlDUXpBaEFSZ2dqbG9DU3V3MUhjZjJZcHdfLTlpeXlZa0tEUU5kaG5YZU5xQVBaSFcyYW1mRFExamV1SElSTE92eUg1aDgzSVFwdlp6bHROYUxyTlF4OHlwZzVaSEZIczZnV2VFaUlQdkRxRVZVa0JQaDNZSTVTZ29DUjE2ZHoyUXplZmljUlNZY09sZ2M1c2htRDZOOXRuMExkc05mRG5jREV3OHFFcHl4aThDU3c?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Education"
+    ],
+    "date_introduced": "2026-08-27",
+    "date_last_action": "2026-08-27",
+    "last_action_summary": "",
+    "summary": "Between law and code: Operationalizing responsible AI in public administration  Cambridge University Press & Assessment",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-a0c2492c712b",
+    "title": "Canada’s National AI Strategy: What It Signals for AI Regulation, Privacy and Online Safety - Fasken",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84UEVqNVBxdmswcnZ2djdUWDAtbHBNdUtoNGVlSW03U2Nib1VRcnJ1NnJtRV9WRHR6X3drSHc1bksyWkEwd0FMOE5PU3U3OWVJMXBGNkdpU00ycTJOeGNLSW5kUkk3NjBJZG84YkNqZUdKUDJ3T3JfSGdUaFVWQQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Privacy"
+    ],
+    "date_introduced": "2026-08-20",
+    "date_last_action": "2026-08-20",
+    "last_action_summary": "",
+    "summary": "Canada’s National AI Strategy: What It Signals for AI Regulation, Privacy and Online Safety  Fasken",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "fed-register-2026-16884",
+    "title": "Solicitation of Nominations for Membership on the NOAA Science Advisory Board (SAB)",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.federalregister.gov/documents/2026/08/19/2026-16884/solicitation-of-nominations-for-membership-on-the-noaa-science-advisory-board-sab",
+    "source_name": "Federal Register",
+    "type": "legislation",
+    "status": "In Progress",
+    "domains": [
+      "Education"
+    ],
+    "date_introduced": "2026-08-19",
+    "date_last_action": "2026-08-19",
+    "last_action_summary": "Notice of solicitation of nominations for membership on the NOAA Science Advisory Board.",
+    "summary": "The NOAA Science Advisory Board (SAB) is the only Federal Advisory Committee with responsibility to advise the Under Secretary of Commerce for Oceans and Atmosphere on long- and short-range strategies for research, education and the application of science to resource management and environmental assessment and prediction. NOAA seeks candidates with expertise in areas relevant to its mission, including Federal, State, and local government; social and behavioral sciences; artificial intelligence and machine learning; high performance computing; data management, including open access and accessibility; uncrewed systems; whale research and conservation; aircraft systems and modernization; and economic analysis, including cost-benefit evaluation of observing systems. NOAA also encourages nominations of qualified mid-career scientists and engineers.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-3ab68f1ca249",
+    "title": "Britain already governs by algorithm. The right to challenge one does not exist. - Resultsense",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeXFwWG9wX253UjlrR1VWV0hwbm81V0N6QXpHQjhCT3gxb2x5ZnNySGpGc2ZYUlVpdkc1S1oxT1pQc1dZNldXaVpBTEc3QVAtWldRRlZxUXdHV0piZ2FoTDl5bTBXeHd0a0U1c1RPTFR6U29Yck8wT0R4X3o2MHdrampWTlRtQkNJZFZNMjlVSk9ocEpoaHhmMS04NVdpSkE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-08-12",
+    "date_last_action": "2026-08-12",
+    "last_action_summary": "",
+    "summary": "Britain already governs by algorithm. The right to challenge one does not exist.  Resultsense",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "fed-register-2026-16231",
+    "title": "9-11 Response and Biometric Entry-Exit Fee for H-1B and L-1 Visas",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.federalregister.gov/documents/2026/08/10/2026-16231/9-11-response-and-biometric-entry-exit-fee-for-h-1b-and-l-1-visas",
+    "source_name": "Federal Register",
+    "type": "legislation",
+    "status": "In Force",
+    "domains": [
+      "Privacy"
+    ],
+    "date_introduced": "2026-08-10",
+    "date_last_action": "2026-08-10",
+    "last_action_summary": "Final rule.",
+    "summary": "The Department of Homeland Security (DHS) is amending the regulations concerning the 9-11 Response and Biometric Entry-Exit Fee for certain H-1B and L-1 Visas (9-11 Biometric Fee). The regulatory changes correct DHS's interpretation of statutory language to require that covered employers submit the 9-11 Biometric Fee for all extension of status petitions, regardless of whether the related fraud prevention and detection fee applies, which includes extension of status petitions that do not involve a change of employer. The 9-11 Biometric Fee continues to apply unchanged to petitions seeking an initial grant of status. The changes also help DHS comply with its congressional mandate to implement a biometric entry-exit system.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-s5254-119",
+    "title": "Civil Nuclear Export Act of 2026",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5254",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Financial Services"
+    ],
+    "date_introduced": "2026-08-05",
+    "date_last_action": "2026-08-05",
+    "last_action_summary": "Introduced in Senate",
+    "summary": "Civil Nuclear Export Act of 2026This bill provides the Export-Import Bank with certain authorities to finance civil nuclear energy exports.Specifically, the bill allows the Export-Import Bank to provide financing for the purchase of&nbsp;liquid metal fast breeder nuclear reactors and nuclear fuel reprocessing facilities if the purchase is&nbsp;otherwise permitted by law.Additionally, the bill expands the China and Transformational Exports Program (CTEP) by making civil nuclear energy eligible for financing under the program. Currently, the bank may extend loans, guarantees, and insurance to advance the comparative leadership of the United States with respect to China in specified export areas (e.g., artificial intelligence, biotechnology, and wireless communications equipment). This bill expands those areas to include civil nuclear energy technologies, materials, services, and related infrastructure&nbsp;and goods.The bill also revises the financial limitation on the outstanding agg...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-s5225-119",
+    "title": "K–12 AI Literacy and Readiness Act of 2026",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5225",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Education"
+    ],
+    "date_introduced": "2026-08-04",
+    "date_last_action": "2026-08-04",
+    "last_action_summary": "Introduced in Senate",
+    "summary": "K-12 AI Literacy and Readiness Act of 2026This bill authorizes states and local educational agencies (LEAs) to&nbsp;use Student Support and Academic Enrichment Grants for programs and activities that support instruction on the use of artificial intelligence (AI). For example,&nbsp;LEAs&nbsp;may use these grants to provide teachers, school librarians, administrators, and others with the knowledge and skills to use (and teach the use of) AI safely, effectively, and responsibly, including through professional development.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-e90282445031",
+    "title": "EU begins enforcing AI Act, putting AI models under the microscope - Help Net Security",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdFdNWjRPYWw3OGwyeTJTbVB3RjlpNDc3TEE1TldTZlB4blhTV0E1NkY5MlhuYmZUMXJjUEZzczR0S1ZmSVVldzVrU0xjSlljT2pqMmo0X3lSam9NU0FpZ0NZN1NJaHJ1VTItNm5YRDhJUThsTld1T0I1NEl3Y0dyTQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-08-04",
+    "date_last_action": "2026-08-04",
+    "last_action_summary": "",
+    "summary": "EU begins enforcing AI Act, putting AI models under the microscope  Help Net Security",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-8353ca930afa",
+    "title": "EU AI Act Enforcement Phase Begins - Wilson Sonsini",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TczVSWlJhQnJMWHBhXzROV1g2V1E5ZTRRcXdPQTNoTUlBbXotTmRvTklJWlYwTW5DUmFuWGR4UkJ4VzlfM2c4SmJNSm9LTXk0dXpHWGctbzFUY05TRVdzakdVU2FlRmdVY2ZzUnd3MUJOVktuMFVURE0xLXo?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-08-03",
+    "date_last_action": "2026-08-03",
+    "last_action_summary": "",
+    "summary": "EU AI Act Enforcement Phase Begins  Wilson Sonsini",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-387fb6a1f363",
+    "title": "Anthropic, OpenAI among firms facing new scrutiny under EU AI Act enforcement powers - CNBC",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZSjkyZXhrLU11dksxVTNxUFlkZEhKdUtQU2dDMUpNUExTNG9PdGFGZFAxY05UamxEWFNlcGYwSWJQOERRV3FwN2F2ZXRHc014bDkwUTh5SktKekgzVFlseWh0WXRfUlBMTkpEMnR6dlp1YWPSAXhBVV95cUxNMFJrbWFkYTFaNGxpVVpScmJ5dVdrZGhMZ0NmZFU4dmdNSnlLa0dVaU1scllBOThZcjFQUXBuazFmMEJNZi1laGVPQjBFZ2UzZ1E3QjQwSE1fa0M2WjM4bUx4N1RKQ2NGMi1RdklGMzh1bTBLR01Ba3Q?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-08-03",
+    "date_last_action": "2026-08-03",
+    "last_action_summary": "",
+    "summary": "Anthropic, OpenAI among firms facing new scrutiny under EU AI Act enforcement powers  CNBC",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-20ece0fe4847",
+    "title": "AI Act enforcement begins as EU introduces new transparency rules for artificial intelligence - Innovation News Network",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbVBtMDJRSHcwMDBidDJHcW1pQTFSUG1xN3hWZl93Sng0bkRLNVY3bXd4UWpQbHY1RjQxdllMZmhCRWpObHVpZmREZFR2ZW1VLUxzRmJCWUlaZ1hOaEhBV0FuUkJqaGpxbXlNNHpBczhVejk4eDY0S28yN05VbDJHazc0b1RJeHF2RU5kRw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-08-03",
+    "date_last_action": "2026-08-03",
+    "last_action_summary": "",
+    "summary": "AI Act enforcement begins as EU introduces new transparency rules for artificial intelligence  Innovation News Network",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-1b7c1d883638",
+    "title": "Safer and more transparent AI - European Commission",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSlN5RVJzSUFVbWg5czFUM3pCWXd0V1N6am13QnFrMFdMd0JUeTRqeTNLYWRhczhQanhFQXN2cGxOS0JUNzhpSDd5MVlWRzRfOWpiTF95TDh6Tk1GejlnaU9qT3BiY2FoV2Y5VldIUGZKQWNkdmpJc1JtRl9kWk00eGtYUWVtZWVqb2M2UzVMbGJEVVJpblpv?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-08-02",
+    "date_last_action": "2026-08-02",
+    "last_action_summary": "",
+    "summary": "Safer and more transparent AI  European Commission",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-4fcf156a65af",
+    "title": "EU AI Act compliance deadline is here: What to watch - TechTarget",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWmNuRWdOcWhydE1UbEotTW5CTW1yd3pwb1FTWDVaWC1OYjJjLW84NmdqYkVQS3NkTGR2N0dkZklYWmlXZWN5Ujg2QThERW9NREZIMm1iUUt1cUNuUXBlRDNJM0g0ZUlxSDlXTDZ3N1hfbjVPb0xLR253Nl9rTGUxSE4zVEpMelFoMEtrb2FUYi05RktXY0E?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-07-30",
+    "date_last_action": "2026-07-30",
+    "last_action_summary": "",
+    "summary": "EU AI Act compliance deadline is here: What to watch  TechTarget",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-hr9899-119",
+    "title": "Afghanistan TPS Act of 2026",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/9899",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Criminal Justice",
+      "Privacy",
+      "Defence/National Security"
+    ],
+    "date_introduced": "2026-07-23",
+    "date_last_action": "2026-07-23",
+    "last_action_summary": "Introduced in House",
+    "summary": "Afghanistan TPS Act of 2026This bill grants Temporary Protected Status (TPS) to eligible nationals of Afghanistan. TPS makes protected individuals eligible for work authorization, prevents their detention on the basis of their immigration status, and precludes their removal from the United States.To be eligible for&nbsp;TPS, an Afghan national mustremain continuously present in the United States after the date of enactment of this bill;&nbsp;be admissible as an immigrant;&nbsp;and&nbsp;register for&nbsp;TPS using established procedures, such as by submitting biometric and biographic data and completing criminal and national security background checks.In order to travel abroad, a&nbsp;TPS recipient under this bill must receive prior consent from the Department of Homeland Security by&nbsp;establishing that emergency and extenuating circumstances beyond the individual’s control require a brief, temporary trip abroad.This designation begins on the date of enactment of this bill and end...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-a1d4782dd501",
+    "title": "Illusion of AI neutrality: Predictive policing, algorithmic accountability and constitutional rights - Law360 Canada",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOHFnbUNrUlhQYXdNYk13aHEyS1hNdDF3VVNubHZiYjJseW4wc0M5bXV5NTdLNmJLZDdLX2tTR0FvSWxMY2ozUi1TRmw2dndvM09YcE1RaVpLVm5lbG55VU1mNi1xclpwbTdZOGYzWDFzcG1Id05KbW9ibzlDRERFYkdTTzh1MHM3dk9VN0lWYUJOLUR4TGpYX29LZFgwLV9seUFQWWNaVjQzMXFNbkxXX1Q3Rjd1SDl3Q3hfaTg4RW5ERGc2QW03Y2lZbmN6LVJKZ043ZVJVb9IBWEFVX3lxTE1ZQ2pheGpBUE5mYUNGQjFZRWxRbmhIR0hPU0I5SEItTU9qR2pRZVEtLUpwTXBXSHI3YzZiUWw0Rk02T0kyZlk0MnU0bUlnTWRReS02bUZ5bjk?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Criminal Justice"
+    ],
+    "date_introduced": "2026-07-23",
+    "date_last_action": "2026-07-23",
+    "last_action_summary": "",
+    "summary": "Illusion of AI neutrality: Predictive policing, algorithmic accountability and constitutional rights  Law360 Canada",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "fed-register-2026-14585",
+    "title": "Request for Nominations for Members To Serve on National Institute of Standards and Technology Federal Advisory Committees",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.federalregister.gov/documents/2026/07/20/2026-14585/request-for-nominations-for-members-to-serve-on-national-institute-of-standards-and-technology",
+    "source_name": "Federal Register",
+    "type": "legislation",
+    "status": "In Progress",
+    "domains": [
+      "Criminal Justice",
+      "Privacy"
+    ],
+    "date_introduced": "2026-07-20",
+    "date_last_action": "2026-07-20",
+    "last_action_summary": "Notice.",
+    "summary": "The National Institute of Standards and Technology (NIST or Institute) invites and requests nomination of individuals for appointment to seven existing Federal Advisory Committees (Committees): Advisory Committee on Earthquake Hazards Reduction; Board of Overseers of the Malcolm Baldrige National Quality Award; Information Security and Privacy Advisory Board; Manufacturing Extension Partnership Advisory Board; National Artificial Intelligence Advisory Committee, including the National Artificial Intelligence Advisory Committee's Subcommittee on Artificial Intelligence and Law Enforcement; National Construction Safety Team Advisory Committee; and Visiting Committee on Advanced Technology. NIST will consider nominations received in response to this notice for appointments to the Committees, in addition to nominations already received in response to previous notices and other solicitations including unsolicited nominations. Registered Federal lobbyists may only serve as Representatives...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-b07858b3ab33",
+    "title": "Compliance and Enforcement in Global AI Regulation: EU AI Act Risks and International Regulatory Challenges - Foley & Lardner LLP",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPc3VkMGJRYWRSR2dTdmF3OTJCOGJMcFdZWW5VaTMyajFyUUN4RTNVQ19oVWlrMFRzU1Q4MXpTQXNIT0pvS19fMzVoUHBkanppQWdUbnJETVFoUXNzOFJNRnJpQXZNTF9RMHBMNE5KZVZWMUVEZS0wejI1OUl6ZkM1enpoN25VZUNFSGxIWGhPZFpVVHVaTGJBRF95ZWVtcGhkdzktTS0ybUtlMnNSYnRiSVJqSzI0b2RaTlR2QV90elRMOV9sT29SY3lIQUl6cDUtTXdfbUtMSlBXcHNEQU1XMlFnczdvdVVrM1ZmRDZ0SHI?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-07-08",
+    "date_last_action": "2026-07-08",
+    "last_action_summary": "",
+    "summary": "Compliance and Enforcement in Global AI Regulation: EU AI Act Risks and International Regulatory Challenges  Foley & Lardner LLP",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "fed-register-2026-13628",
+    "title": "Policy Statement Concerning the Suppression of Accuracy in Artificial Intelligence Systems",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.federalregister.gov/documents/2026/07/07/2026-13628/policy-statement-concerning-the-suppression-of-accuracy-in-artificial-intelligence-systems",
+    "source_name": "Federal Register",
+    "type": "legislation",
+    "status": "In Progress",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-07-07",
+    "date_last_action": "2026-07-07",
+    "last_action_summary": "Proposed policy statement; request for comments.",
+    "summary": "The Federal Trade Commission (\"Commission\") is proposing a policy statement regarding the application of the prohibition on deceptive acts or practices in section 5 of the Federal Trade Commission Act to companies that market artificial intelligence (\"AI\") systems.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-581bcab4c1ed",
+    "title": "Colorado AI Law Reset: Discrimination Duty Dropped, Disclosure Takes Its Place - Tech Times",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbUFOVHRwNXk3REdOdXp1TUVxTHVVZnNLczNadS1hcXFmRzloejJzMzRaTTJzdkNjdWFzeF9la19PZ24zS3VIUzBCYjN5U1pMNXRJUlpGeTMxYy1vdW1QU29TakE4emxqdmpWbDF5VnBBRU03U2VURk4yWnlGYzlnbk9PTnFrRlY0M3cxMXhYTW9IRlNqdG8wSTU2eFdMUjMwSC1YQUlhTFU3VUM1dmVrWHh3SXpSWjNNbXJlRWhZX2dOSVdPTlYwbm1mQQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-07-01",
+    "date_last_action": "2026-07-01",
+    "last_action_summary": "",
+    "summary": "Colorado AI Law Reset: Discrimination Duty Dropped, Disclosure Takes Its Place  Tech Times",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-hr9501-119",
+    "title": "AI Tax Integrity Act of 2026",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/9501",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-06-29",
+    "date_last_action": "2026-06-29",
+    "last_action_summary": "Introduced in House",
+    "summary": "AI Tax Integrity Act of 2026This bill requires the Internal Revenue Service to establish a pilot program to use artificial intelligence to identify inaccurate federal tax returns. Upon completion of the pilot program, the Government Accountability Office must submit a report to Congress describing theaggregate amount of improper tax refunds or reduced tax liability attributable to fraud detected by the pilot program,aggregate amount recovered as a result of the pilot program, andaccuracy of the artificial intelligence tools used in the pilot program in identifying fraudulent federal tax returns.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-hr4801-119",
+    "title": "Unleashing AI Innovation in Financial Services Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/4801",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Financial Services"
+    ],
+    "date_introduced": "2026-06-24",
+    "date_last_action": "2026-06-24",
+    "last_action_summary": "Reported to House",
+    "summary": "Unleashing AI Innovation in Financial Services Act This bill allows regulated financial entities to test artificial intelligence (AI) projects under waived or modified regulations upon the approval of an application by the appropriate federal financial regulatory agency. These agencies must establish AI innovation labs to enable such projects.Under the bill, regulated entities may engage in AI test projects associated with financial products, services, or activities. Regulated entities must apply to the appropriate agency with a description and proposed duration of the AI test project, propose an alternative compliance strategy, and explain how the AI test project serves the public interest and does not present certain risks.&nbsp;The alternative compliance strategy must include several elements, such as (1) identifying a regulation issued by an agency that the regulated entity requests to be waived or modified and (2) proposing an alternative method of compliance with the regulatio...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-hr2152-119",
+    "title": "AI PLAN Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/2152",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Financial Services"
+    ],
+    "date_introduced": "2026-06-24",
+    "date_last_action": "2026-06-24",
+    "last_action_summary": "Reported to House",
+    "summary": "Artificial Intelligence Practices, Logistics, Actions, and Necessities Act or the AI PLAN ActThis bill requires the Department of the Treasury, the Department of Homeland Security (DHS), and the Department of Commerce to submit a report on the risks posed by the use of artificial intelligence in the commission of financial crimes by adversarial actors.The report mustdescribe interagency, intergovernmental, and public-private partnership activities, policies, and procedures to defend U.S. interests against the national and economic security risks posed by the use of artificial intelligence in the commission of financial crimes;&nbsp;provide a list of readily available resources that can be immediately deployed by federal agencies to combat these risks, andprovide a list of resources needed by federal agencies to combat these risks.Risks that must be considered by the report include deepfakes, voice cloning, foreign election interference, synthetic identities, false flags that disrupt...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-s4591-119",
+    "title": "NO FAKES Act of 2026",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4591",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-06-24",
+    "date_last_action": "2026-06-24",
+    "last_action_summary": "Reported to Senate",
+    "summary": "Nurture Originals, Foster Art, and Keep Entertainment Safe Act of 2026 or the NO FAKES Act of 2026This bill creates a federal intellectual property right to protect individuals from unauthorized digital replicas (e.g., digital content made using generative artificial intelligence) of their voice and visual likeness.Specifically, the bill gives each individual or right holder the right to authorize (1) the use of a digital replica embodying the individual's voice or visual likeness, or (2) the use of the individual's voice or visual likeness&nbsp;for a product or service requiring authorization to avoid liability&nbsp;under the bill. This property right is not assignable during the individual’s lifetime but is licensable and does not expire upon the death of the individual.Generally, any individual or entity that engages in specified prohibited activities (e.g., distributing a digital replica without authorization) shall be liable in a civil action and subject to related penalties.&n...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-f153cb249a8e",
+    "title": "EU AI Act Transparency Obligations: Preparing for Compliance by 2 August 2026 - Sidley Austin",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcV81SG5FbkstMmh0aGpuNnpvc1FXTTN3VVE1M0Vxd3pJUTEybmtta1NPOE8wb0hYRXRjdmV3dGVtVUstLVIxczNOZjdZNkw5SWlmbnpxTWZfeVZDV3VlSVoyWXhfUFJVYmNsZDI2RjR4dUxZNjM2VTB6cVhFQTdJVXFlU2Rwa2FkRTI4NWFtdmgxb2RXVm8waDZmcGJxZ05HVGEtWDdZVGg5WHBrWWltcFdWTGlaQ3RCOFQ0?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-06-24",
+    "date_last_action": "2026-06-24",
+    "last_action_summary": "",
+    "summary": "EU AI Act Transparency Obligations: Preparing for Compliance by 2 August 2026  Sidley Austin",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-hr9363-119",
+    "title": "AI Security and Innovation Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/9363",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-06-18",
+    "date_last_action": "2026-06-18",
+    "last_action_summary": "Introduced in House",
+    "summary": "AI Security and Innovation ActThis bill establishes a Center for Artificial Intelligence (AI) Security and Innovation within the National Institute of Standards and Technology (NIST) to evaluate and address AI-related security risks.&nbsp;The bill provides statutory authority for many of the functions of NIST’s existing Center for Advancing Innovation and Standards for Super Intelligence.Under the bill, the center must establish criteria to identify AI systems for evaluation.&nbsp;The center must enter into voluntary agreements with appropriate entities to evaluate these systems for potential risks to national or economic security. The center must assess  systems developed in the United States and in certain foreign adversary nations (i.e., China, Iran, North Korea, and Russia). The center must carry out a program for benchmarking AI capabilities and limitations over time. (A June 2026 executive order directs other federal agencies, in consultation with NIST, to develop a similar, c...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-hr9372-119",
+    "title": "Data Infrastructure Energy Measurement and Standards Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/9372",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-06-18",
+    "date_last_action": "2026-06-18",
+    "last_action_summary": "Introduced in House",
+    "summary": "Data Infrastructure Energy Measurement and Standards ActThis bill requires the National Institute of Standards and Technology (NIST) to carry out a program to inform the development of best practices, technical standards, and other resources for measuring workloads and energy and water use of data centers, including measurements relating to training and processing of&nbsp;artificial intelligence models.Specifically, NIST mustdevelop or identify best practices and other resources for such measurements, taking into account specified factors such as workload type and system configuration;conduct research and testing to improve the accuracy, timeliness, and reliability of such measurements;study data needs for energy and water demand forecasting and other research; andsupport the development of standardized metrics and data sharing mechanisms to promote improved energy and water demand forecasting.Further, NIST must coordinate with the Department of Energy to ensure applicable metrics a...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-hr9339-119",
+    "title": "Affordable Innovation for the Grid Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/9339",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-06-18",
+    "date_last_action": "2026-06-18",
+    "last_action_summary": "Introduced in House",
+    "summary": "Affordable Innovation for the Grid ActThis bill directs the Department of Energy to assess and report on the use of artificial intelligence and high-performance computing technologies to enhance the capacity, reliable operation, and operational efficiency of the bulk-power system.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-hr9334-119",
+    "title": "Workforce for AI Trust Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/9334",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Employment",
+      "Education"
+    ],
+    "date_introduced": "2026-06-18",
+    "date_last_action": "2026-06-18",
+    "last_action_summary": "Introduced in House",
+    "summary": "Workforce for AI Trust ActThis bill provides for various workforce development and research programs related to artificial intelligence (AI).For example, the bill authorizes the National Institute of Standards and Technology (NIST) to support education and workforce development activities to expand careers in the AI workforce. Further, the bill requires NIST to develop a common system for describing and classifying AI-related tasks, knowledge, and skills that can be used to develop job descriptions or competency areas (an AI workforce framework). NIST must develop guidelines for using the framework and take other steps to support external use (e.g., through outreach and dissemination to AI education programs).Separately, the National Science Foundation (NSF) may make awards through eligible institutions of higher education to support graduate and postdoctoral research fellowships across disciplines (including in&nbsp;social science and humanities) related to trustworthy AI. NSF may ...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-hr9333-119",
+    "title": "AI Flaw Reporting and Security Enhancement Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/9333",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Education"
+    ],
+    "date_introduced": "2026-06-18",
+    "date_last_action": "2026-06-18",
+    "last_action_summary": "Introduced in House",
+    "summary": "AI Flaw Reporting and Security Enhancement ActThis bill establishes a program to facilitate the voluntary reporting and tracking of artificial intelligence (AI) flaws, to be administered by the National Institute of Standards and Technology (NIST).In carrying out this program, NIST must seek to convene various stakeholders to establish common definitions for terms related to AI flaws and criteria for the classification of AI flaws (e.g., security-related flaws and safety-related flaws). The group must also support the development of technical standards and guidance related to detecting, managing, and disclosing AI flaws and prioritizing the remediation of such flaws.Further, NIST must develop, or enter into cooperative agreements with institutions of higher education or research institutions to develop, infrastructure for the voluntary reporting, collection, and tracking of AI flaws. This must include a national database of AI flaws or the modification of an existing national databa...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-hr8671-119",
+    "title": "Bank Fraud Technology Advancement Act of 2026",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/8671",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Financial Services"
+    ],
+    "date_introduced": "2026-06-18",
+    "date_last_action": "2026-06-18",
+    "last_action_summary": "Reported to House",
+    "summary": "Bank Fraud Technology Advancement Act of 2026This bill directs federal banking agencies (the Office of the Comptroller of the Currency, the Federal Deposit Insurance Corporation, the Federal Reserve Board, and the National Credit Union Administration) to jointly study and report on the use of advanced fraud detection technology by insured depository institutions and credit unions.The study must evaluate, among other topics, the current use and effectiveness of this technology, access by community financial institutions to such technology, and the use and governance of artificial intelligence and machine learning in detecting fraud.Federal banking agencies must report all findings, determinations, and legislative recommendations to the appropriate congressional committees and make the report publicly available.The bill also allows federal banking agencies to jointly establish a temporary pilot program to facilitate community financial institution access to advanced fraud detection to...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "fed-register-2026-12205",
+    "title": "General Services Acquisition Regulation; Acquisition of Information and Communication Technology; Notice of Listening Sessions and Request for Comments",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.federalregister.gov/documents/2026/06/17/2026-12205/general-services-acquisition-regulation-acquisition-of-information-and-communication-technology",
+    "source_name": "Federal Register",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-06-17",
+    "date_last_action": "2026-06-17",
+    "last_action_summary": "Proposal; request for comments.",
+    "summary": "The General Services Administration (GSA) is seeking public comment on the draft of a new General Services Administration Acquisition Regulation (GSAR) clause regarding basic safeguarding of data within Large Language Model Artificial Intelligence Systems (LLMs). Due to the complexity of the issue, GSA is publishing this notification and draft clause to gather feedback from stakeholders before taking future action (e.g., deviation and/or formal rulemaking).",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "fed-register-2026-12166",
+    "title": "Medical Devices; Radiology Devices; Classification of the Radiological Machine Learning-Based Quantitative Imaging Software With Predetermined Change Control Plan",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.federalregister.gov/documents/2026/06/17/2026-12166/medical-devices-radiology-devices-classification-of-the-radiological-machine-learning-based",
+    "source_name": "Federal Register",
+    "type": "legislation",
+    "status": "In Force",
+    "domains": [
+      "Healthcare"
+    ],
+    "date_introduced": "2026-06-17",
+    "date_last_action": "2026-06-17",
+    "last_action_summary": "Final amendment; final order.",
+    "summary": "The Food and Drug Administration (FDA) is classifying the radiological machine learning-based quantitative imaging software with predetermined change control plan into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the radiological machine learning-based quantitative imaging software with predetermined change control plan. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-hr9326-119",
+    "title": "USA Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/9326",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-06-15",
+    "date_last_action": "2026-06-15",
+    "last_action_summary": "Introduced in House",
+    "summary": "Utilize Standards for All Act or the USA ActThis bill requires the National Institute of Standards and Technology (NIST) to support U.S. involvement in the development of standards for artificial intelligence (AI) and other critical and emerging technologies through briefings, pilot programs, and other activities.Specifically, NIST must (1) brief Congress on opportunities for the federal government to support industry-led efforts to develop technical standards for AI and other critical and emerging technologies, (2) establish a web portal to inform U.S. industries and federal agencies of international efforts and opportunities to develop such standards, and (3) establish a five-year pilot program and award associated grants to support stakeholder meetings in the&nbsp;U.S. on developing such standards.NIST must also advance the principles of openness, due process, and consensus in the development of international standards and promote coordination among federal agencies with respect ...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-s4784-119",
+    "title": "National Defense Authorization Act for Fiscal Year 2027",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Healthcare",
+      "Defence/National Security"
+    ],
+    "date_introduced": "2026-06-15",
+    "date_last_action": "2026-06-15",
+    "last_action_summary": "Reported to Senate",
+    "summary": "National Defense Authorization Act for Fiscal Year 2027This bill sets forth policies and authorities for FY2027 for Department of Defense (DOD) programs, activities, and military construction as well as the national security programs of the Department of Energy (DOE).Among other elements, the billauthorizes the procurement of various items, including aircraft and ships;sets active duty and reserve component personnel strength levels;sets policy regarding various aspects of military health care and military compensation;sets policy regarding DOD acquisitions and acquisition management, including contracting authorities;sets policy for various matters related to DOD interactions with foreign nations, including matters concerning the Middle East, Europe, and the Indo-Pacific;sets policy for various matters related to DOD cyber operations, cyber forces, cybersecurity, and artificial intelligence;requires DOD to review certain materials (including boron carbide, copper foil, and syntheti...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-hr8800-119",
+    "title": "National Defense Authorization Act for Fiscal Year 2027",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/8800",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Healthcare",
+      "Defence/National Security"
+    ],
+    "date_introduced": "2026-06-15",
+    "date_last_action": "2026-06-15",
+    "last_action_summary": "Reported to House",
+    "summary": "National Defense Authorization Act for Fiscal Year 2027This bill sets forth policies and authorities for FY2027 for Department of Defense (DOD) programs, activities, and military construction as well as the national security programs of the Department of Energy (DOE).Among other elements, the billauthorizes the procurement of various items, including aircraft and ships;sets active duty and reserve component personnel strength levels;sets policy regarding various aspects of military health care and military compensation;sets policy regarding DOD acquisitions and acquisition management, including contracting authorities and the acquisition workforce;sets policy for various matters related to DOD interactions with foreign nations, including matters concerning Israel, Europe, and the Indo-Pacific;sets policy for various matters related to DOD cybersecurity and artificial intelligence;requires DOD to include projected demand for foreign military sales in certain contexts, including munit...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-hr9129-119",
+    "title": "GUARD Act of 2026",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/9129",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Defence/National Security"
+    ],
+    "date_introduced": "2026-06-03",
+    "date_last_action": "2026-06-03",
+    "last_action_summary": "Introduced in House",
+    "summary": "Guarding the U.S. against Adversarial Robotics Dominance Act of 2026 or the GUARD Act of 2026This bill requires robotics communications equipment and services associated with certain countries of concern to be reviewed for potential risk to U.S. national security. Equipment or services found to pose an unacceptable risk must be added to the Federal Communications Commission’s Covered List. Under current law, equipment and services on this list are subject to various restrictions, including a general prohibition on the import or sale of listed equipment in the United States.Under the bill, covered robotics communications equipment or services means any humanoid or quadruped robot, or related software, that is (1) communications software or equipment, and (2) produced or provided by an entity located in or subject to the influence or control of China, Cuba, Iran, North Korea, Russia, or Syria (or an affiliate of such an entity).Specifically, within one year of enactment, one of severa...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-hr915-119",
+    "title": "Small Business Technological Advancement Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/915",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Financial Services"
+    ],
+    "date_introduced": "2026-06-03",
+    "date_last_action": "2026-06-03",
+    "last_action_summary": "Reported to House",
+    "summary": "Small Business Technological Act of 2025This bill authorizes the Small Business Administration (SBA) to finance under the 7(a) loan program business software or cloud computing services that facilitate business operations, product or service delivery, payroll processing, human resources functions, sales and billing functions, or accounting or tracking of inventory. Such software or services include business tools that utilize artificial intelligence.The 7(a) loan program is the SBA's primary business loan program that provides loan guaranties for participating lenders to provide financing to small businesses that are otherwise unable obtain reasonable credit terms.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-hr8881-119",
+    "title": "SBA Artificial Intelligence Utilization Act of 2026",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/8881",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-06-03",
+    "date_last_action": "2026-06-03",
+    "last_action_summary": "Reported to House",
+    "summary": "SBA Artificial Intelligence Utilization Act of 2026This bill requires the Small Business Administration (SBA) to annually report on the SBA's&nbsp;use of artificial intelligence and machine learning.The report must include information about&nbsp;(1) the benefits and risks posed by the SBA's use of artificial intelligence and machine learning; and (2)&nbsp;measures that the SBA can take to identify, evaluate, and manage such benefits and risks, including explanations of how the SBA can retain human involvement in decisions informed by the&nbsp;use of artificial intelligence or machine learning.Additionally, not later than 30 days after submitting each report, the SBA must brief the&nbsp;House Committee on Small Business and the Senate Committee on Small Business and Entrepreneurship about the report.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "fed-register-2026-11136",
+    "title": "Revision of Agency Information Collection Activity Under OMB Review: TSA PreCheck® Application Program",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.federalregister.gov/documents/2026/06/03/2026-11136/revision-of-agency-information-collection-activity-under-omb-review-tsa-precheck-application-program",
+    "source_name": "Federal Register",
+    "type": "legislation",
+    "status": "In Progress",
+    "domains": [
+      "Privacy",
+      "Transportation"
+    ],
+    "date_introduced": "2026-06-03",
+    "date_last_action": "2026-06-03",
+    "last_action_summary": "30-Day notice.",
+    "summary": "This notice announces that the Transportation Security Administration (TSA) has forwarded the Information Collection Request (ICR), Office of Management and Budget (OMB) control number 1652-0059, abstracted below to OMB for review and approval of a revision of the currently approved collection under the Paperwork Reduction Act (PRA). The ICR describes the nature of the information collection and its expected burden. The collection involves the submission of biographic and biometric information by TSA PreCheck[supreg] Application Program or U.S. Customs and Border Protection (CBP) Trusted Traveler Program individuals enrolling in MyTSA PreCheck ID <SUP>TM</SUP>, TSA's Customer Service Portal, and Seamless Identity Automation.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-hr8994-119",
+    "title": "Protect Working Musicians Act of 2026",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/8994",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-05-21",
+    "date_last_action": "2026-05-21",
+    "last_action_summary": "Introduced in House",
+    "summary": "Protect Working Musicians Act of 2026This bill allows certain individual music creator owners to collectively negotiate music licensing terms with dominant online music distribution platforms or companies engaged in development or deployment of generative artificial intelligence, including the right to collectively refuse to license their music to such platforms or companies.Individual music creator owners include musicians, producers, and technicians who own the copyright to a recording and either (1) earned less than $1 million in associated revenues during the prior year, or (2) qualify as a record production and distribution small business.Dominant online music distribution platforms include interactive online services with annual revenues from music distribution of more than $100 million. Generative artificial intelligence includes artificial intelligence systems that are capable of producing novel text, video, images, audio, and other media based on prompts or other forms of i...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-hr8915-119",
+    "title": "NO FAKES Act of 2026",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/8915",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-05-20",
+    "date_last_action": "2026-05-20",
+    "last_action_summary": "Introduced in House",
+    "summary": "Nurture Originals, Foster Art, and Keep Entertainment Safe Act of 2026 or the NO FAKES Act of 2026This bill creates a federal intellectual property right to protect individuals from unauthorized digital replicas (e.g., digital content made using generative artificial intelligence) of their voice and visual likeness.Specifically, the bill gives each individual or right holder the right to authorize the use of the individual's voice or visual likeness (1) in a digital replica, or (2)&nbsp;for a product or service requiring authorization to avoid liability&nbsp;under the bill. This property right is not assignable during the individual’s lifetime but is licensable and does not expire upon the death of the individual.Generally, any individual or entity that engages in specified prohibited activities (e.g., distributing a digital replica without authorization) shall be liable in a civil action and subject to related penalties.&nbsp;The bill exempts specified uses from liability, such as ...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-hr8893-119",
+    "title": "Protecting Consumers from Deceptive AI Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/8893",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Privacy"
+    ],
+    "date_introduced": "2026-05-19",
+    "date_last_action": "2026-05-19",
+    "last_action_summary": "Introduced in House",
+    "summary": "Protecting Consumers from Deceptive AI ActThis bill requires the National Institute of Standards and Technology (NIST) to establish task forces to support the development of technical standards and guidelines for identifying content created using artificial intelligence (AI).Specifically, the task forces must address (1) identifying and labeling audio, visual, or text-based content created or substantially modified using generative AI; and (2) providing content provenance metadata, watermarking, digital fingerprinting, and other relevant technical measures. (Content provenance is information about the origin and history of digital content.)The task forces must consider issuing guidance for online platforms on storing and displaying content provenance data and metadata in a manner that preserves privacy (e.g., by informing users when they are sharing content that contains content provenance data or metadata).To the extent possible, the output of these task forces should inform the de...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-hr8747-119",
+    "title": "K–12 AI Literacy and Readiness Act of 2026",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/8747",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Education"
+    ],
+    "date_introduced": "2026-05-12",
+    "date_last_action": "2026-05-12",
+    "last_action_summary": "Introduced in House",
+    "summary": "K-12 AI Literacy and Readiness Act of 2026This bill authorizes states and local educational agencies (LEAs) to&nbsp;use Student Support and Academic Enrichment Grants for programs and activities that support instruction on the use of artificial intelligence (AI). For example,&nbsp;LEAs&nbsp;may use these grants to provide teachers, school librarians, administrators, and others with the knowledge and skills to use (and teach the use of) AI safely, effectively, and responsibly, including through professional development.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-s3062-119",
+    "title": "GUARD Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3062",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Criminal Justice"
+    ],
+    "date_introduced": "2026-05-11",
+    "date_last_action": "2026-05-11",
+    "last_action_summary": "Reported to Senate",
+    "summary": "Guidelines for User Age-verification and Responsible Dialogue Act of 2026 or the GUARD ActThis bill establishes requirements for and limitations on entities that provide publicly available&nbsp;artificial intelligence (AI) chatbots, including AI companions.Under the bill, an&nbsp;AI chatbot is an application or program that simulates human conversation by generating responses to user prompts. An AI companion is a type of AI chatbot that simulates a sustained interpersonal relationship or emotional interaction with the user.The bill makes it a federal crime to provide an AI&nbsp;chatbot&nbsp;that exposes minors to sexual content or encourages minors to commit suicide or carry out nonsuicidal self-injury, unlawful physical or sexual violence, or homicide. A violation is subject to a criminal fine of up to $250,000 per offense.Additionally, the bill prohibits minors from accessing AI companions. Under the bill, an entity that provides an AI chatbot must require each individual who acce...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-s4414-119",
+    "title": "LIFT AI Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4414",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Education"
+    ],
+    "date_introduced": "2026-04-28",
+    "date_last_action": "2026-04-28",
+    "last_action_summary": "Introduced in Senate",
+    "summary": "Literacy in Future Technologies Artificial Intelligence Act or the LIFT AI ActThis bill authorizes the National Science Foundation&nbsp;to make merit-based grants to institutions of higher education, nonprofit organizations, and consortia of such entities to support artificial intelligence (AI) literacy for K-12 students and educators. Grants may be used for research and development of educational curricula, instructional material, professional development for teachers, and evaluation methods for AI literacy at the K-12 level.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
     "id": "news-cdbf49686a75",
     "title": "Trump White House Pressures Republican States to Kill or Neuter AI Bills - WSJ",
     "jurisdiction": "United States — Federal",
@@ -6463,6 +9131,25 @@
     "date_last_updated": "2026-04-09"
   },
   {
+    "id": "congress-gov-s4214-119",
+    "title": "Artificial Intelligence Data Center Moratorium Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4214",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Employment"
+    ],
+    "date_introduced": "2026-03-25",
+    "date_last_action": "2026-03-25",
+    "last_action_summary": "Introduced in Senate",
+    "summary": "Artificial Intelligence Data Center Moratorium ActThis bill prohibits building or upgrading artificial intelligence (AI) data centers until laws regulating AI and AI data centers are enacted. It also restricts the export of AI-related computing hardware to countries without similar laws in effect.Specifically, no AI data center may be constructed or upgraded until laws are enacted (1) subjecting AI products to prerelease federal review and approval for safety and effectiveness, and (2) ensuring that AI-related economic gains benefit workers and the people of the United States (including by preventing AI-related job loss).&nbsp;Further, with respect to AI data centers built or upgraded after the moratorium ends, these laws must ensuresuch centers do not increase consumers’ utility bills and do not harm the environment;affected communities are empowered to approve or reject construction or upgrades;such centers create union jobs subject to labor standards; andno government subsidy is ...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
     "id": "news-74e1f8aec419",
     "title": "White House Releases National AI Policy Framework - K&L Gates",
     "jurisdiction": "United States — Federal",
@@ -7052,6 +9739,25 @@
     "summary": "Europe Is Looking To Water Down AI Protections. It Should Reinforce Them.  Tech Policy Press",
     "date_first_seen": "2026-04-10",
     "date_last_updated": "2026-04-10"
+  },
+  {
+    "id": "congress-gov-hr7972-119",
+    "title": "Taxpayer Workforce Modernization Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/7972",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Financial Services"
+    ],
+    "date_introduced": "2026-03-18",
+    "date_last_action": "2026-03-18",
+    "last_action_summary": "Introduced in House",
+    "summary": "Taxpayer Workforce Modernization ActThis bill requires the Internal Revenue Service to establish a fellowship program to recruit qualified data scientists and a task force, which includes such fellows, to supportaudit case selection and effectiveness,efforts to address offshore tax evasion,use of artificial intelligence and data&nbsp;analytics in tax administration, andvarious training and educational efforts.The bill defines a qualified data scientist as a professional who has demonstrated skills applying advanced&nbsp;analytics, statistical modeling, or machine learning in complex regulatory, financial, or compliance environments while working alongside tax law specialists and other tax subject matter experts.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
   },
   {
     "id": "news-8dd872e57cea",
@@ -7700,6 +10406,25 @@
     "date_last_updated": "2026-04-06"
   },
   {
+    "id": "congress-gov-hr7757-119",
+    "title": "KIDS Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/7757",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Privacy"
+    ],
+    "date_introduced": "2026-03-03",
+    "date_last_action": "2026-03-03",
+    "last_action_summary": "Introduced in House",
+    "summary": "Kids Internet and Digital Safety Act or the KIDS ActThis bill requires specified online platforms to establish safeguards for minors. The safeguards include (1) limiting access to specified sexual material, (2) providing parental controls on social media and online video game platforms, and (3) requiring artificial intelligence (AI)&nbsp;chatbots to disclose certain information to users who are minors.First, publicly available online platforms on which more than one-third of the content is considered sexual material harmful to minors under the bill&nbsp;must adopt technology to identify minors and prevent them from accessing such material.Next,&nbsp;social media platforms must (1) implement default settings for minors that limit compulsive usage features and the ability of other users to communicate with minors, and (2) provide tools for parents to manage the privacy and account settings of a minor. Social media platforms may not allow ephemeral messaging features for minors.The bil...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
     "id": "news-65659ab88f1b",
     "title": "When should AI companies alert police? What the Tumbler Ridge tragedy reveals about regulating AI - CBC",
     "jurisdiction": "International",
@@ -8002,6 +10727,25 @@
     "summary": "Danger was flagged, but not reported: What the Tumbler Ridge tragedy reveals about Canada’s AI governance vacuum  The Conversation",
     "date_first_seen": "2026-04-25",
     "date_last_updated": "2026-04-25"
+  },
+  {
+    "id": "news-1a5fa9327387",
+    "title": "New York City And State Have Passed AI Laws—Now Communities Must Lead - Health Affairs",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMDFVdndQVWdEeEtpR1F1ZGMxelRyNTR2VV9LLUhrNUJ3WGEwUWt2T0ZTQVFSaGtSUVVSM0ZqRFlmWDJKRkFJQkdiNjVNdWIzRFBzclNhOFR6OHVlQ2FLb0RLemFSb3dEV1ZYdVI1Y1Z0X2Z5d3dlVlNrSkpkVVlXdndDVkVUUy1US1o0eU1SYzFkUjZST3VITTRZS1U2VU44YWJ1TXZqckkyb2VZRlU4MjhTZTVQMktp?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Healthcare"
+    ],
+    "date_introduced": "2026-02-24",
+    "date_last_action": "2026-02-24",
+    "last_action_summary": "",
+    "summary": "New York City And State Have Passed AI Laws—Now Communities Must Lead  Health Affairs",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
   },
   {
     "id": "news-fec70e1a9cc8",
@@ -8575,6 +11319,25 @@
     "date_last_updated": "2026-04-09"
   },
   {
+    "id": "congress-gov-hr7294-119",
+    "title": "AI for Secure Networks Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/7294",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-01-30",
+    "date_last_action": "2026-01-30",
+    "last_action_summary": "Introduced in House",
+    "summary": "AI for Secure Networks ActThis bill requires the National Telecommunications and Information Administration (NTIA) to study and report to Congress on the impact of artificial intelligence (AI) technology on the security of telecommunications networks.The report must include an analysis of (1) how AI may be used to improve and increase the security of telecommunications networks, including in connection with Open Radio Access Network or virtualized security technologies; and (2) risks to telecommunications network security posed by AI. The&nbsp;NTIA must seek public comment on the report before finalizing it and submitting it to Congress.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
     "id": "news-c499c0c82077",
     "title": "Frontier AI safety regulations: A reference for lab staff - METR",
     "jurisdiction": "International",
@@ -8747,6 +11510,25 @@
     "date_last_updated": "2026-03-29"
   },
   {
+    "id": "congress-gov-s1837-119",
+    "title": "DEFIANCE Act of 2025",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/1837",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "In Progress",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-01-13",
+    "date_last_action": "2026-01-13",
+    "last_action_summary": "Passed Senate",
+    "summary": "Disrupt Explicit Forged Images And Non-Consensual Edits Act of 2025 or the DEFIANCE Act of 2025This bill expands civil remedies for the nonconsensual disclosure of intimate images (i.e., nonconsensual pornography). The bill also establishes a new federal civil action for nonconsensual conduct involving intimate digital forgeries (i.e.,&nbsp;deepfakes).&nbsp;The term intimate digital forgery means any intimate visual depiction of an identifiable individual created using software, machine learning, artificial intelligence, or other computer-generated or technological means that looks authentic.With respect to the nonconsensual disclosure of intimate images, current law allows an identifiable individual to recover civil remedies, including litigation costs, damages, and injunctive relief. This bill increases the available damages by allowing the individual to recover punitive damages and by including, as part of actual damages, profits of the defendant that are attributable to the cond...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
     "id": "news-bfd283930468",
     "title": "False Claims Act Enforcement in 2026 to Focus on DEI, AI Fraud - ArentFox Schiff",
     "jurisdiction": "International",
@@ -8764,6 +11546,25 @@
     "summary": "False Claims Act Enforcement in 2026 to Focus on DEI, AI Fraud  ArentFox Schiff",
     "date_first_seen": "2026-04-15",
     "date_last_updated": "2026-04-15"
+  },
+  {
+    "id": "congress-gov-hr6996-119",
+    "title": "Full AI Stack Export Promotion Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/6996",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-01-09",
+    "date_last_action": "2026-01-09",
+    "last_action_summary": "Introduced in House",
+    "summary": "Full AI Stack Export Promotion ActThis bill requires specified departments to promote the export of the U.S. full artificial intelligence (AI) stack. Full AI stack refers&nbsp;to the compute and data infrastructure that enables AI research and development, including high-performance computing resources, data centers, trained algorithms deployed on such infrastructure, cloud services and infrastructure, and technical standards with which these facets operate.Specifically, the Department of Commerce must establish and carry out a program to identify and receive proposals from industry consortia for exporting the U.S. full AI stack to allies and partners. (Commerce implemented this program following a July 2025&nbsp;executive order.)Additionally, Commerce mustwork with foreign purchasers of the U.S. full AI stack to institute security measures to prevent illicit or unauthorized foreign adversary (e.g., China) access to the U.S. full AI stack;develop practices and standards to demonstra...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
   },
   {
     "id": "fed-register-2026-00206",
@@ -9280,6 +12081,25 @@
     "date_last_updated": "2026-04-05"
   },
   {
+    "id": "congress-gov-hr6461-119",
+    "title": "READ AI Models Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/6461",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2025-12-04",
+    "date_last_action": "2025-12-04",
+    "last_action_summary": "Introduced in House",
+    "summary": "Resources for Evaluating and Documenting AI Models or the READ AI Models ActThis bill requires the National Institute of Standards and Technology (NIST) to develop a customizable template for information to accompany artificial intelligence (AI) models.Specifically, NIST must initiate a pilot program to establish a structured template that may be used to document information about an artificial intelligence model and any associated data, such as the model’s name, the developer, and the cutoff date for the model’s training data. The template must be modular to enable users to adopt and complete various sections to suit their needs and intended audience. NIST must also provide technical guidelines to accompany the template that incorporate consensus-based standards and industry best practices, as appropriate.In developing these materials, NIST must collaborate with and conduct periodic outreach to various stakeholders, including private sector entities, international standards organiz...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
     "id": "news-b72f1974c679",
     "title": "Eight Considerations to Shape the Future of AI Governance - Bipartisan Policy Center",
     "jurisdiction": "International",
@@ -9775,6 +12595,25 @@
     "date_last_updated": "2026-03-30"
   },
   {
+    "id": "congress-gov-s2997-119",
+    "title": "Right to Override Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/2997",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Healthcare"
+    ],
+    "date_introduced": "2025-10-09",
+    "date_last_action": "2025-10-09",
+    "last_action_summary": "Introduced in Senate",
+    "summary": "Right to Override ActThis bill requires employers of health care professionals to allow such professionals to override artificial intelligence clinical decision support systems. It also prohibits employers from retaliating against those who override these systems.&nbsp;The bill defines&nbsp;artificial intelligence clinical decision support systems as technology that supports decision-making through the use of algorithms or models that are based on clinical practice guidelines or training data and that produces predictions, recommendations, evaluations, or analysis.Health care facilities, health plans, and other entities (including government entities) that employ&nbsp;health care professionals and use these systems must adopt policies that allow health care professionals to use their independent judgment to override outputs&nbsp;from these systems. Such entities must also provide training and establish a committee to advise the entity on these systems. The Department of Health and H...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
     "id": "news-e0bef08f57a0",
     "title": "Governor Newsom signs SB 53, advancing California’s world-leading artificial intelligence industry - California State Portal | CA.gov",
     "jurisdiction": "International",
@@ -9792,6 +12631,25 @@
     "summary": "Governor Newsom signs SB 53, advancing California’s world-leading artificial intelligence industry  California State Portal | CA.gov",
     "date_first_seen": "2026-04-03",
     "date_last_updated": "2026-04-03"
+  },
+  {
+    "id": "congress-gov-hr5584-119",
+    "title": "LIFT AI Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/5584",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Education"
+    ],
+    "date_introduced": "2025-09-26",
+    "date_last_action": "2025-09-26",
+    "last_action_summary": "Introduced in House",
+    "summary": "Literacy in Future Technologies Artificial Intelligence Act or the LIFT AI ActThis bill authorizes the National Science Foundation&nbsp;to make merit-based grants to institutions of higher education, nonprofit organizations, and consortia of such entities to support artificial intelligence (AI) literacy for K-12 students and educators. Grants may be used for research and development of educational curricula, instructional material, professional development for teachers, and evaluation methods for AI literacy at the K-12 level.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
   },
   {
     "id": "news-6c0b4c1dd748",
@@ -9868,6 +12726,25 @@
     "summary": "Americans Prioritize AI Safety and Data Security  Gallup News",
     "date_first_seen": "2026-04-03",
     "date_last_updated": "2026-04-03"
+  },
+  {
+    "id": "congress-gov-hr5351-119",
+    "title": "NSF AI Education Act of 2025",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/5351",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Education"
+    ],
+    "date_introduced": "2025-09-15",
+    "date_last_action": "2025-09-15",
+    "last_action_summary": "Introduced in House",
+    "summary": "NSF AI Education Act of 2025This bill establishes, or authorizes the National Science Foundation (NSF) to establish, various scholarship, fellowship, and grant programs to promote education and professional development related to artificial intelligence (AI).The bill authorizes NSF to award scholarships and fellowships to college students focusing their studies on AI. NSF may also support AI-related professional development fellowships for (1) students and faculty, (2) K-12 teachers and school professionals, and (3) industry professionals seeking short-term appointments to teach AI.NSF must also establish up to eight centers of AI excellence at community colleges or area career and technical education schools. Designated centers must develop best practices for AI research and education, integrating AI into the classroom, and facilitating partnerships with the private sector, among other topics. This program must be administered in coordination with the Department of Commerce Regiona...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
   },
   {
     "id": "congress-gov-hr5078-119",
@@ -10117,6 +12994,44 @@
     "date_last_updated": "2026-03-30"
   },
   {
+    "id": "congress-gov-hr4123-119",
+    "title": "FIT Procurement Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/4123",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2025-06-25",
+    "date_last_action": "2025-06-25",
+    "last_action_summary": "Introduced in House",
+    "summary": "Federal Improvement in Technology Procurement Act or the FIT Procurement ActThis bill addresses various issues related to federal procurement policy and the federal acquisition workforce. &nbsp;For example, the bill requiresthe Federal Acquisition Institute (FAI) to establish a pilot program to consider incorporating experiential learning into the Federal Credentials Program, the Federal Acquisition Certification-Contracting Officer’s Representative Program, and the Federal Acquisition Certification for Program and Project Managers Program;FAI to provide information and communications technology acquisition training for certain acquisition workforce members;the General Services Administration to assume responsibility from the Office of Management and Budget for developing and implementing an artificial intelligence training program for certain acquisition workforce members;the Office of Federal Procurement Policy (OFPP) to issue guidance on when a wider range of projects, including ...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-4c559a586221",
+    "title": "EPIC Commends New York Senate for Passing Bill Tackling Algorithmic Discrimination - EPIC – Electronic Privacy Information Center",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS0lRSUd5S3pVUzB6V3FJa1B6cm5kU3RtTjZRTGpxN05fNjY5UjlHNGNrbTJPWmRRU19yZkdTVFF0Z0h1VFJvXzVzRmwyWEszUmFPVGdMNi03aEJ5VllYenNrdmYycjVobmJRSTVHX3Z0M1REamJKMW1TUVM1SjZWQ0ZzNFdsYTNsZkRVcjhGRlZUb2duSG5VWnhfM1NsRGlzdVE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Privacy"
+    ],
+    "date_introduced": "2025-06-13",
+    "date_last_action": "2025-06-13",
+    "last_action_summary": "",
+    "summary": "EPIC Commends New York Senate for Passing Bill Tackling Algorithmic Discrimination  EPIC – Electronic Privacy Information Center",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
     "id": "congress-gov-hr3854-119",
     "title": "Modernizing All Veterans and Survivors",
     "jurisdiction": "United States — Federal",
@@ -10134,6 +13049,25 @@
     "summary": "Modernizing All Veterans and Survivors Claims Processing ActThis bill requires the Department of Veterans Affairs (VA) to plan and implement certain technological improvements to its systems, particularly in relation to the processing of claims and benefits.First, the bill requires the VA to submit to Congress its plan to make available an automation tool for processing claims. Such tool must automate the retrieval of the records of the veteran, compile evidence relevant to the determination of the claim, provide automated decision support relevant to the determination, automate information sharing between federal agencies, and assist in generating correspondence regarding the claim.Within one year of submitting this plan, the VA must ensure that each VA program office responsible for processing claims for pension or survivor benefits has an automation tool that at least assists in generating correspondence regarding the claim.The VA must also implement policies, processes, and tech...",
     "date_first_seen": "2026-03-28",
     "date_last_updated": "2026-03-28"
+  },
+  {
+    "id": "congress-gov-hr3782-119",
+    "title": "To prohibit the Federal Government from using facial recognition technology as a means of identity verification, and for other purposes.",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/3782",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2025-06-05",
+    "date_last_action": "2025-06-05",
+    "last_action_summary": "Introduced in House",
+    "summary": "This bill prohibits federal agencies from using facial recognition technology as a means of identity verification.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
   },
   {
     "id": "congress-gov-hr3679-119",
@@ -10229,6 +13163,25 @@
     "summary": "'We cannot be left behind:' How Canada is balancing AI regulation, innovation  IAPP",
     "date_first_seen": "2026-04-03",
     "date_last_updated": "2026-04-03"
+  },
+  {
+    "id": "congress-gov-hr3562-119",
+    "title": "DEFIANCE Act of 2025",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/3562",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2025-05-21",
+    "date_last_action": "2025-05-21",
+    "last_action_summary": "Introduced in House",
+    "summary": "Disrupt Explicit Forged Images And Non-Consensual Edits Act of 2025 or the DEFIANCE Act of 2025This bill expands civil remedies for the nonconsensual disclosure of intimate images (i.e., nonconsensual pornography). The bill also establishes a new federal civil action for nonconsensual conduct involving intimate digital forgeries (i.e.,&nbsp;deepfakes).&nbsp;The term intimate digital forgery means any intimate visual depiction of an identifiable individual created using software, machine learning, artificial intelligence, or other computer-generated or technological means that looks authentic.With respect to the nonconsensual disclosure of intimate images, current law allows an identifiable individual to recover civil remedies, including litigation costs, damages, and injunctive relief. This bill increases the available damages by allowing the individual to recover punitive damages and by including, as part of actual damages, profits of the defendant that are attributable to the cond...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
   },
   {
     "id": "news-0f4d038d1d36",
@@ -10327,6 +13280,63 @@
     "date_last_updated": "2026-03-28"
   },
   {
+    "id": "congress-gov-hr2794-119",
+    "title": "NO FAKES Act of 2025",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/2794",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2025-04-09",
+    "date_last_action": "2025-04-09",
+    "last_action_summary": "Introduced in House",
+    "summary": "Nurture Originals, Foster Art, and Keep Entertainment Safe Act of 2025 or the NO FAKES Act of 2025This bill creates a federal intellectual property right to protect individuals from unauthorized digital replicas (e.g., digital content made using generative artificial intelligence) of their voice and visual likeness.Specifically, the bill gives each individual or right holder the right to authorize the use of the individual's voice or visual likeness (1) in a digital replica, or (2)&nbsp;for a product or service requiring authorization to avoid liability&nbsp;under the bill. This property right is not assignable during the individual’s lifetime but is licensable and does not expire upon the death of the individual.Generally, any individual or entity that engages in specified prohibited activities (e.g., distributing a digital replica without authorization) shall be liable in a civil action and subject to related penalties.&nbsp;The bill exempts specified uses from liability, such as ...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-s1367-119",
+    "title": "NO FAKES Act of 2025",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/1367",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2025-04-09",
+    "date_last_action": "2025-04-09",
+    "last_action_summary": "Introduced in Senate",
+    "summary": "Nurture Originals, Foster Art, and Keep Entertainment Safe Act of 2025 or the NO FAKES Act of 2025This bill creates a federal intellectual property right to protect individuals from unauthorized digital replicas (e.g., digital content made using generative artificial intelligence) of their voice and visual likeness.Specifically, the bill gives each individual or right holder the right to authorize the use of the individual's voice or visual likeness (1) in a digital replica, or (2)&nbsp;for a product or service requiring authorization to avoid liability&nbsp;under the bill. This property right is not assignable during the individual’s lifetime but is licensable and does not expire upon the death of the individual.Generally, any individual or entity that engages in specified prohibited activities (e.g., distributing a digital replica without authorization) shall be liable in a civil action and subject to related penalties.&nbsp;The bill exempts specified uses from liability, such as ...",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "congress-gov-s1269-119",
+    "title": "Promoting United States Leadership in Standards Act of 2025",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/1269",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2025-04-02",
+    "date_last_action": "2025-04-02",
+    "last_action_summary": "Introduced in Senate",
+    "summary": "Promoting United States Leadership in Standards Act of 2025This bill requires the National Institute of Standards and Technology (NIST) to support U.S. involvement in the development of standards for artificial intelligence (AI) and other critical and emerging technologies through briefings, pilot programs, and other activities.&nbsp;NIST must carry out these activities in coordination with the Department of State.Specifically, NIST must (1) brief Congress on opportunities for the federal government to support industry-led efforts to develop technical standards for AI and other critical and emerging technologies, (2) establish a web portal to inform U.S. industries and federal agencies of international efforts and opportunities to develop such standards, and (3) establish a five-year pilot program and award associated grants to support stakeholder meetings in the&nbsp;U.S. on developing such standards.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
     "id": "congress-gov-s1213-119",
     "title": "Protect Elections from Deceptive AI Act",
     "jurisdiction": "United States — Federal",
@@ -10422,6 +13432,25 @@
     "date_last_updated": "2026-03-28"
   },
   {
+    "id": "congress-gov-hr1734-119",
+    "title": "Preventing Deep Fake Scams Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/1734",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Financial Services"
+    ],
+    "date_introduced": "2025-02-27",
+    "date_last_action": "2025-02-27",
+    "last_action_summary": "Introduced in House",
+    "summary": "Preventing Deep Fake Scams ActThis bill establishes the Task Force on Artificial Intelligence in the Financial Services Sector. Members include representatives from the Department of the Treasury, the Federal Reserve Board, the Federal Deposit Insurance Corporation, and the National Credit Union Administration. The task force must report on (1) how banks and credit unions prevent fraud that utilizes artificial intelligence, (2) best practices for financial institutions to protect their customers, and (3) related legislative and regulatory recommendations.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
     "id": "congress-gov-hr1569-119",
     "title": "CATCH Fentanyl Act",
     "jurisdiction": "United States — Federal",
@@ -10496,6 +13525,25 @@
     "summary": "DOE and USDA Interagency Research ActThis bill requires the Department of Energy and Department of Agriculture to carry out cross-cutting and collaborative research and development activities through the establishment of an interagency agreement.The agencies are authorized to (1) carry out reimbursable agreements in order to maximize research and development effectiveness, and (2) collaborate with other federal agencies. Further, the interagency agreement must require the use of a competitive, merit-reviewed process, which considers applications from federal agencies, national laboratories, institutions of higher education, and nonprofit institutions.Research and development activities may includecollaborative research in a variety of focus areas such as machine learning and artificial intelligence,&nbsp;biofuels and biobased&nbsp;products, grid modernization and security, rural technology development, and wildfire risks and prevention;developing methods to accommodate large volunta...",
     "date_first_seen": "2026-03-28",
     "date_last_updated": "2026-03-28"
+  },
+  {
+    "id": "congress-gov-s501-119",
+    "title": "Strategy for Public Health Preparedness and Response to Artificial Intelligence Threats",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/501",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Healthcare"
+    ],
+    "date_introduced": "2025-02-10",
+    "date_last_action": "2025-02-10",
+    "last_action_summary": "Introduced in Senate",
+    "summary": "Strategy for Public Health Preparedness and Response to Artificial Intelligence ThreatsThis bill requires the Department of Health and Human Services to develop a strategy for public health preparedness and response and biodefense that addresses the risks to national health security posed by the misuse of artificial intelligence, such as biological weapons and viruses and bacteria that are resistant to treatment.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
   },
   {
     "id": "congress-gov-hr1121-119",
@@ -10711,6 +13759,25 @@
     "date_last_updated": "2026-03-28"
   },
   {
+    "id": "congress-gov-hres1600-118",
+    "title": "Expressing the sense of the House of Representatives with respect to the use of artificial intelligence in the financial services and housing industries.",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/118th-congress/house-resolution/1600",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "Financial Services"
+    ],
+    "date_introduced": "2024-11-26",
+    "date_last_action": "2024-11-26",
+    "last_action_summary": "Introduced in House",
+    "summary": "This resolution expresses the sense that the Committee on Financial Services of the House of Representatives should play a leading role in overseeing the adoption of artificial intelligence in the financial services and housing industries.",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
     "id": "congress-gov-s4664-118",
     "title": "Department of Energy AI Act",
     "jurisdiction": "United States — Federal",
@@ -10865,6 +13932,25 @@
     "date_last_updated": "2026-03-28"
   },
   {
+    "id": "news-79d13091c629",
+    "title": "Lawmakers Reintroduce Bill to Regulate Use of AI Systems - GovTech",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX05TVExEdGVpZk1sWWhIMENnN3BiMDI1aGhTeGEzSlZ3dGJEcHBrRnZEUVkxZ0RhV25XR210U2JyU1hTRlhTdVk3MGNjbmlmT1hlRWlCUGdKcUdxNjBhMURNOTNOQTMwMkM5cVYxMUhMc3ZsRTcyYTlpVUJvUGROQ2Mwb0JiTGFyS2hHY0Jta19kSGs1a1c4LWFWNWN2d1lDckNhYlUxQQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2023-09-25",
+    "date_last_action": "2023-09-25",
+    "last_action_summary": "",
+    "summary": "Lawmakers Reintroduce Bill to Regulate Use of AI Systems  GovTech",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
     "id": "fed-register-2023-17547",
     "title": "Artificial Intelligence in Campaign Ads",
     "jurisdiction": "United States — Federal",
@@ -10882,6 +13968,44 @@
     "summary": "The Commission announces its receipt of a Petition for Rulemaking filed by Public Citizen. The Petition asks the Commission to amend its regulation on fraudulent misrepresentation of campaign authority to make clear that the related statutory prohibition applies to deliberately deceptive Artificial Intelligence campaign ads.",
     "date_first_seen": "2026-03-29",
     "date_last_updated": "2026-03-29"
+  },
+  {
+    "id": "news-9208c4516c2e",
+    "title": "Algorithmic Accountability White Paper - Yale Law School",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUjRlTkpkN2NweHFLVXZTNXBLN3ZrNk5rRFdRSFpOcWNsZ3Npa1U2MWx4VmhKQWVQbDMyckRzbGdWS2hDd09TUi0xNnNXYkpqcXZuOXBUOGYxNy1xdjBLOVNnY1JxYTdaV3lyemdIeFk3Y0pmVzhxYm5iUzVma3ctV2JUeTZZcHFzVHNjMHZNVUExMzNjVk1zZDIzLWs1Z0xsa1E?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Education"
+    ],
+    "date_introduced": "2022-10-15",
+    "date_last_action": "2022-10-15",
+    "last_action_summary": "",
+    "summary": "Algorithmic Accountability White Paper  Yale Law School",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-e99ac53c267b",
+    "title": "U.S. House and Senate Reintroduce the Algorithmic Accountability Act Intended to Regulate AI - McCarthy Tétrault",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLTdIaDcwczA2X1Q0SHhrOFYyYVB6dVpDa24zNWk1R3ZmbjlsdWNHZDVWWHFLSXFHbHItWVZ5a20tcXNBSU5xODB1VEFIZ1FOVmUxbDZKWXRtRlAxNmFxUFFKQ29KT2FONkpLU2Q1a2JlaU1jTFJ2LS12RFJ2Q0VSQ2l5NVRYR2tDeEFhRXpKTXlYV3F6SDBxTVFFR0NDOXdOajh1dTdJUmdrOE1veUYzN2ZGdG96c0dXQzlYbDR4RzlZcU9VMzhzNGdyS3ROZw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2022-04-08",
+    "date_last_action": "2022-04-08",
+    "last_action_summary": "",
+    "summary": "U.S. House and Senate Reintroduce the Algorithmic Accountability Act Intended to Regulate AI  McCarthy Tétrault",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
   },
   {
     "id": "tbs-8109a41707",
@@ -11110,5 +14234,43 @@
     "summary": "PE/24/2024/REV/1",
     "date_first_seen": "2026-04-19",
     "date_last_updated": "2026-04-19"
+  },
+  {
+    "id": "eurlex-71247",
+    "title": "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence and amending Regulations (EC) No 300/2008, (EU) No 167/2013, (EU) No 168/2013, (EU) 2018/858, (EU) 2018/1139 and (EU) 2019/2144 and Directives 2014/90/EU, (EU) 2016/797 and (EU) 2020/1828 (Artificial Intelligence Act) (Text with EEA relevance)",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://eur-lex.europa.eu./legal-content/AUTO/?uri=CELEX:32024R1689&qid=1796351678944&rid=9",
+    "source_name": "EUR-Lex",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "",
+    "date_last_action": "",
+    "last_action_summary": "",
+    "summary": "PE/24/2024/REV/1",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "eurlex-12624",
+    "title": "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence and amending Regulations (EC) No 300/2008, (EU) No 167/2013, (EU) No 168/2013, (EU) 2018/858, (EU) 2018/1139 and (EU) 2019/2144 and Directives 2014/90/EU, (EU) 2016/797 and (EU) 2020/1828 (Artificial IntelligenceAct) (Text with EEA relevance)",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://eur-lex.europa.eu./legal-content/AUTO/?uri=CELEX:32024R1689&qid=1796351689531&rid=2",
+    "source_name": "EUR-Lex",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "",
+    "date_last_action": "",
+    "last_action_summary": "",
+    "summary": "PE/24/2024/REV/1",
+    "date_first_seen": "2026-12-04",
+    "date_last_updated": "2026-12-04"
   }
 ]
