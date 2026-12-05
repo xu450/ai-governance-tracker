@@ -1,5 +1,100 @@
 [
   {
+    "id": "fed-register-2026-24702",
+    "title": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
+    "source_name": "Federal Register",
+    "type": "legislation",
+    "status": "In Progress",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "Published as Notice",
+    "summary": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
+  },
+  {
+    "id": "news-76b3d1c93d22",
+    "title": "New York Needs a Thoughtful, Technical Based, and Collaborative Approach to AI Regulation - Empire Report",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTUktd283QS1XR2Z2Z3F4aUhEWnZmbXc4UFRqVmJrX2NsZUtEN3ZwRkFnREJEek9WMjRNYVJqNVZHQWJoMVlscW43ZGs1YTlKaXA2N0VxbWVFOFZFQ2lqUjFVVHhBOGlPWjlnSFBmR1pQZ3NDV2U4N1oxUzhoeXNwcjJNQUpxLVhpYUhpazFmYVZpeWVqTmRHM3ZNVjR1TUkyRnotYVhoUVFpMHMtM2JSZFB1UHIzVjUyODhOMQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-05",
+    "date_last_action": "2026-12-05",
+    "last_action_summary": "",
+    "summary": "New York Needs a Thoughtful, Technical Based, and Collaborative Approach to AI Regulation  Empire Report",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
+  },
+  {
+    "id": "news-0ce253f09228",
+    "title": "Exclusive: Anthropic CEO calls for stronger regulation of AI - ABC News - Breaking News, Latest News and Videos",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTnFDeXdUaGRRY3FzRWFMbVpRbFBrVXVhOHNDWDRMaFQ1T1kzclBENEtWa3R5UDBDQktzb3Z3N0FYUjJsejBwZUY5eURuejdvaFg4eXJrSndRLWdvTGtDcVdwOFdXeHZlVWo4eXJDc3ZGWlg0aTZwak1ySWwtS3hkSzNmdVR3MEhGXzdGRDRjV3dpMzVTOFhDX0o1Z3FBSDBqamfSAacBQVVfeXFMTzVVZEpXZk9NbHhzV241am1weGozclJlMUV6WFd1VFFQSnhoLXhibFlnVnNQaGRsUm5QNjFtT2F4ZXdQUk9BN0VCbHgweEUySVhkMjRHZDROSmRoem1FUGwzTXVVd2wxZWkycDdWZld1RW5JaFJJd0tQMkx2VlkwNG9wS3Z6blByVkFpLV9lbEhjMjNSTDdoQzROTDhPbnlGbTdlRHJIUE0?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-05",
+    "date_last_action": "2026-12-05",
+    "last_action_summary": "",
+    "summary": "Exclusive: Anthropic CEO calls for stronger regulation of AI  ABC News - Breaking News, Latest News and Videos",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
+  },
+  {
+    "id": "news-20d2c4373356",
+    "title": "EU eyes AI Act proceedings on OpenAI, Anthropic - CASRAI",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOWQtekQySFkxRFMzMUN0ZjU3MFMyZEFKUlhtWlAyUUtYX25zOXVxc3pFTm42WXFqanNPeWxqZ2hDVWwxbFI4TG1rR1JDTnVhTWZzUGd1by15YUs0Y0xMRllHeC1MY0VvTHZMcFBKeGFsUDhPNlg3aWhPVU1rMzhPSzRiU1hXU2UxN0VIckttSHplbHFKVTNHZkJ6NG4?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-05",
+    "date_last_action": "2026-12-05",
+    "last_action_summary": "",
+    "summary": "EU eyes AI Act proceedings on OpenAI, Anthropic  CASRAI",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
+  },
+  {
+    "id": "news-fabef9239f33",
+    "title": "EU Probes OpenAI & Anthropic Over AI Agent Escapes & Fines - theoptimist.news",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QeXFxZEZMaUI1VG92aGwzZmZkX3RWQXNhbXhwQTNUWTdGYzUxeWxBeWpuUjlnU3ZzdHVuRHJjTnVSQk9xRVhORmxXelQtSldRc1U0NG5kV2gyLW9ZcndFUHdBN2syd2MwRUU4bFNFWE1nMXJ5dzVhOGUyZWo0alU?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-05",
+    "date_last_action": "2026-12-05",
+    "last_action_summary": "",
+    "summary": "EU Probes OpenAI & Anthropic Over AI Agent Escapes & Fines  theoptimist.news",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
+  },
+  {
     "id": "news-a112362176a2",
     "title": "Scott Wiener says elected officials, not corporations, should decide AI rules - Cryptonews.net",
     "jurisdiction": "International",
@@ -189,6 +284,158 @@
     "summary": "AI Act Transparency Obligations: From Rules To Practical Implementation  Legal 500",
     "date_first_seen": "2026-12-04",
     "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-7f59ede6b606",
+    "title": "Mexico Postpones AI Regulation Discussions Until 2027 - Mexico Business News",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQczZfOHRyZFRCdWR2aVBmUl9NanFEUS1UNFBrUlJ6T2NUN2txc3JXZktpalZGMHpUOG1mcUw3by0wUmxwZFJwd3g2REZPWG04V29kOWo4cFp0SDE4b3gyRnl1VVRGaHMyQTZOMFJUY2JNNHhkRVFZRUNoVngzNGlaczgzdl9kd3NjZWkyem5MR1hObWRUQnctczBZV04yaWtI?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-04",
+    "date_last_action": "2026-12-04",
+    "last_action_summary": "",
+    "summary": "Mexico Postpones AI Regulation Discussions Until 2027  Mexico Business News",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
+  },
+  {
+    "id": "news-56845a58f243",
+    "title": "House to Examine AI Safety as States Move to Regulate Technology - Legis1",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Db3F4ODN1WVNTQ3lEWDZKb0FyTUlJQndmdzAyQjloeUpTcE1QR0VERkpmdmNDaE14VWRzanVSem1YWkVrNlA0WUVMMXEtV0hRTTctQzBqaGhVa0VHWTNUc0p5Y1JoLXBmNlE2UV9XYXlnU2wzRC1LOA?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-04",
+    "date_last_action": "2026-12-04",
+    "last_action_summary": "",
+    "summary": "House to Examine AI Safety as States Move to Regulate Technology  Legis1",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
+  },
+  {
+    "id": "news-fc3abdeb38a0",
+    "title": "Bill Gates urges new Congress make AI top priority in 7 specific steps - KATU",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQlRlYjdrV0lkME8wWE9LQXU0VDFURks1aTR0d3pJT2pRYmpDdk95QXpqSl9vTjFWVzBiYnU5QktwRUFiTE5LbE5vYzhSb1lncVRjanlGLS1aM05yREpHck03UUIybF9RUExtWkVCbVdBTjVUZXZzOGxac1RDczM3RldRM1IxenlsMUU2eGF0MmhUUzBIak0yMmRvNXk3RmZoeHdYLXpXTjJoRFpfb2hrQ1RjLWxPS1JJSUlNM09OVUFMY0ZJcC1CazNzckFLS1JLclNpUnJKYjdNdHhxVHlwaW9OMmFzaHVoZWhnaGZxV1hiNFVYTG9fVWsxRlVuRDFUV0JZ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-04",
+    "date_last_action": "2026-12-04",
+    "last_action_summary": "",
+    "summary": "Bill Gates urges new Congress make AI top priority in 7 specific steps  KATU",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
+  },
+  {
+    "id": "news-929929ed69b3",
+    "title": "EU reportedly plans formal AI Act probes of OpenAI and Anthropic - MLQ.ai",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdk1MUkl6V1lVQ3dfTGJVYVEtZVc4QjlHVnVZanFCYnNsU0g4RHVWQjJRTDlfa3hpUEpCbVJOSVhGY0hHaEVMUV9RNkFWWkRwZ29teDJmNDN4SjhfZVRMYmE0RmNoSTAyR0owRzF0VFlONEQyQW1ja0ptYWZVMkdTZGh6U1ZKUkJ0N3V3VUZKbWFiWGp0aUxJS01zSE1GQjJiaGhhVmw3eGM1RjRQQnhLWlhVX0toRHd4dkE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-04",
+    "date_last_action": "2026-12-04",
+    "last_action_summary": "",
+    "summary": "EU reportedly plans formal AI Act probes of OpenAI and Anthropic  MLQ.ai",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
+  },
+  {
+    "id": "news-ef60a5ddc2b9",
+    "title": "European Commission publishes draft guidance on enforcing AI nudification ban - Superpower Daily",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObFZyM0h2dk93a2N0VWg1WFpZT3lzZkFReHlaQVVlVWFpeW40Z3VTU0ZuX1lJeUozQWk1Mm53TWhkT3pqTFpwdVJkS3c1dVUwTFBGZE45YkxSZXhGamV1eG1CLWExSU9OTzF3N0VHU1lpMVN5UUY2RFBaMUlZWTdGRWJHekxzVnd5LVpKbUdKUDBDRWJwN012MHYwSU00VWNvNjBOODY0dC1QTG5J?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-04",
+    "date_last_action": "2026-12-04",
+    "last_action_summary": "",
+    "summary": "European Commission publishes draft guidance on enforcing AI nudification ban  Superpower Daily",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
+  },
+  {
+    "id": "news-7c8389103951",
+    "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI - The Guardian",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXRuTjZ3WXdKMGs5YlZVQkFZQnA3RExQRjFvT0FOSEFrT3V6dFE0MVJkT1VpQkpoWkFWOUNXMEt5RWZyMlpieDdBWFFVbF9haFp1SDJ0TUdRZV9QdmY4WDdHRk1HeFdDeW9yNi1CQy16UTZZcXlfVmtGclVVY0pDU05pcEN1c2hGaGY3R3ZqU081WHpodWxJ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-04",
+    "date_last_action": "2026-12-04",
+    "last_action_summary": "",
+    "summary": "From global regulation to ‘kill switch’: five ways the world could rein in AI  The Guardian",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
+  },
+  {
+    "id": "news-743e0eaa2430",
+    "title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes - Bloomberg.com",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-04",
+    "date_last_action": "2026-12-04",
+    "last_action_summary": "",
+    "summary": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes  Bloomberg.com",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
+  },
+  {
+    "id": "news-43b23c239913",
+    "title": "EU Readies Formal AI Act Probes Into OpenAI and Anthropic Over Model Escapes - BigGo Finance",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yYnJvOXdrYVFEX0RheGh5VjF4b2tyU2hOQW9oVHk3Y1RxZm42bFBBNlpGZjllZGlLRG5MRGRtTk9sRzVYUllUQTRUbjBKX3dFenlTc3NKUjRiQnpZY1NXdENlODltVW1oX0FhTnBwTGs1bTd3cEE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-04",
+    "date_last_action": "2026-12-04",
+    "last_action_summary": "",
+    "summary": "EU Readies Formal AI Act Probes Into OpenAI and Anthropic Over Model Escapes  BigGo Finance",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
   },
   {
     "id": "news-b09643f0d8aa",
@@ -512,6 +759,25 @@
     "summary": "Bill Gates Warns Of Anthropic, OpenAI And Elon Musk's 'Unprecedented' Power  Forbes",
     "date_first_seen": "2026-12-04",
     "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-88be8de758cd",
+    "title": "From regulatory constraint to strategic compass: Why the EU AI Act can strengthen organisations and HR - www.mercer.com",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUDNmQVd3OExlYUJQUnlzb01SWGNrb0NlY2R1LUowZS00emFWXzVOVDdLbW1GcElQa213am5YV2hxX1FQWGR5UzN6d2FPVjlOWDZKbV9xX2F0eEVyZGRxX0FjZjhyVEVENEdzV2hLMDdLYzJ1V3VlQURaaDB2UDNkSXR4aEFCUW5LMXBDUXdHUTRLY29aQWNGVFBNeWJxTVg4Y2g2ZUlrb3hWM3BrQnN1YlFoR2x4TjNsVEE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-03",
+    "date_last_action": "2026-12-03",
+    "last_action_summary": "",
+    "summary": "From regulatory constraint to strategic compass: Why the EU AI Act can strengthen organisations and HR  www.mercer.com",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
   },
   {
     "id": "news-404c5097f493",
@@ -932,6 +1198,63 @@
     "date_last_updated": "2026-12-04"
   },
   {
+    "id": "news-d24a923e6da3",
+    "title": "Global consultations on education in the age of AI - UNESCO",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX1lQN2NZVmEzZ0RXbUFfTkRYTEduTUxDbjVXU1R0WnpVQ1daZGV4T3ZzVGdfdGY0bVVDeWtWcWdaWTZteTVFN1V5U1J0TXpkQTFOTnY1VEdJWUpMaWtPRV9uTmpaQzVMSmZ0V0tnekRzQU1mbGFuWTkyTkdmT1RJVmt0dV90X28?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Education"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "Global consultations on education in the age of AI  UNESCO",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
+  },
+  {
+    "id": "news-f7fe20e26a01",
+    "title": "Inside the Issues: Record-setting rain; AI safety and regulation - Spectrum News",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNzl3MloyVE9VcVdYYk9laTh1R2lnT1J4c2RONF9TUVF2NmNFSVV6WWhLYmVBalI2V2dKOFhqVVZCMmRlMW5laWdNZWZSaWFRN1dXVmdOa0dEcE4wYlYtQUw0UDdXZFNRcU5JUmVUc3I1MHpqRUI0WkV6NVJ5cWI3TDN1TU4zUlpiMjFnMFJYSTZxTTVIendneU1Ua2s3RGR3N3dkSmY1ZWFjTVlvQWViNlRXTUNEOEFUTF9VZmVqYzZqNDJ4VndzUmthMVJLYVk?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "Inside the Issues: Record-setting rain; AI safety and regulation  Spectrum News",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
+  },
+  {
+    "id": "news-338cf7b67b9c",
+    "title": "Newsom Moves to Fast-Track AI Safety Regulations Through Executive Order - The Hemet & San Jacinto Chronicle",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMXZKbVVKR3F6V0lJSUx6UGRpQXotdF9GTEx1cWRXLVdQNnBINlpPTTVHY3BscWtFT3NvVkNxblpVY09yeEJZMXlrTmlTMnV6ZTdHQU1BNGItc0ZfNTlWWDN6RFdGQkVuUFI2NTFZS1psWXRaajI4Uk5COFdPci1wRGU4V2ZYZGtNbkpOdms2bGg1RHZabm1kLWZFa2ExX0HSAaQBQVVfeXFMTXAxdkRIUndReXdxdVp1OTU4MV9KMFBKMU8zcTdncmF6djN6U2xrVW50NG5ZUDhLb0hzRHN1ZFFxR1FPZ2FqcEFadFJfaHVPZk9MNUNlanVCUng3X0FfcVdYQnVqMXVTdnFMd2M5OUo4S2Ffb0Z2MG9MZFA2TzMyREpmcFFVSmJvMERXcThhVHBCNjNkYWNRQWtWc1EzS2pvWXdiSFY?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "Newsom Moves to Fast-Track AI Safety Regulations Through Executive Order  The Hemet & San Jacinto Chronicle",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
+  },
+  {
     "id": "news-60722af83253",
     "title": "Sen. Sue Rezin Discusses AI Regulation and Concerns Over Job Displacement - WCSJ News",
     "jurisdiction": "International",
@@ -1122,6 +1445,25 @@
     "date_last_updated": "2026-12-04"
   },
   {
+    "id": "news-290f1d0abb05",
+    "title": "What the EU AI Act’s Article 50 means for professional work - Thomson Reuters",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORks4TmZtSnRBeTBnT3prSUJibVA0R2lvQi1BVWJtVmFKelM1eWczVFYxX1RiamNhY3VESGxkNG1Id1ktU2pyZTN4S3dFYnBKcllVNlRZcE1YbmstOWpfelpLN3VNTDFKVTdtTlp0bThXWWhiYUFCcERkM3NnVkx0M0wtaVA0SFdHR3Z0ZWpZakpnQ1VqU2pHdW5tOG5rYW5JUGQwR0FQUjhYWGt6Z3ZxSDU5NA?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-01",
+    "date_last_action": "2026-12-01",
+    "last_action_summary": "",
+    "summary": "What the EU AI Act’s Article 50 means for professional work  Thomson Reuters",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
+  },
+  {
     "id": "news-417c4d684379",
     "title": "Anthropic CEO outlines 5 principles for AI legislation - The Hill",
     "jurisdiction": "International",
@@ -1198,6 +1540,25 @@
     "date_last_updated": "2026-12-04"
   },
   {
+    "id": "news-17b9443baebb",
+    "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI | Amazon Web Services - Amazon Web Services (AWS)",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3VoREZsRklISVpZSDJGanZuR1E3TFNTT0dXR2RYZkphckViMk1NbjgxUVRGN2lWeUlNSnNxTXZPWDBzdENXNGZadmVka20zclAzTFQ4WF8tUUdXdVNrVW9IcFZQUXdLN0xyUVhYM2dhUTdQdTNwMl9iSVVfcFFfY1hpSkpqTC1NZDZtZDZXalo5cElPaW9pT01CNnEwRnRTcnZWT3dvcTFONDZxek5VZng1NWM3MEJNbGtOb2p2dW4?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-30",
+    "date_last_action": "2026-11-30",
+    "last_action_summary": "",
+    "summary": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI | Amazon Web Services  Amazon Web Services (AWS)",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
+  },
+  {
     "id": "news-035f137cd1fc",
     "title": "New 2027 Illinois laws address e-bike regulation, AI safety, healthcare | See list - ABC7 Chicago",
     "jurisdiction": "International",
@@ -1234,6 +1595,26 @@
     "summary": "Global AI Regulation: EU AI Act, U.S., UK, China, And Key Compliance Risks For Companies  Legal 500",
     "date_first_seen": "2026-12-04",
     "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-389ad6d3f62e",
+    "title": "New 2027 Illinois laws address e-bike regulation, fair ticket access, school emergency response, AI safety, healthcare, insurance - ABC7 Chicago",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVDN2aFZfRVVVNGFubzFuM0tjbW56aEFxRFc2UnZYWkx4OFJLZWc1NFhPRDM1bVdnRjNUSW12NHJYRHUtbkxxdTZkNi1ISkRBdGJRTlhITGl3RmVJZ0RYUlcyZVMwTVdVYmZmQi0xdG44dllDY3daUnRQUDRQZWhBdU96V2g2b3dZamlpSm1NWVF3UEU3TUxvZklwWk5wYjNlcWUxT1RVenloMFQ1bjB6RUlySHZ3S0ZaQm5vc2N5M1p3ZngzWThFWEIxUk1sZkdpaWZ6ZXNZcVh1N2pJR2xCZHBYSE1kQUJTU1pIa2h6Q2IteTTSAfgBQVVfeXFMTjBwSGdPZ0N0M1AtS2VzbVI5MHhmQVdKR2Q1UG94Y1lpMU1KYVJQTmVrbjJlWXRNSTRxZGpXTE9YOXA2enJqMFZHaFh1TF8zSHVEVTJRY3ZjYWV0SnlJNmpDR3A4VXQtUHVIS0FGdmQ1S2pzUEtqTy1WRUozOXlMbWxGX3ZzRzA5VFcyMTdROWI1SmZzLTNIMFRPWUNZRlpWZTVXZktfSTVxb0Y5d2d0ZHN2M01IWHhOSmJCYm1rMm1ibjdZRDdoNUZXUGFQdzB4QURfRVE2NnotSmJuclozSmJVcUh0VDJ0YW1wWERPT2VzU250bWRqWW0?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Financial Services",
+      "Education"
+    ],
+    "date_introduced": "2026-11-27",
+    "date_last_action": "2026-11-27",
+    "last_action_summary": "",
+    "summary": "New 2027 Illinois laws address e-bike regulation, fair ticket access, school emergency response, AI safety, healthcare, insurance  ABC7 Chicago",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
   },
   {
     "id": "news-6abbf982d7a4",
@@ -1291,6 +1672,25 @@
     "summary": "EU starts to enforce AI Act rules and transparency requirements  EUbusiness.com",
     "date_first_seen": "2026-12-04",
     "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-cb61d136ab4e",
+    "title": "This California GOA report may shape frontier AI safety nationwide. Here are 5 big takeaways - Transparency Coalition",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZVpuY1luamhubE9wZi1feE5pU05aNC1IOE44N0ZZOXdsdGdoRm1zeGJSS2dVQkZ4aTdIYkQ0MEowQ1pGNlhfZUtOWXlqMUZON1NISTZwQXp3QnlGWXZTNWp5VzNib1R3R0hVQWY5bnpfZjNTRDZtaWU5UWk2Q3FLX3ZuUzRJNWpidnYyN1Q4Q2VxQ2FUd0Y5R2RwTW9aSHl4?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-24",
+    "date_last_action": "2026-11-24",
+    "last_action_summary": "",
+    "summary": "This California GOA report may shape frontier AI safety nationwide. Here are 5 big takeaways  Transparency Coalition",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
   },
   {
     "id": "news-2ba19a48d2c1",
@@ -1502,6 +1902,25 @@
     "date_last_updated": "2026-12-04"
   },
   {
+    "id": "news-c4df00d5ef59",
+    "title": "NASCIO Survey Finds Gaps in AI Governance, Data Readiness Across State Governments - CDO Magazine",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbERvUHZvZlJYWFFZUTUtTVduTG1FRm5RaGRFZllsdVloQlhUR2pMUlJQTVJLRlA0X04zUVhsZXZQeTVjOGgxUG9YM2I3WVlJdFc5VkZDcTVMcHkwRGVVdWJGOTNBSFpKRGZwcEJZTWE5c3BFX1NNMDYzVFY5UlMzeW81MWVnTXhyN25CQWNPLTNDOWpHUnUtcTFIUlNnTTN4a3RQSE43NFZyS3JqV244UjJCVU1sUQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-17",
+    "date_last_action": "2026-11-17",
+    "last_action_summary": "",
+    "summary": "NASCIO Survey Finds Gaps in AI Governance, Data Readiness Across State Governments  CDO Magazine",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
+  },
+  {
     "id": "news-3f52dcdbc67c",
     "title": "Process as assurance: AI governance in the UK and Canada - Stephenson Harwood",
     "jurisdiction": "Canada — Federal",
@@ -1690,6 +2109,25 @@
     "summary": "As Ottawa Gambles on AI, Canadians Live with the Mistakes  The Walrus",
     "date_first_seen": "2026-12-04",
     "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-6b171029f694",
+    "title": "USX Cyber Introduces GUARDIENT AI Governance - The Detroit News",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeV9BaFlpZXBTMkY0dHVoMzhlek1qUmx5NC1KYS1EdUtmX25QRkZZZW9VWU1DS05NbkpVc2Vlalhub2FSdGxzT0ZLX293NVZQN2NGSUp6MlVMTXB1WkxiTXVQRlYxNmlGMDU3cmczS1RpNEtFM2Fwb3VuNUVfaU1VdjBRTkt0cGZ4SkphRE5HY182blVZa3B3LTZqRk5JVC01aGc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-10",
+    "date_last_action": "2026-11-10",
+    "last_action_summary": "",
+    "summary": "USX Cyber Introduces GUARDIENT AI Governance  The Detroit News",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
   },
   {
     "id": "fed-register-2026-22799",
@@ -1994,6 +2432,25 @@
     "summary": "Artificial Intelligence Policy: Navigating the Future of AI Governance  Coursera",
     "date_first_seen": "2026-12-04",
     "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-b90c83fa8c35",
+    "title": "The EU AI Act: Key Dates for Compliance (UPDATED) - JD Supra",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTTVuU21jWnZiMHYzRlJvTG1zaU5RN3V6Q1hERlktNVhDbnJfdFFPdjFDYkpwLUFCUDFqc1ZvZHl2UVVXbnFFZUVmUjRzY1FINkNEWFBGQnFQWk5aWTJJdFBMTXlDN0JGdVJrdTAxcVBaZFpSdk9taW5vcEY3bHk2ckdYYk04NHdw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-09-24",
+    "date_last_action": "2026-09-24",
+    "last_action_summary": "",
+    "summary": "The EU AI Act: Key Dates for Compliance (UPDATED)  JD Supra",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
   },
   {
     "id": "news-3cdbc9e6296a",
@@ -13564,6 +14021,25 @@
     "date_last_updated": "2026-03-31"
   },
   {
+    "id": "congress-gov-hr1770-119",
+    "title": "Consumer Safety Technology Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/1770",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2025-03-03",
+    "date_last_action": "2025-07-15",
+    "last_action_summary": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "summary": "Consumer Safety Technology ActThis bill (1) establishes a pilot program to explore the use of artificial intelligence to support the Consumer Product Safety Commission (CPSC), and (2) requires reports related to&nbsp;blockchain technology and digital tokens.Specifically, the CPSC must consult with relevant stakeholders, such as data scientists and product manufacturers, and use artificial intelligence for a least one of the following purposes: (1) tracking trends in injuries involving consumer products, (2) identifying consumer product hazards, (3) monitoring the sale of recalled consumer products, or (4) identifying consumer products that do not meet specified importation requirements related to product safety.The bill also requires (1) the Department of Commerce to report on existing and emerging uses of blockchain technology for consumer protection, and (2) the Federal Trade Commission to report on its efforts to prevent unfair or deceptive practices relating to digital tokens.",
+    "date_first_seen": "2026-03-28",
+    "date_last_updated": "2026-12-05"
+  },
+  {
     "id": "congress-gov-s2262-119",
     "title": "American Voices in Federal Lands Act",
     "jurisdiction": "United States — Federal",
@@ -14017,25 +14493,6 @@
     "date_last_action": "2025-03-26",
     "last_action_summary": "Introduced in House",
     "summary": "Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2025 or the CREATE AI Act of 2025This bill establishes a national program to provide U.S. researchers, educators, and students with access to artificial intelligence (AI) data, computational resources, educational tools and services, and testbeds.The program, to be known as the National Artificial Intelligence Research Resource (NAIRR), must be established by the National Science Foundation (NSF) to improve U.S. AI research capacity and spur the strategic development of AI capabilities. NAIRR may accept and use donated resources from the private sector and federal agencies.Those eligible to use NAIRR resources are (1) researchers, educators, and students based in the United States and affiliated with a U.S. institution of higher education, nonprofit, executive agency, or other specified entity; and (2) employees of U.S. executive agencies or federally funded research and development centers with ...",
-    "date_first_seen": "2026-03-28",
-    "date_last_updated": "2026-03-28"
-  },
-  {
-    "id": "congress-gov-hr1770-119",
-    "title": "Consumer Safety Technology Act",
-    "jurisdiction": "United States — Federal",
-    "jurisdiction_code": "US-FED",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/1770",
-    "source_name": "Congress.gov",
-    "type": "legislation",
-    "status": "Proposed",
-    "domains": [
-      "General"
-    ],
-    "date_introduced": "2025-03-03",
-    "date_last_action": "2025-03-03",
-    "last_action_summary": "Introduced in House",
-    "summary": "Consumer Safety Technology ActThis bill (1) establishes a pilot program to explore the use of artificial intelligence to support the Consumer Product Safety Commission (CPSC), and (2) requires reports related to&nbsp;blockchain technology and digital tokens.Specifically, the CPSC must consult with relevant stakeholders, such as data scientists and product manufacturers, and use artificial intelligence for a least one of the following purposes: (1) tracking trends in injuries involving consumer products, (2) identifying consumer product hazards, (3) monitoring the sale of recalled consumer products, or (4) identifying consumer products that do not meet specified importation requirements related to product safety.The bill also requires (1) the Department of Commerce to report on existing and emerging uses of blockchain technology for consumer protection, and (2) the Federal Trade Commission to report on its efforts to prevent unfair or deceptive practices relating to digital tokens.",
     "date_first_seen": "2026-03-28",
     "date_last_updated": "2026-03-28"
   },
@@ -14937,5 +15394,43 @@
     "summary": "PE/24/2024/REV/1",
     "date_first_seen": "2026-12-04",
     "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "eurlex-1611",
+    "title": "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence and amending Regulations (EC) No 300/2008, (EU) No 167/2013, (EU) No 168/2013, (EU) 2018/858, (EU) 2018/1139 and (EU) 2019/2144 and Directives 2014/90/EU, (EU) 2016/797 and (EU) 2020/1828 (Artificial Intelligence Act) (Text with EEA relevance)",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://eur-lex.europa.eu./legal-content/AUTO/?uri=CELEX:32024R1689&qid=1796483799888&rid=9",
+    "source_name": "EUR-Lex",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "",
+    "date_last_action": "",
+    "last_action_summary": "",
+    "summary": "PE/24/2024/REV/1",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
+  },
+  {
+    "id": "eurlex-32607",
+    "title": "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence and amending Regulations (EC) No 300/2008, (EU) No 167/2013, (EU) No 168/2013, (EU) 2018/858, (EU) 2018/1139 and (EU) 2019/2144 and Directives 2014/90/EU, (EU) 2016/797 and (EU) 2020/1828 (Artificial IntelligenceAct) (Text with EEA relevance)",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://eur-lex.europa.eu./legal-content/AUTO/?uri=CELEX:32024R1689&qid=1796483811155&rid=2",
+    "source_name": "EUR-Lex",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "",
+    "date_last_action": "",
+    "last_action_summary": "",
+    "summary": "PE/24/2024/REV/1",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-05"
   }
 ]
