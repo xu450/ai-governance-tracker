@@ -19,6 +19,329 @@
     "date_last_updated": "2026-12-05"
   },
   {
+    "id": "news-0ce253f09228",
+    "title": "Exclusive: Anthropic CEO calls for stronger regulation of AI - ABC News - Breaking News, Latest News and Videos",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTnFDeXdUaGRRY3FzRWFMbVpRbFBrVXVhOHNDWDRMaFQ1T1kzclBENEtWa3R5UDBDQktzb3Z3N0FYUjJsejBwZUY5eURuejdvaFg4eXJrSndRLWdvTGtDcVdwOFdXeHZlVWo4eXJDc3ZGWlg0aTZwak1ySWwtS3hkSzNmdVR3MEhGXzdGRDRjV3dpMzVTOFhDX0o1Z3FBSDBqamfSAacBQVVfeXFMTzVVZEpXZk9NbHhzV241am1weGozclJlMUV6WFd1VFFQSnhoLXhibFlnVnNQaGRsUm5QNjFtT2F4ZXdQUk9BN0VCbHgweEUySVhkMjRHZDROSmRoem1FUGwzTXVVd2wxZWkycDdWZld1RW5JaFJJd0tQMkx2VlkwNG9wS3Z6blByVkFpLV9lbEhjMjNSTDdoQzROTDhPbnlGbTdlRHJIUE0?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "",
+    "summary": "Exclusive: Anthropic CEO calls for stronger regulation of AI  ABC News - Breaking News, Latest News and Videos",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-07"
+  },
+  {
+    "id": "news-96b93c5e9984",
+    "title": "A California lawmaker wants to stop AI from being used to write the state's laws - capradio.org",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVXY1OVgxdVFsQXdFaTQ2VnozM1lqSXVXeHhqNzVtWTdyRVlXZ1JnNlRIV3E2THhxNWJBbHpsWUxISnhSNTR3MHdEZ0FQSFp0bmFzUDh0QV9pYTJicnFucnJyNEdCQzA4S21yRHRlOU4wX182YVpNUFRxejRzRnRlQkNyU0ROWkV5RzJWb3BsUlJlQ1dWTW93cWZ3V2hvbmdmeEREc0ZrbkpmaS1Sa3RDTm1sTnZnNS1YcXBOQlFrTTRra3M?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "",
+    "summary": "A California lawmaker wants to stop AI from being used to write the state's laws  capradio.org",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
+    "id": "news-f96d88b8cdc3",
+    "title": "What the Blue Wave Means for AI Policy - Lawfare",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQWd2cWhoTTFROU9JdWxFQnYwSnhDV3ZScUgyb0pGalNXd2E2Z0FsSVZzY2VEZHAxNEJRMG5kdGdFb2pUN285MDlWd3hTSExNWGNObmxua3p4bUNjLS1BWGNoRUJaU0xYODdWQ1hTRzVndDNqNUQ2NFVLVkcxcl9Qag?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "",
+    "summary": "What the Blue Wave Means for AI Policy  Lawfare",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
+    "id": "news-05a1511adb6e",
+    "title": "Va. General Assembly embraces flexible approach for AI regulation - Virginia Mercury",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT3V0Y2NtZTd1c1BCNmRmQ3F5VzRPVG9PNEdVX0RGQmRxemQ5aTltQ1dUQTAyUE5KU044dnRWejdKSjV6MXc2S0JrVVZUMlFTTXlqYzV4VHZ2dUZXcnhhSkUwYmZhRGRUOXVtUHZNRHpWOWh5SWN1OXh5TW9saHRQVlZaZ19YaG43bkVUZFNMRE1VT3ViazVCYVd2dTdQNEFqNTl4eQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "",
+    "summary": "Va. General Assembly embraces flexible approach for AI regulation  Virginia Mercury",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
+    "id": "news-738f68af4a39",
+    "title": "Dario Amodei says Anthropic’s AI draft went too far on state laws—and he hadn’t read it - Digg",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1uLV9abzhnTDl0VVVUY0gycTVtbVluR1A3TGZnNGZ2NGJ3RE0xZ3ZXM0RONC0xeVVUYlA3UVZPUjY5X2Fw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "",
+    "summary": "Dario Amodei says Anthropic’s AI draft went too far on state laws—and he hadn’t read it  Digg",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
+    "id": "news-26097283c400",
+    "title": "Anthropic CEO Dario Amodei responds to criticism over AI laws; promises five safety measures - The Times of India",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQQ1dQeGNRcUh4SFdPeHhlbDRYeV84LVRXaVM5bXRTT3oydDU4ZVpsenZSTzgxTnFmTnVjQVI5V2pmcFlqQzB5RmVLNmxGbDlENmtTREpia3FVSEZweHZWbnltQ3cyTng4WEVKYkV5LWx5Uml2b1ZVZE5ROEd2NWFLU0NESVp0MWI2b1RNZFFtWTFUd1NYWmlBY1hDaHlXUVZUZlF4MWVDSG9jX1h0dzBhSXRvTFJYeTZULWxUV1J6TmhvR3BwbXFhdEhjeEVudDRQcmt1cVhLbHBMam5yLUxIdFlCN1RxMEY0MDltajMtNjVIemd6OWlpX1Fxb1F5MWlNS1ZFbdIBigJBVV95cUxOcTNHQWxRYkZDQS1PZS1aYmJmQ3N5OUhmemkxbWtRSzBRWUxBa0tSWHlkSDNVOEhNN1BMd0dqR1R6S3VQdmY2emZRRjdCLTBPMm1OZHl3d25hYV96NmpRX0h1YTItNWs2SXpGd1pmMVRxWTFHTDhUSHg4a0lvcDc3bzVmWjk4ZDV1aS0tb2pRakhmYUVUVkpKb1R2b1hiSElGa2p6aDZSQnFPMWYzVVFIT3R5OFRkTHNwWGtHb3ZieERWS241S1lha3FXQ0VzajF5WndNbURVZjM2aUppbDlqQ3JWSVNzbVFyd2dHVW5kR0pFcE1aTVM3OThXWmR4bWpJQ0lmSWJfX2RfQQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "",
+    "summary": "Anthropic CEO Dario Amodei responds to criticism over AI laws; promises five safety measures  The Times of India",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
+    "id": "news-ab4756cf7fe0",
+    "title": "Amodei vows active role in shaping US AI safety laws - Awaz The Voice",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa2VscUdKRVNRTDJ4SFlrZmRLQnZLWVZWWWJsNDVPcFkwVk5XcnZLcl9JQUxxN2hsci1abTFoMERmQnlITGxDRUpOd29fTFN2bDdseHdTXzNDWmEtUWpyd0NRdktKWXFucEZaTkZtdjd2aVVjeUJKVUxkWVNZdXZKXzNoeG5ELV9fbGNBZDUzQklfVVE0RTlPdXhXUmxhVEtSX3ByczZiaFY?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "",
+    "summary": "Amodei vows active role in shaping US AI safety laws  Awaz The Voice",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
+    "id": "news-69ddd7c1e719",
+    "title": "Anthropic’s CEO Said He Supports Strict AI Guardrails and Explained Mistakes in the Company’s Legislative Strategy - Incrypted",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNT0N3cmRvQlVJeHI1TU83SS1DX1JBNXkxTkdacTQ0UmJ5SWQ5MkJ0UGlUeDYwYWVXa2toZW9jV0Z5djFjeXNQQWFTNEd0dXMzaFVxVUdJVTcyUlh2Yi1qWjQ4U2lGc1JDZlJUd0Vna3BuaDRmaHptNXlSMkJzUnVSWVgzQl9ZcW9CNnVncEJTTjloMXhqcXhXbjN2WjlPTGxMRWlzMGZleFc3am85dXRFOTRGSUdVQUQ2M05EY2FhanFqdmo0RVBjOVpDV1pPcmdHeXRkeA?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "",
+    "summary": "Anthropic’s CEO Said He Supports Strict AI Guardrails and Explained Mistakes in the Company’s Legislative Strategy  Incrypted",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
+    "id": "news-e7976b1f3b1a",
+    "title": "EU Prepares AI Act Proceedings Against OpenAI and Anthropic Over Escaped AI Agents - Technology Org",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVXpxdk00bkF0dHp5Z0hTbUVjVDNvS2J2OHp5V0pleG1EZGJVWXFnVzBNWWI5STl6Z3ZYNi15YmlXd01vbjE1VFh6RkhUcXczemU4ZFFOVzFmUTNqUUpnT25kNkpCWHgwLWhPanhrOUExR05uNS1XTXpHdjZIY21neTZxM1JBQ1JFaGozdXJ3TzE5ZEJMbmJvYXVLcw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "",
+    "summary": "EU Prepares AI Act Proceedings Against OpenAI and Anthropic Over Escaped AI Agents  Technology Org",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
+    "id": "news-606f4aea2775",
+    "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules - The Decoder",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaEE1Qy10ZTRDRnpRYlhEaDdzd1NObWM5WDd1aWNkVjFETThfOG1SZ0lrQ0t1Z2tWeHV2UWIzb1ZaS1hLTjFTeVFqTVMwX1VPV2lMY3hUV191SW5IRkdRQVRsUXg4Y2F1bkotSDhlZjhsRVpkckhGUllmSy1BNnBxWkU2YmZLQ19fYmt0a2ljVGFRWmtmZl9xNERiTm1rSXJEbDV5Q3dkb1pQZjdDWk5nTXFtbXExUQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "",
+    "summary": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules  The Decoder",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
+    "id": "news-83381f06c66d",
+    "title": "Amodei says Anthropic will back binding AI safety rules, admits leaked draft went too far on preemption - CEO Economy",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWERrZHU4LVN6S01WV2VWalY1a1BJWU9kM3ZGNWE5bHVrSlpEUjZoM21kcUpQbVhfY1FSRUUzZjE4SXVEeDIwMkltRXJlb2R3MVZJQlVPSjdBbmMxUlJOMGpTeTlUOUFFMjhhQ003WWVOQ3VhajZTQlA0ZHZ2Y0QyUkF1d3BLZzd6MjVNUE1R?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "",
+    "summary": "Amodei says Anthropic will back binding AI safety rules, admits leaked draft went too far on preemption  CEO Economy",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
+    "id": "news-f19dfc664a62",
+    "title": "Anthropic CEO Dario Amodei admits errors in leaked AI safety draft - Crypto Briefing",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53ak9BLWN1TFNSWHlhWmRfTmd6U3R5ckpfQWctS213UTBMTGdtdm1RbzFFdkw2ZmZfNjNDdUpPYmJ6Z0l4UXJGZlY0RzlHd0pqYi1WR3FYdE0tdjZmckdxUXBZYjA5UkhpY0JhRTg0dTF1WWEyOUhkUlh4dFZka1E?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "",
+    "summary": "Anthropic CEO Dario Amodei admits errors in leaked AI safety draft  Crypto Briefing",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
+    "id": "news-a41b732f02fc",
+    "title": "Prometeia stress-tests synthetic data in EU AI sandbox - FinTech Global",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbEdWWVg2VHlLV0xaY09fNDNXdW5ldklrUF94WG5Ea1VNX1BxQnVCbHpmODlIajlDdkhiNVFGaDA3cFpKMDh2MHJDU3ZWTEU1RnNSX1kyRUkzb0IxN2Z4ZS0xTXduODRhMzVKM0NqbmZFb25PcWNycm9XUldtaldqTGJMQ0MyMWU5aThXakJxdWVNT1k?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Financial Services"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "",
+    "summary": "Prometeia stress-tests synthetic data in EU AI sandbox  FinTech Global",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
+    "id": "news-5f5d87cd15d0",
+    "title": "Prometeia synthetic data and the AI Act: pilot scope - NeoTeo",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdEgtTXlDWXlxRWV6V19wU3lybTlhYk9fSHZXcU1EdTNOcE5URlQzNGstVHlidmtGNTNiaXdSYVBlc01YQ2FBRlpENG1KclE5MXlXVkJyU3BCd1JCbHljZEh6Um1lWUJMd3I4ZG9MeldCNXkwcFdyd2NHa2hfOUg5cEdZUTRmNzRBRTBXdXpOY1lENmo0RFlj?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "",
+    "summary": "Prometeia synthetic data and the AI Act: pilot scope  NeoTeo",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
+    "id": "news-6b4a69b79253",
+    "title": "Jonathan Reynolds rules out a UK AI law over fears of losing frontier models - Startup Fortune",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVDk1d3RKZ09uZ2tGMWpGS00wNEJjUFJCVElaekFxSi1BckxBUWVhY1JaVnVXR0JlcGZORkVvRjY2c2pHVnQtS0NLbFc2VTR6VEhJNms5MjBMSVZUa3cxSmRmcUFZSEhSSmlLaDN6QlY1dVJWZEEwVXI4aUZaNGZ5QkxfYm9HNXhuVHdmS3ltR3EyeFUzY1AxRU5faVg3bHNIN3prNkUtRQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "",
+    "summary": "Jonathan Reynolds rules out a UK AI law over fears of losing frontier models  Startup Fortune",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
+    "id": "news-9cfd92e68c2f",
+    "title": "Italy’s lower house writes an AI rulebook for lawmakers, and frames it as a sovereignty issue - Decode39",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2FiUEFNbFNMajRkNExWY0szQWhyVFJULVBwaS05dGktWm5Kbl9hWFRodW9pZXF6VWxkUVBRWHVOc3VvT2t4akd3WVRBYlJqMlREZDVQSWVJQzJRY2FXazVrT1dHZWJmWURvSi1XejhCSjJzbkVocERIU1ZiekxmYmRDemF4UmR4QXRzcFphYWRMTElYTGRxSVNHVmNtWWhSSE5sNw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "",
+    "summary": "Italy’s lower house writes an AI rulebook for lawmakers, and frames it as a sovereignty issue  Decode39",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
+    "id": "news-c05c3b48ba2c",
+    "title": "EU Prepares OpenAI And Anthropic Probes Over AI Agent Breaches - Dataconomy",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbTRiQS10Y0ljQnhZUE5uT1Jkd2VOaWozT2lkMnBkdUhmR1NqeXFncDREWGpPRlAyalR3ZzVNaGdwLW5GaU5nZ1pOcE5ITm80TFZLS1FsX2ljcklyMGlHNENkaEZFdnpodHpfWjJ4LW11bkxSTTF3czZVRVppQkE3ZWZsVVZIeF9TUzJEWXdhUENtdw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "",
+    "summary": "EU Prepares OpenAI And Anthropic Probes Over AI Agent Breaches  Dataconomy",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
     "id": "news-e10efec3ba76",
     "title": "Business secretary warns against laws to slow AI development - BBC",
     "jurisdiction": "International",
@@ -152,6 +475,44 @@
     "date_last_updated": "2026-12-06"
   },
   {
+    "id": "news-e37a499f04ad",
+    "title": "What Should AI Guardrails Look Like? A Guide to the Proposals - Bloomberg",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYU43VWRoQmtkV2s4S1VQaF9fNWxIOFlvbFZsOFJIMW5UeFpzNVAxR3BUa1FSYmYxRC1EdldCUUpRYU5BOVh3UUY3VmZ5UkRVOU9WLVo3QjJTZ3dWbnhlMkM2WjktTEdwSkRxU2k1UFhnU1VIX0JMUVg1Um9yZ1JtM3NsdXpUVHZsZ3BDb2pDVkV6clEwamU5dGk1WUI5cjJPOGp1MXloVkZOSXJZTml1alNzSFNVRnlEQ0k3dGNfMThLRFk?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-06",
+    "date_last_action": "2026-12-06",
+    "last_action_summary": "",
+    "summary": "What Should AI Guardrails Look Like? A Guide to the Proposals  Bloomberg",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
+    "id": "news-5215d0300684",
+    "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation | AI (artificial intelligence) - The Guardian",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEdJRkxSM2w4Y1IwX0dpNGdMNlRyWndMcXFhQksxcTM3ZXpwZ0s4OHNMajRoUjB3b0hrR3RySzdRbFZ3ckd0VzdraWZ1WWhJX0Noa2V3cHZkd080eVM2bDhrWUtfMURDNERsTS1tQVF6amtpb1hzQ0IzQ2FVYkwyaTVwSWRMVmRKT0l3YmlfcGpPMDlMSHZYR09UOA?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-06",
+    "date_last_action": "2026-12-06",
+    "last_action_summary": "",
+    "summary": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation | AI (artificial intelligence)  The Guardian",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
     "id": "news-76b3d1c93d22",
     "title": "New York Needs a Thoughtful, Technical Based, and Collaborative Approach to AI Regulation - Empire Report",
     "jurisdiction": "International",
@@ -167,25 +528,6 @@
     "date_last_action": "2026-12-05",
     "last_action_summary": "",
     "summary": "New York Needs a Thoughtful, Technical Based, and Collaborative Approach to AI Regulation  Empire Report",
-    "date_first_seen": "2026-12-05",
-    "date_last_updated": "2026-12-05"
-  },
-  {
-    "id": "news-0ce253f09228",
-    "title": "Exclusive: Anthropic CEO calls for stronger regulation of AI - ABC News - Breaking News, Latest News and Videos",
-    "jurisdiction": "International",
-    "jurisdiction_code": "INTL",
-    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTnFDeXdUaGRRY3FzRWFMbVpRbFBrVXVhOHNDWDRMaFQ1T1kzclBENEtWa3R5UDBDQktzb3Z3N0FYUjJsejBwZUY5eURuejdvaFg4eXJrSndRLWdvTGtDcVdwOFdXeHZlVWo4eXJDc3ZGWlg0aTZwak1ySWwtS3hkSzNmdVR3MEhGXzdGRDRjV3dpMzVTOFhDX0o1Z3FBSDBqamfSAacBQVVfeXFMTzVVZEpXZk9NbHhzV241am1weGozclJlMUV6WFd1VFFQSnhoLXhibFlnVnNQaGRsUm5QNjFtT2F4ZXdQUk9BN0VCbHgweEUySVhkMjRHZDROSmRoem1FUGwzTXVVd2wxZWkycDdWZld1RW5JaFJJd0tQMkx2VlkwNG9wS3Z6blByVkFpLV9lbEhjMjNSTDdoQzROTDhPbnlGbTdlRHJIUE0?oc=5",
-    "source_name": "Google News",
-    "type": "news",
-    "status": "Proposed",
-    "domains": [
-      "General"
-    ],
-    "date_introduced": "2026-12-05",
-    "date_last_action": "2026-12-05",
-    "last_action_summary": "",
-    "summary": "Exclusive: Anthropic CEO calls for stronger regulation of AI  ABC News - Breaking News, Latest News and Videos",
     "date_first_seen": "2026-12-05",
     "date_last_updated": "2026-12-05"
   },
@@ -226,6 +568,25 @@
     "summary": "EU Probes OpenAI & Anthropic Over AI Agent Escapes & Fines  theoptimist.news",
     "date_first_seen": "2026-12-05",
     "date_last_updated": "2026-12-05"
+  },
+  {
+    "id": "news-98454fb2bf85",
+    "title": "EU readies formal AI Act probes into Anthropic and OpenAI - Dealroom",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMk43bkNTV2FTSzZSNnAxR1dNeUlMVHlDdnh3dGEyNHlGMHhfc3VqXzVjd29KYldWRnZSQmFtQUxMckw4eU9SWENaWGh6bUdfenhNVWE3Z2tQUjFrTVdmNEUydGJXdFlWajBnLTdvdDFia2lvbkZoampDS1FqVzk2Q3lMN2Q1Y3FWeEJ3X2FmcnF0MUpHVkE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-05",
+    "date_last_action": "2026-12-05",
+    "last_action_summary": "",
+    "summary": "EU readies formal AI Act probes into Anthropic and OpenAI  Dealroom",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
   },
   {
     "id": "news-a112362176a2",
@@ -569,6 +930,25 @@
     "summary": "EU Readies Formal AI Act Probes Into OpenAI and Anthropic Over Model Escapes  BigGo Finance",
     "date_first_seen": "2026-12-05",
     "date_last_updated": "2026-12-05"
+  },
+  {
+    "id": "news-1567b5eec4b0",
+    "title": "State Data Center Policy 101: 2026 Legislative Guide - MultiState",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKbG5VQzhnMDlHbS1BYmo5djJKaEExVG5Sa1dna3hhbHJWZ1VpWTZ0Y1EybUJGdWRNYktqSEN1TzlQa0FBR2IwZ2EzdHpZcUdxSGJiZjdWbV9NT0Zia0d3NHppTzRNeVBNMDJqdGZDel9hQQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-04",
+    "date_last_action": "2026-12-04",
+    "last_action_summary": "",
+    "summary": "State Data Center Policy 101: 2026 Legislative Guide  MultiState",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
   },
   {
     "id": "news-b09643f0d8aa",
@@ -1483,6 +1863,25 @@
     "date_last_updated": "2026-12-06"
   },
   {
+    "id": "news-3a933452e383",
+    "title": "Inside the Issues: Record-setting rain; AI safety and regulation - Spectrum News",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWjBxYkhlTXVvaFdZa0QzdjZwc2JuMXRxcmtjWHk4R0RTOUdOUFZiT2ZLZ3A0N3VneFNyX3BWUjdCWUpVek9KbFJiMmZpakxuSUFaVUZFZE5ZM09IUDRUaXl2VldBaWZ3bG83TW5yMEN2VmVEeF9lYks0REI0V3hZV1h6aFZmQ0hnZUphaG1UeVVtRjBnWU9odDhDQUI1Wko5VmIxaW1zT3JicDdkdEw3MUt6X0V0T0Q5V29BWWhIbExoWVV4cDBLUEhPMWRSa2Jo?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "Inside the Issues: Record-setting rain; AI safety and regulation  Spectrum News",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
     "id": "news-60722af83253",
     "title": "Sen. Sue Rezin Discusses AI Regulation and Concerns Over Job Displacement - WCSJ News",
     "jurisdiction": "International",
@@ -2187,6 +2586,25 @@
     "date_last_updated": "2026-12-04"
   },
   {
+    "id": "news-ec3bb03a96ba",
+    "title": "ML Spotlight: AI Governance in Practice • News & Events - Penn Carey Law School",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWlA2TlpjRmRqUEhPVHlzeW5SdjRseGFtSmNYQndvSUpzb3VmR2kwbVY5UWR3NTdNVE93S2xhTGFSN1JaR2JfTU1UZW5xTE5iS3poNG0yXy1kcFRJb1l1bWZESFQ5ZmVuZE55RHB5UjBsSU9xbjlFbldxUWRJbkZQMkNSSnR1UTQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Education"
+    ],
+    "date_introduced": "2026-11-16",
+    "date_last_action": "2026-11-16",
+    "last_action_summary": "",
+    "summary": "ML Spotlight: AI Governance in Practice • News & Events  Penn Carey Law School",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
     "id": "news-81e07fe27b63",
     "title": "Why Canada needs AI regulation in criminal justice - CBA National Magazine",
     "jurisdiction": "Canada — Federal",
@@ -2871,6 +3289,25 @@
     "date_last_updated": "2026-12-04"
   },
   {
+    "id": "news-141f421e8e36",
+    "title": "AI governance has entered its next phase: closing the confidence gap - EY",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdWx0RkMweUhMQUpGeE9EaGhkc3VabHdsVUJkeWhkdTNxMENIcFpQUlhFcXVmWExxcG5aTVFxaVc0azVJelF5WEVOZkxURmxFRVRFNm9lNnNVMkx2c3BLdlRMN01UUHNrbmUxVUZ0VFVtVTQ2YzRJR3RuOTE3Ym5YOVcwNjdRdjFMVW90MXZ3aEUtQ1d1aVdzZUo2bWJ5LXFJY0JmYnNNSnh3QWdxLVJKMg?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-09-15",
+    "date_last_action": "2026-09-15",
+    "last_action_summary": "",
+    "summary": "AI governance has entered its next phase: closing the confidence gap  EY",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
     "id": "fed-register-2026-18612",
     "title": "Medical Devices; Cardiovascular Devices; Classification of the Cardiovascular Machine Learning-Based Notification Software",
     "jurisdiction": "United States — Federal",
@@ -2945,6 +3382,25 @@
     "summary": "Governing Finance in the Algorithmic Era: India's Delicate Balance Between Innovation and Regulation  SCC Online",
     "date_first_seen": "2026-12-04",
     "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-797e6830044a",
+    "title": "The Three Laws of AI Governance - American Alliance of Museums",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2bmJDM0hZRk1nbGt0QTJiZXR1eUpac2pYVGY3TFRSR3R2SHFnWENjaEpPek1qXzBWYVdoU1YySGx3b3JDQkpORUhCZjJrcUhsZEFrbVpuMHhLTzlTTHlzYmhrTnNPSU1WQXNKOU1pc1psaUw0?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-08-31",
+    "date_last_action": "2026-08-31",
+    "last_action_summary": "",
+    "summary": "The Three Laws of AI Governance  American Alliance of Museums",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
   },
   {
     "id": "news-fe4b7cbce20a",
@@ -3040,6 +3496,44 @@
     "summary": "The NOAA Science Advisory Board (SAB) is the only Federal Advisory Committee with responsibility to advise the Under Secretary of Commerce for Oceans and Atmosphere on long- and short-range strategies for research, education and the application of science to resource management and environmental assessment and prediction. NOAA seeks candidates with expertise in areas relevant to its mission, including Federal, State, and local government; social and behavioral sciences; artificial intelligence and machine learning; high performance computing; data management, including open access and accessibility; uncrewed systems; whale research and conservation; aircraft systems and modernization; and economic analysis, including cost-benefit evaluation of observing systems. NOAA also encourages nominations of qualified mid-career scientists and engineers.",
     "date_first_seen": "2026-12-04",
     "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-f25a9c9d128e",
+    "title": "AI and US-Mexico Relations: Global Governance Strategies - Baker Institute",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUld2U2pfXzFRdFNqQzVHSHYyVFJFQTF0dkk5V2lzYmZVTlBFMTY3QmdHYVhXbDV1Tm9FOWJhVzEzdHI1UmpoeXNodkczaHl0RTVwcV9zRjZxam1VdTJBVTRuSDZJV01CZXZWMnpEUzlDMElDRS1yS1JxV3h5NFp3U0xGZ1ZIck5rTmVLTFltQ1BVUjkyQnRZSDdKOA?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-08-19",
+    "date_last_action": "2026-08-19",
+    "last_action_summary": "",
+    "summary": "AI and US-Mexico Relations: Global Governance Strategies  Baker Institute",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
+    "id": "news-1cffb3995350",
+    "title": "The Gap Between State and Territorial AI Policies and Public Health Practice - Association of State and Territorial Health Officials | ASTHO",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNV1FIdk1wdUxEdVFhR0QxZmZFU1Q4cVVTaG5iWUpyTy13NkxsbkRhMmtEaXhtSjM4RTI1NDJwcExKTXhoaFJLQWFqUmk3a0VTWWhKUWdLOFp0a1NwOExBSHpyTFYzSFhHR2g2cW85bE5TWTgtcDhpalN6U0dWY3dXOFNoN3F6RFc0WTV0WERFUWVKUi1FNVkxc0xLNjNEMnRhZ1FpejU1c1B2RUN1R19fVjZZblIwZjBnWW8xYg?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Healthcare"
+    ],
+    "date_introduced": "2026-08-18",
+    "date_last_action": "2026-08-18",
+    "last_action_summary": "",
+    "summary": "The Gap Between State and Territorial AI Policies and Public Health Practice  Association of State and Territorial Health Officials | ASTHO",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
   },
   {
     "id": "news-3ab68f1ca249",
@@ -3482,6 +3976,44 @@
     "date_last_updated": "2026-12-04"
   },
   {
+    "id": "news-16e2146ea2e0",
+    "title": "What SUNY’s Systemwide AI Policy Means for Public University IT Leaders - EdTech Magazine",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb1pNaVhQZ0FZZ3RjWGlOTTVJU2ZLNHJtcldqSjU1T2lHeHNRQUJkdS1zb0FkRUpJVGk3N2hScVpDOV9lUE1paUJyLVJKX2I4NXZtSmc2YkFJQWZtTDZQOGUxUnZCdmJmUTU4T2Z5czNXRXY1ZUNmc3p1QW1wWVpKWUlvOGtVRVRyakxzRlhvSHN4Mm1tUkJnY1ZfREs?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Education"
+    ],
+    "date_introduced": "2026-06-26",
+    "date_last_action": "2026-06-26",
+    "last_action_summary": "",
+    "summary": "What SUNY’s Systemwide AI Policy Means for Public University IT Leaders  EdTech Magazine",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
+    "id": "news-b22b7240bb1c",
+    "title": "From governance to execution in federal AI policy - Brookings",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOFd0bGltX1dOVmFYcTMtMk1Qem1FTmpDSExGbHJSazJRVlhUd3JROXNzQmpleEc5LW1ZR0VpN2JFU0V1NzhSN1N5OE0xaGIxZFZQRlgyVjEwM2hmNXpXSjVhSzdnWW01VzdXT3lfSFc4UEZtX3Y5R3RNa0NmYmY3TlZXYkM4WVhwcEt6VkhR?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-06-25",
+    "date_last_action": "2026-06-25",
+    "last_action_summary": "",
+    "summary": "From governance to execution in federal AI policy  Brookings",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
     "id": "congress-gov-hr4801-119",
     "title": "Unleashing AI Innovation in Financial Services Act",
     "jurisdiction": "United States — Federal",
@@ -3789,6 +4321,25 @@
     "date_last_updated": "2026-12-04"
   },
   {
+    "id": "news-6a456061d61e",
+    "title": "Canada moves to regulate social media and AI chatbots - Jurist.org",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlFtejQ1N1h0bnFqYTYzaDhyOWNCT09wSUhlRER4Z0UtWUNmcjdlc0gtaWVIeG1OVlJhRHB6YXNZZ09lS193QlF4Ql94MTAxRUl1SnlVNXktLS1CVGVHR29yRWswRVllcl94Uy1vWThSZENnMVlWeVd2SHgwWHpPR2lUdFNnRks0STlYSEV5aHhBa0pM?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-06-11",
+    "date_last_action": "2026-06-11",
+    "last_action_summary": "",
+    "summary": "Canada moves to regulate social media and AI chatbots  Jurist.org",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
+  },
+  {
     "id": "news-f14debbcf8b5",
     "title": "Canada introduces legislation to ban social media for children under 16, regulate AI chatbots - Reuters",
     "jurisdiction": "Canada — Federal",
@@ -3825,6 +4376,25 @@
     "summary": "Canada Cannot Compete on AI Regulation, but It Can Coordinate It  Centre for International Governance Innovation",
     "date_first_seen": "2026-12-04",
     "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-c5583fab7ade",
+    "title": "4 steps for businesses to establish an AI governance policy - Financial Management magazine",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcm8wRlY2dG1tN2FKZTZITzRnMU4zcnlMWEY1NmY3X1dWc05YOGs5ZXJBWFZHM29Od0N4RzlDdEk3SmJyYVRVZk9Qc25Tbl91eENpdERnNkhXVjhYcGRCU2hVcThrR21LOE1udm1nNVBERmxaM3NRUl8xTjdRRzh2d1ZBaEFWVGVIekpaRFk2bG9qOGpraW0zUmMtX2dwazV4UC1uR1NJRQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Financial Services"
+    ],
+    "date_introduced": "2026-06-05",
+    "date_last_action": "2026-06-05",
+    "last_action_summary": "",
+    "summary": "4 steps for businesses to establish an AI governance policy  Financial Management magazine",
+    "date_first_seen": "2026-12-07",
+    "date_last_updated": "2026-12-07"
   },
   {
     "id": "news-9917486738eb",
