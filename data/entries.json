@@ -1,5 +1,537 @@
 [
   {
+    "id": "news-e881306ebafd",
+    "title": "AI safety can't wait—We need bold action now to protect the public - The Official Microsoft Blog",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51VXVIVUdEVWw1SWtrRV90aXdqNEE1bGExanBwbDE5R1BPSDlTa3ZaVHg3UmRtb25HNG1NUmNyRnZpTnA3aWJENHhPMnlSdFJBSzFpR0tHWm9Xb0pDNGkzU2pJTU9ONFBwbjcyeFdfeVBtdw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "AI safety can't wait—We need bold action now to protect the public  The Official Microsoft Blog",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-a9076d853c71",
+    "title": "Microsoft president calls for AI regulation: ‘We should not wait’ - Nextgov/FCW",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObllHbkpucGwzY1ZVSkZPSk10dW9QblliczFnUzdpZ1huYmx4RXlUeFJoOG9QbFBRWjFWSUFyS01JSVRPQVdsa19yV0dGUG5IY05ab0xXVkZBT2hOZDJ3T3J6ZEJicHBMa0Q2eFhUSHJMaGhBMDJmaFRGaUs4Sldub2s4NGh1UzB2Si00ZlRNbWpzYjBCNElWZGZFN0tVOV9ZdDhmWW11N2FkNU9qMmprQ1R5NERPd2I1MG91XzZIN01POUt2TkR5eTN4VFg2TmtmTXE5ZmZWRzZKcm1yR1E?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "Microsoft president calls for AI regulation: ‘We should not wait’  Nextgov/FCW",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-09070c150dfa",
+    "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation - CNBC",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamZWZk5oaTQwTFhLTkdxVDdWcWQtWVpGZ21rYWh0NE9hY0RRc2hfOTV4UXZMYVJWYS0tM2l4aTNNWGdUb3pETXhDZ3JMRDJZU2NXdFNiekI5SzRQajhCS3djV01SVTllX0JDdjJnXzlCNkZidmcyNzdDWlN0cW10bHJzdzB0N3ZYR0NHbWx3Tnlrc29JX1VGOGVmU3A5d3ZZemxKcEhZYlJZMzjSAbABQVVfeXFMUGNjbHVCNHNsUzZadkZRcjBJVS1xT25HM0Y3bTU3TV9DQXctYlFJMjhJZ0pCdDc2cmZ0TExtMkhIZ3BHaE9nWnlKci1hWWhFejA2LWlKaVY0UTU2c08tdThROVM2N19hSC02V1VYd1hZb0UyanhhSUNIU3pkbFpPUWdfNlBOWUU1WFA3WFdNNVc2NjZ5c0FrTWIzLWJuZ2JVVzNVMXNURW1OUWtpQkNRdng?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation  CNBC",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-d75f65dbbbc5",
+    "title": "UK plans to extend online safety law to standalone AI chatbots - Reuters",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNE5JV1RfVF9ZRXoxTGhHNjc0UTlkeHltanFOanVhWHdzOVNWMWpKVUkwc2Q0VnNabXAwekZkVmw5VGN5emVxZ1ZheEMxM2ZXeldES0M3Tm1VSWRzaGNWeEFobjhWZlM4cjNieVBMd3JWcmtoSWRBRmgyQWh5LTJtbElRNjJ3dEJDSjJqbWRsN04wN0JJbHBHWHRocDRnV2IzdG9WWC0zYjhURHBuWXc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "UK plans to extend online safety law to standalone AI chatbots  Reuters",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-d6c61cb46eb2",
+    "title": "Microsoft calls for AI safety law that would let the government halt dangerous model releases - GeekWire",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa2ZjNk4yQWtHblVFMDlPdWx1Tk1kUjdzVENfXzBvb2tHNVBVWDgxSmtkcVBldVpJSUk1SEtpVkd4NGF1LVdzamdWekZ2cDZsazVOU3JJblpvb005ZWwyakZUOVoxWmtOWDRHNFA1MjJHUDBBSnFKbkVGRXM0Y0E4Sk5GT0tPTGM1ODhMU3NaZ09MUG9qYWpvaFdXbzN1RjlvNG1lempFeGUzaGhSejNnNG1KeS1wdjF3NGktM1ROZ2dJZw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "Microsoft calls for AI safety law that would let the government halt dangerous model releases  GeekWire",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-15da2e46a4bd",
+    "title": "New Jersey bill seeks human oversight of AI insurance claim denials - InsuranceNewsNet",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmdZVV94a3RYSkJ3R1F4YzJseHA0alR1S084MW4xLTVsWWp3bElUcEUxT0haSV9HeDZWeUhnbFJhdVQ4dDVWOWJLZ01XeXdFTlROcXBxM1daeGxsaUlXR1V2Ul9uTWFwU21zaVZfSVV1SVZ3XzE3el84dHJyM2F1a2lUT0E2TkZHb2hMTUVrblc1dU9NVHlJdXlEWHpWanZXdDFITTZSUHZIWWM?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Financial Services"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "New Jersey bill seeks human oversight of AI insurance claim denials  InsuranceNewsNet",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-29111009a6fc",
+    "title": "East Texas U.S. Rep. Nathaniel Moran becomes leading figure in Congress on AI regulation - Longview News-Journal",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaHItWGN6eHpyNzA4M25CVVZ3cjJ1Mk44X09iZ05mT29ydEZCY2ZXdUgxZ29HM3RJbWN1OXFEdWhnUHM3UU4yNXFhUE82QjZrNkZYUkJLTzhROXRyZjdxUkhydzIwbDJRRVpKUV9SbTJHQ1RCc0k3QS03bWYyMUt4ZW9VZHJHWEVSdHhNVzNTTHJ1Z2xUNWlhRks4bVFpT19yYll4M1pjNElwMzM2LTFLd1YwLXVTOC1FSDZGY3FpQUc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "East Texas U.S. Rep. Nathaniel Moran becomes leading figure in Congress on AI regulation  Longview News-Journal",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-8642e05a683c",
+    "title": "Best AI Governance Tools for Financial Services for 2027 - JD Supra",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaEhicjliSkk2MzhrMDVWNlR0bWpzbjhpWnAzUzQ5eVBNS3F6TzdmV3d4Nno5Q1RGaXZ2Q0tQWVlhQ3Z0cV9NVWVSRUVuRUFGNkJ5Zk8zeWY5TnlrNDFzY2dVOE5uMG1HSERrU2ZIVzAyMjNtTTNjbHZNOG1DOUlBYTNGZFZzZ3Na?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Financial Services"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "Best AI Governance Tools for Financial Services for 2027  JD Supra",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-d18f951caddc",
+    "title": "AI governance gap leaves HR writing the rules on AI: report - Human Resources Director",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbnlZZkpoblcwUVFiSkM3bDBZXzBYcHNuOUQtVFJyZWxBMTE3eW1CMWMzSWVYVGNUTHB6WFVucEROR0hrMkgzR3NPUXhaWXNDYjRvYkllWjQzYVhDWnktOEo1TTVSNGEwTDYzclBuWktFbnRmSTBPLVRVSzR6UjV6TVB1Mnk0ZW9vRmpQRE1TdDFlcW55dEVFbUxxRkxxWEVVc3J2eF8yUHY0aG8zTTZkY3BiN2NhaTk5VG9XamFR?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "AI governance gap leaves HR writing the rules on AI: report  Human Resources Director",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-f890fef28a40",
+    "title": "Is the EU equipped to enforce its AI rules? - The Parliament Magazine",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTWg3aWR5OVIxQUhqSDVYV2daMHJyZDE0OGNZREw2OFE5WklYT0dsanlwdG1sOXE4bG9jTFRFbWpNMDZta1dfc0k5OC1sS3BNSkZEZkpoblQzREtJakZmcWdzcFFzdEIxd2hILUdXOW9TNndZMWhYWHFodTJqTGxCdjVJRFc1am1iYWdocVBzaVBrNkJ5bkxj?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "Is the EU equipped to enforce its AI rules?  The Parliament Magazine",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-5d16fe93709b",
+    "title": "EU AI Act Enforcement: OpenAI and Anthropic Update - NeoTeo",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTy1qLUdvRk9yYmpPdUYxNnZmNlIzY21FTFpmekc1NXExdUJVOFBlRkpuTXJOeFJJRWsySDBPdnJNMF9tOHNUWEd2SHRqTEJaMzhfWkNWMTc3eC1WcWdfVkNWYzlMbV9iZ2taQV83cV9NcmtZR19YWnQwdko3ZHhBT2tYbTN5WllMd2lyTDRpMEtWZ09kX29XZE14QmR5UXloVEhnR3pIMTFxRHU2?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "EU AI Act Enforcement: OpenAI and Anthropic Update  NeoTeo",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-896c5a155b5b",
+    "title": "Asm Bauer-Kahan Introduces AB 1, The AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act - Contra Costa News",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVmlJamUyeU9fNTFsUTh0U0Q5amhCRGFQaGd3QWRpbXNINEN5NFJiSzhZTFVncnhxMldFVGxHVWtjQTlnRS1TZU9KcDlwVnNXZzE1bEhGdVZzU1RtSzRndWxRSWVjN2RjbUEyUjdGaS1EWkNmZFJPRUd3UUxfSnhhZEtKYXRmT3VCVVc5SEpkaC1ON0s5ZEFpTGtINHJzd01UNW0xUnJwd1U1SENhWVlzMXU0d2NQMnZOSnJIY3F3aVlVU0Q0Sm9vVmR4YUV1MFU?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "Asm Bauer-Kahan Introduces AB 1, The AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act  Contra Costa News",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-555b63a6adab",
+    "title": "Microsoft is urging Congress to pass an AI safety law that could halt model releases - Quartz",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zdVVFTXc2ZFV3a0VaM1NsMjl1NjM1NGFWZ0ZaZ3ljSDhTMVY5VVZTeV80M0lqNjlaQkprSDBpbkh1bWNCejZMU2xFaGVibjg5Mi1DamN1SkJsUVhGdk9rcEJ5S3V4LXdyVVJVQ0FEcWc1U08yN2JlUUNFSUQ5ZjA?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "Microsoft is urging Congress to pass an AI safety law that could halt model releases  Quartz",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-a1c842280fb8",
+    "title": "AI safety regulation the focus of many California state lawmakers heading into the new session - ABC10",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxObzBPTWp1bDU0emdQRU5mUEhOT0cwVG01RnFoUTNLUkdTRW5SRTVsektRRnhnT0RjM3psMDBqSl9SSzl6Y2h2TjBPcFd3Q0hER3dKekhNLWpuTFpPUFFaczVKUV9TSXFfM28xT0dkS3FKS0twQl9Ea1NsTU4wWldENWFnSW9aSzlCalMweWtodHdOWEgyVmdWa2hzaXdwWmQ0c2tFWU1sUjhPdWhjZDBsT2Y2NWRvM2Jic2VlTmh4UXlMdVZ1aFZUUDA5Z2FiWC1RaDNVZlNGNHFJdXgxY1VGRUdCSnVCMTEwZTVsa0xkUWxKMS1WOWNmcmlyRmlUQ1V5Rjh2dHIyRUVEU0U?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "AI safety regulation the focus of many California state lawmakers heading into the new session  ABC10",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-845b0ba147d2",
+    "title": "‘Wake Up’ and Regulate AI That Is ‘Veering Off Course,’ Microsoft President Warns - Barron's",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaWZuMTBmTzR2ZjZ2V21ISk4tcVJBRjJmazRBVGlYNTJGNVN2U1JlOW12QmZhVUx4NGc4a2pKaV9vLXZaRlgtRjJDTjhNZmI3THRvMzBqajVXMVA5VnJvZ2t0UkQ5b01rcDNvYkgyNHpORzVndHZRNGVRMUgzWjJqSDlSNzdkMHF0LUJr?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "‘Wake Up’ and Regulate AI That Is ‘Veering Off Course,’ Microsoft President Warns  Barron's",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-f2db30ebe4c9",
+    "title": "‘Evading human control’: Microsoft calls on feds to regulate AI - The Seattle Times",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamdPN1EzMEhfODkyMGVaNjVWbGZFVlpvbWtzd2owN0llbzhoeVRmWjAzRVVEWWZFS0U3Q1h1ZWVLdGM2Z0ZKeVJBN25pcTlLWkZyTkota1R4eUFQY2JHLWZ2MWNXRmVvX2lycGp6My1RZ1VtV0NDZ3pKb3FKVXU3M2hXdFVPd3FadDVILXNINDgyVTFoNVU2MmhaU0QycnpKSFRWWk4tbFNsYjQ0N3c?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "‘Evading human control’: Microsoft calls on feds to regulate AI  The Seattle Times",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-0df57901fbe1",
+    "title": "Microsoft Calls for Mandatory AI Safety Controls - PYMNTS.com",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVNvNXhCUmJ5cWFNaXJMWE9FZF9SazR0RzZudHhmajR1emNuaEZqRzRodzF5bU1nVFpfaGRjYkxsQlNHZXpTNDlabTI3Q1dsRjNtcldoT212YzRacHhFeE5YRU1NdWNOM1RCemt3S1IxcEJGU3Etc2dQby1rQ3ZhZXQ2MmpWdU9UY2xtUXJMTVM1cmpyaWNqT2taRXd5R012RFN3VkhabTRSZw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "Microsoft Calls for Mandatory AI Safety Controls  PYMNTS.com",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-88a02e452578",
+    "title": "Incoming Caucus Chair Ted Lieu Readies AI Safety Bill, Pushes Kill Switch - Broadband Breakfast",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVmFjWG4zdC1MaGY0Yk9KbE90Zm1GQm9wWncwVDlzMGNJQVpFLThBRDA3YjZ0X3h6emtuMnpwYTRLSDBaVXZLdkhqY1hmbFYxM1J2MmEtOFN4UTEyakdqa1JNRFNuVmhILWdHS0ZYYnRHNzAySm5wRXFVN3dMdkxuNEtDYU1vcENhZTRSWFFLQ0Q4REgzSkJjeUZ5aXF0Z2Q0UFAybmtYaw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "Incoming Caucus Chair Ted Lieu Readies AI Safety Bill, Pushes Kill Switch  Broadband Breakfast",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-9903940e6c17",
+    "title": "Microsoft president calls for regulating advanced AI like nuclear technology - NBC News",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMXd5ZUtJRUpQY2M0SXhKRnFNOVRGS3JwdkdxS3hTSlB3ei1lWHFoQ1ZzbTdZZDM2d0EydmVMRE9JWU5JOUFYT0NGQmdqcVIzeDd4UElrTXN4dEc2TjJhVllMbUVMYXRlLUM2TEhvSjgxVVlpdXZxYlVqazRCMXFKU0gwZXl3Z1dTOVJNbk9sZ2VHenpDOG1tWFlZRk44WWczbzVXdWJ0c1doa3M?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "Microsoft president calls for regulating advanced AI like nuclear technology  NBC News",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-7b8ef8612847",
+    "title": "Microsoft president urges mandatory safety testing for advanced AI - Virginia Business",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMkQxeVFpNnltS1VUQjJUVW4tcl80YjZyZVFfdzMtOVBkV0ZiSTR1eFhsSjk4RGFybG5JTU1ZcFRsRk9YQl9KbzZ1bEQ3d1l5SXREMWNsRFRCeU5GRFRFdDVuSTFrSkFvNjlXWVkxaGRyRE0xeXRabFktdloxazlHLXozSXZRNzdIcV91S2ZuWGQ1clRJN2pZOUZB?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "Microsoft president urges mandatory safety testing for advanced AI  Virginia Business",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-192dd3a5bd19",
+    "title": "World on borrowed time with AI safety, Microsoft warns - BBC",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbS1sUUhPbTduclBFVmw1TV81REZFYlVza1AzbVlab2haa1JTSHE1S1RjVlN4VlIzMWkzZDQ3WDBrVEU4ckYyc2J3Wk0yOEtpSnRBWGVNVVpaZ2c?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "World on borrowed time with AI safety, Microsoft warns  BBC",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-dae14308a550",
+    "title": "Microsoft Asks Congress to Pass Comprehensive AI Safety Legislation - Unite.AI",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaGRRS2NyaU5OOUdwSjFZdVJLUDVXdzdRZ1VfSGw5TFN1cUpKSS1ELU5oeURBQWR6bGxWSmJfeXBscWFtU2I5enc1bFhwYlV6MjliVXlKdWVZTFBVbGFtejNJM2s0Tko2al9nZHFrR3ZZTnN2SW9IMFlrYm9OQWRpWFM5X18tcXNFMkVHcFNxZGVaQVE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "Microsoft Asks Congress to Pass Comprehensive AI Safety Legislation  Unite.AI",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-82548ea8179c",
+    "title": "EU AI Act: Nudification Ban Starts as High-Risk Rules Slip - AI Magazine",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkgwaVBBRG9tWFhTWjZIZWc2UXVBUGVON0w3R2ZlY2l5YzI5UGV2ZnpYbTk3OVl4aGdzZ1RYYWxkSUR6a1k0TTYxbmM0VmhWd0VsVHFwQjJzbEcxWlhWcjZ0OGM5LTFPM0FuSE9XYVhWRGN6R0JOMzFHNTVMOTNvS0xnY1ZvaXViQ2ZKU0RZWHdiTDByYnVmQzg4b0dMTWNSajNfLWxtVQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "EU AI Act: Nudification Ban Starts as High-Risk Rules Slip  AI Magazine",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-8bd964755b5e",
+    "title": "Under the EU AI Act, AI Companies Still Decide What 'Fair' Means - Tech Policy Press",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdlZGYUU4a0Y2aUJKUGN6SVdsU2xjZzlNcERIYm94Z29nS0NMcUZZdU5FdVVnM09KUWluNW52SVVDakh6T3I5bFhKOWE3N3NmeW5DYmxCbnV3Yzdfc1JtalV1U2hiSGsxZHhLUG9OWVcwanc2b3Z4empHR0N4YXQ1RW9BQTEzMWdmUmptQmNZS1VBWEl3b3c?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "Under the EU AI Act, AI Companies Still Decide What 'Fair' Means  Tech Policy Press",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-b805bdf33464",
+    "title": "Artificial intelligence in Fintech: The legal landscape in the European Union - White & Case LLP",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcUh6aUNnRlJkb0k1UXNzODVDekVsZkFBXzZCVE1wcURGQUlnWFRxOGhvUE0tYlBZZEpyNWxrSjdET0l4S3NHb0UyWDMzeXVJaVJkS0FxM2s0dktCNHh3WDhSbVhZRHpZaExSSkFRSHkxenRnN0NXUWt4RDlhWWFoc2RLc2gzempUajloYmlvYzFMYUU1WTNvXw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Financial Services"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "Artificial intelligence in Fintech: The legal landscape in the European Union  White & Case LLP",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-30678eb0b992",
+    "title": "EU AI Act fairness standard: who defines what counts as fair? - NeoTeo",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRDFxTm1VaklrbDRxODdDYXp6aWRZOGdOaXVaV09sN3Q1M3VyVmVqRzhCNEVZT1J3UkRhVzcxU01jWFh1NDhQSXlPbEM4TFFBMmR4MzU1OUlRd0p0Xy1rNDN6Ykl1UHNJOVdGS3BCblhTYmxSd2FOUjFmZms2dXNGVkNrZTdsbFlMUmlCZlpn?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "EU AI Act fairness standard: who defines what counts as fair?  NeoTeo",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-373314eaabf4",
+    "title": "OpenAI and Anthropic Face Possible EU Probes Over Escaped AI Agents - eWeek",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FWWhTTFFWT2R3UlJYeE5QYXdWWGRxb3RuUkI4eTFTVkozZ2k3ZkRQXzJBNHdCWl9mRlBweEhaZTBuNi1LSDVzdkZDbmhnX1hMUl9tYXdIRlVFUm5la0lCcXlfdEJ1aENtNmx2MU1VdVhQaGFrYzBR?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "OpenAI and Anthropic Face Possible EU Probes Over Escaped AI Agents  eWeek",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-49762fa29314",
+    "title": "Artificial intelligence in Fintech: Is the United Kingdom’s regulatory approach fit for purpose? - White & Case LLP",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYzBtQTBFRDQxSkdydTdiTHNzcFpyTkVua0JNaEdvYjBvQ1poY3RQMWV1QzQ5RTg3ZXRLcHRRWHAtMnFGdzFKazJFWjYxZVB1NmRPMHZMOXRINHI5SG5Ib2F4eXd1OXR4REd3YVQ1dEp5TDFHVkhOOENxMko5Q0k2cDlkMkNkN3lmTEl6QXhsenhDcjByN0dKZw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Financial Services"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "Artificial intelligence in Fintech: Is the United Kingdom’s regulatory approach fit for purpose?  White & Case LLP",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
     "id": "fed-register-2026-24702",
     "title": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
     "jurisdiction": "United States — Federal",
@@ -340,6 +872,101 @@
     "summary": "EU Prepares OpenAI And Anthropic Probes Over AI Agent Breaches  Dataconomy",
     "date_first_seen": "2026-12-07",
     "date_last_updated": "2026-12-07"
+  },
+  {
+    "id": "news-0fde0f576079",
+    "title": "California Bill Would Place Third-Party Safety Auditors In Major AI Companies - Engadget",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYXR1dk5QbE80QndBUmZkNXVZaVZXM3J1UzNVbFdvQWpEWE03S04tRXE5Njd2U2F0UGxQUzBud2hGMzJzcS11TkxySi00ODRSTUoyUEcwRzdjZE9hN2VzUzNfMFA1QmU1d2tvOUZQVUpSZVJMdi1TbklsQWJPbXNFamVVbG1TcGlJMy1zeFc1dnhycW1GMG50bFpZYzJYei1lTko0Snh6X0FRN0w1SDhXdQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "",
+    "summary": "California Bill Would Place Third-Party Safety Auditors In Major AI Companies  Engadget",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-84c21c6c915a",
+    "title": "California Sets Sights High on New AI Safety, Liability Rules - Bloomberg Government News",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQjY1TlhudEowX1o0TU11b3M2ejNJSHJsNFl0WG9HUEdERVZacG43cnl3WkRMRWZOMmhyOWh0azhzRVlUaDUtMkloMzVEWjNRUmM4Z3VMUVZFSDJzSUxoQWVsdmlHbTJRVlFUdVpyOFBvZGlTcmdQSktVaG1qcHRLWUtxWXFGNG1KMTVmWUlrU0tDSjNrSmVSTUx4Y0VRWG9XNUt1VUNEb0xQbjhm?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "",
+    "summary": "California Sets Sights High on New AI Safety, Liability Rules  Bloomberg Government News",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-c101192e4f06",
+    "title": "AI labs tell US government unreleased models could break encryption - TechGig",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX3N6b193SjlRMnZsaGtaMThOZG1LcUpMMGM1RE0yYUVKQjh4WWpBWEt1Q2RRZXFZaUJfQ1A5LUdaVEQ1ZDV6dDVDdlN6ZXlCNm52SG5QOG5wRVdwbldmajZjRF9VTl9IS2JFMDhjSkdKdG9TY2xYVHFQRWdwdU1hU09mT21CUUl1UUZmc3RrNGhwVkhGbkZMNFRXVEJVSklNRWhGNlNnRllvbmpaTDI0V25XUFNvSEdValJjLdIBwgFBVV95cUxPWVdmZ1p2azdwOW9yTkVkS3lSNEk2S3FNcTFkRnBQcjUxak1DUFA5cW1iSnVJYkw1ZHpSU1cxQXhaRzV5OHlqZUEzekR2S0ZoNTBUM1NKUzlZVXZpTnNnbkpzS2wzUURBODhVYjBGc3dmYUlrSjl1bVRFbTZFQUFTbW1vMEtadG5uVEQ3X2YtQWJaNWRCNzdfR3pkRkJ2Q3QyQWZKWGtPLS1oNUtHLUtmcFV1b2p6SDZZRXd3WmFiVzlmZw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "",
+    "summary": "AI labs tell US government unreleased models could break encryption  TechGig",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-0c8a16cca8f3",
+    "title": "Flurry of new AI safety legislation put forward by California lawmakers at state level - Los Angeles Times",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTmo4OHJwWU9udzZwYVJWOG5QWHowMzdIU3pXQWc2SUV4LTdNYmNlX1Nib0VFaWY1U243a2VacDdOZ2pmSzBHRWRGRlIyVXUtV0l1aDJYbVpRY1VhQzVyczBhdi1ITldBbjR4RUE5ZS1VVzI4c09NSGFxYkVaVXo3cVpGeU9zU1V1TGFJdlp5eXFxLWxHdnpfbG8yQUFFcFBVTGVaajEwOTdWTHptY1BDRWIwVmZVbEY5QmZ2ek9sRU5UOUJCZDZrX24xaEFHd1BPZkx1MQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "",
+    "summary": "Flurry of new AI safety legislation put forward by California lawmakers at state level  Los Angeles Times",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
+    "id": "news-0197d6864288",
+    "title": "California Lawmakers Seek to Embed Safety Auditors in AI Companies - WSJ",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qX2UxdDR3SXRiUWRmUUJ3eGpIbkJ6RnhvRzA2UzV2ODBiN1hkb0JLSTRoQ0o1NmNOWFk3ZUtvSUp1RmZNam9YYzBkVUMwOVFZUTBuVkR6aUJYUGc4bGVBQWRLNnJERTdhMmRqYm12WkJ6dWMxUGF1M0VzSHc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-07",
+    "date_last_action": "2026-12-07",
+    "last_action_summary": "",
+    "summary": "California Lawmakers Seek to Embed Safety Auditors in AI Companies  WSJ",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
   },
   {
     "id": "news-e10efec3ba76",
@@ -1882,6 +2509,25 @@
     "date_last_updated": "2026-12-07"
   },
   {
+    "id": "news-5a6d243e2b23",
+    "title": "EU AI Act: what applies from 2 December 2026 - CASRAI",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aSVdSVS1RWlJUdUw3WWhwaklSODFYVWltNExhSVgxeFhoUkJNbTB6eEVlcFN1ckg0ZFlXbXRQS3NBVHFGZmhlNjRaM0xzUEFBZHpFU0FVTmt4NWZNd3BpblNuZEhfOTcyeGxwbG82ZWtfc2huT0RPV2l2Nmc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-02",
+    "date_last_action": "2026-12-02",
+    "last_action_summary": "",
+    "summary": "EU AI Act: what applies from 2 December 2026  CASRAI",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
     "id": "news-60722af83253",
     "title": "Sen. Sue Rezin Discusses AI Regulation and Concerns Over Job Displacement - WCSJ News",
     "jurisdiction": "International",
@@ -2776,6 +3422,25 @@
     "date_last_updated": "2026-12-05"
   },
   {
+    "id": "news-300b476edcf3",
+    "title": "A Cross-National Study of Governing AI in Higher Education: Human-AI Collaboration and Interoperability - UNU | United Nations University",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ0VZdUo5SHplVFpRZzJDbWNia1lPMUMzUldYbTl6UGVlSHBiS0RqMVRCY0ZQN29pMTRVMDJJY29tTm5DOU40QzNscWFOMnk5Wjd2NE5mLWpEaGRETkZRRUhkV3hrVEtDTVA0QmxoT1E2Sng3OTNzc3pIdnVUOVY0UlRhMmV1a1NBTWdNVExMSzBWY2I5NDZUMXJoYUtoaVl2VzhtRWk1OHU?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Education"
+    ],
+    "date_introduced": "2026-11-10",
+    "date_last_action": "2026-11-10",
+    "last_action_summary": "",
+    "summary": "A Cross-National Study of Governing AI in Higher Education: Human-AI Collaboration and Interoperability  UNU | United Nations University",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
     "id": "fed-register-2026-22799",
     "title": "Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights",
     "jurisdiction": "United States — Federal",
@@ -3194,6 +3859,25 @@
     "date_last_updated": "2026-12-04"
   },
   {
+    "id": "news-e51ca29718a0",
+    "title": "Italy's AI framework: Operationalizing the EU AI Act - IAPP",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wVFZYdjg0czFOTzZxbHMyNG1la1pIQ2VFVnlTVjFvc2V1UlBFYWxGeDFYVHFKVm0yd0JDSW1KdlotcUR4TXZPV1NXeVk0aE5aNnJmTzlXTVRxY21OQ3k4amJFT0NodTRNQW9rWlpqVzlzTzZmaXczWUR1bWVzRGs?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-09-23",
+    "date_last_action": "2026-09-23",
+    "last_action_summary": "",
+    "summary": "Italy's AI framework: Operationalizing the EU AI Act  IAPP",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
     "id": "news-df1799c48eab",
     "title": "The State of AI Global Governance and Its Implications for the U.S.-China Summit - CSIS | Center for Strategic and International Studies",
     "jurisdiction": "International",
@@ -3555,6 +4239,25 @@
     "date_last_updated": "2026-12-04"
   },
   {
+    "id": "news-d8a265780b4f",
+    "title": "EU AI Act’s Transparency Rules: What Went Into Effect on 2 August? - Morgan Lewis",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRHJUMzhTZTlCRnR0MGc4bFQtRTJqck1iT09WRWlnUHN4aTQxeHI3MWRLX3hFMUlNemRrbTR5NjhwT2F6X2xuVmY3ckF2dElveDhEc01uZTVHenQ1ZjQzRXZWdGlJa3hLOTRQYkxJQUhENmE0X0NpSUQwWVY3UnZfMC0tekNRYnhieUluVzZscVNkUGFIOXJpUTZzSWxmTU9vSEdSQTNSVVlzMjdWVWRWNTVLTUp5dFFmZzNucmRydDBQZUFSTUE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-08-12",
+    "date_last_action": "2026-08-12",
+    "last_action_summary": "",
+    "summary": "EU AI Act’s Transparency Rules: What Went Into Effect on 2 August?  Morgan Lewis",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
+  },
+  {
     "id": "news-8ef0590abd1a",
     "title": "From governance policies to governance proof with Enforcement Tracking for watsonx Orchestrate - IBM",
     "jurisdiction": "International",
@@ -3800,6 +4503,25 @@
     "summary": "No single rulebook: AI risk in cross-border Canada-US M&A – Part one  Dentons",
     "date_first_seen": "2026-12-06",
     "date_last_updated": "2026-12-06"
+  },
+  {
+    "id": "news-c95511bd0a24",
+    "title": "EU AI Act Amendments Defer and Clarify Obligations - Akin Gump Strauss Hauer & Feld LLP",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNDlFZTdnZjlDbFBEZlRmZVEyT3hwbnkzYURKYU9iWXVJVmhYU1JvNTdBVDFLdXpDbUQ0NUV5NE9pLVZtTlJZNHUzYXZaM2hCSnA1ODY3RVl2dnpNc2F2N0F1Y2gyb3VqT0tHSXlZTEVZcVBHUWVsX3BHRHFhMURrNllmdi1hTW91OHRDLUMyOFhHdjRScXF6eGx3?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-07-28",
+    "date_last_action": "2026-07-28",
+    "last_action_summary": "",
+    "summary": "EU AI Act Amendments Defer and Clarify Obligations  Akin Gump Strauss Hauer & Feld LLP",
+    "date_first_seen": "2026-12-08",
+    "date_last_updated": "2026-12-08"
   },
   {
     "id": "congress-gov-hr9899-119",
