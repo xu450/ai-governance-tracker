@@ -1,5 +1,119 @@
 [
   {
+    "id": "news-c192f8c26eae",
+    "title": "Carney says AI poses existential risk that must be managed - CityNews Winnipeg",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUzVrSUJ3VWRfVmcwQXdKSUtOQ0FneDhIMkNtTjJ6aG0wYURzUWlzWjMwRVBFVEtPd2xCMkdadTMtUERnNlI3QkpRYWFxRC1Qa2xDVE5QZ0JwandzaTl5NzJoY0J3ZjBFMi1tRFQtTmUxODRDLUM0UHBVeUREZDhVQkNpdF9KYnFFRGFHUlZKQlNWdzZjWUF1MDRyMEVJa3lE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-10",
+    "date_last_action": "2026-12-10",
+    "last_action_summary": "",
+    "summary": "Carney says AI poses existential risk that must be managed  CityNews Winnipeg",
+    "date_first_seen": "2026-12-10",
+    "date_last_updated": "2026-12-10"
+  },
+  {
+    "id": "news-7ebeea454db8",
+    "title": "Carney says AI poses existential risk that must be managed - CTV News",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZW9sNkVMXzhzMXpaSC1BSnN3MHlhaXNOVGVYOW8yc1Z1UkxiTVdHZ1h1ZlBvZHZnVmRSeUgwbkVrU0JxVnphaV9kekZCclZPcHBLZDNpQWZCXzJ1TlVaYTBNeklkcUlhMmRxNHRlT0RXYWFHaG9xZkMtUUUzZGk5WWZWRk80cjZxWEFsR3N1Vi1jcW5sSG5SX21RNDhHVzdS?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-10",
+    "date_last_action": "2026-12-10",
+    "last_action_summary": "",
+    "summary": "Carney says AI poses existential risk that must be managed  CTV News",
+    "date_first_seen": "2026-12-10",
+    "date_last_updated": "2026-12-10"
+  },
+  {
+    "id": "news-5da74894fb55",
+    "title": "Scared of getting fired by AI? In Europe, it could soon be banned - CNBC",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3bmxoWTlxTlplMnV4bGpmOTZxTWxpYU11U3J1WS1td01fcHI3cVZnd21taW53eGRCczkwYnZHRWh3ZkV3T2hKV1NDS0ZxSDA3cl9weUk3VFh0cndvdmpwd1IwUm5KQXk1UU5ZMDE0Qnc3dVVCX3dkaDhjONIBgAFBVV95cUxQa1ZVNEtvc19SOExndXZuRk1maEc3WS11Tnc5TVFBWVNxRXpBeXAySkR0UkFvTXZLMTNSRkFVTWxGakRWNGFOcm1vel9Nd2hxbVRyQ052SW81MUNqcEhCbmctaEtNeEx4STdLQnBVaUJhSHZ5ZlVJajZyYXFnYUJsSA?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-10",
+    "date_last_action": "2026-12-10",
+    "last_action_summary": "",
+    "summary": "Scared of getting fired by AI? In Europe, it could soon be banned  CNBC",
+    "date_first_seen": "2026-12-10",
+    "date_last_updated": "2026-12-10"
+  },
+  {
+    "id": "news-8458b49b5481",
+    "title": "EU Quality Jobs Act: Human Control of AI Firings - CASRAI",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc2FzNkZROUZVR1BhUHJqUGpYYTduNFdSRGIzRDQyMEVFeXZmdEI2WjNkVW5uTngtS2cwekRKbEo5aE5femZDZ0p3T2hHR1BTUGxMd3JZdGxtT3FGNVpZWWxoYTN1TjJtcDNyekZkbTctRTlLNTBoUGs4TUw1SHd4S1RJVm8?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-10",
+    "date_last_action": "2026-12-10",
+    "last_action_summary": "",
+    "summary": "EU Quality Jobs Act: Human Control of AI Firings  CASRAI",
+    "date_first_seen": "2026-12-10",
+    "date_last_updated": "2026-12-10"
+  },
+  {
+    "id": "news-7f6ea5a7beaa",
+    "title": "EY says Sidetrade AI systems comply with EU AI Act - IT Brief UK",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcjByaXFWSTJSQzhYMGtGTmNiN1FwVkRURXF2WjBUVUNmcE4zYmRBNkVYV3M1ZmJHVVdJZFVrZjltandkM3Zwc2pEMVJscFE2VDgwUzhGcTBLYlgwLXdzQnplS1ZRWUprSE9NQ25jcm1keEtJbDJwdlhxUm11cm9EcDFfVHc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-10",
+    "date_last_action": "2026-12-10",
+    "last_action_summary": "",
+    "summary": "EY says Sidetrade AI systems comply with EU AI Act  IT Brief UK",
+    "date_first_seen": "2026-12-10",
+    "date_last_updated": "2026-12-10"
+  },
+  {
+    "id": "news-6fe713de55c4",
+    "title": "A view from Brussels: A steadfast end of year for AI governance in Europe - IAPP",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV2UyNVdwaU5YSHd2RzRfTGhGLWVmV3ZvTDBZaEVEY3N0YldVRTJKQUFmMTNZRnFSNnZWcHZTOWlpaFNtV0IxdV81TmlYeGRwMFVVRFdWWC0yOUxROUlsdjZiYnpCT3ZDYl9qY3VTRkU2bWVwcWktZGM5RXEtZG81VlowdHgzYUU5Y01Mc0xkSk5qS1J5bk9PMzB6ZUI?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-10",
+    "date_last_action": "2026-12-10",
+    "last_action_summary": "",
+    "summary": "A view from Brussels: A steadfast end of year for AI governance in Europe  IAPP",
+    "date_first_seen": "2026-12-10",
+    "date_last_updated": "2026-12-10"
+  },
+  {
     "id": "news-99fa6acc119e",
     "title": "What counts as catastrophic risk? California revisits its ‘nation-leading’ AI law - CalMatters",
     "jurisdiction": "International",
@@ -397,6 +511,25 @@
     "summary": "Japan’s AI Strategy Hands Workers the Risk and Firms the Reward  Social Europe",
     "date_first_seen": "2026-12-09",
     "date_last_updated": "2026-12-09"
+  },
+  {
+    "id": "news-20dc4a33c697",
+    "title": "Aged care boards face growing AI governance challenge - theageingagenda.com.au",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbXV3aUtPUF9CQXcwNFNnbm0xS3luSDEwZ2VZcDEzdXJCSEt3SnBCb0hQTEJHUXFNdXc1NkRCRExCOXRFUDFWcDEzb2x4R0lvemdoV3U3TEFCV2ZzMTk0Wl9KeEdaUzlZU0U2N1NKaFh1dUEyMW5PMmJXWjJlYzhGNy01dmgzZy1RZTRQaHRPbE1YbFp1UVkxd21oc05uN2dPRmNfZW9R?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-09",
+    "date_last_action": "2026-12-09",
+    "last_action_summary": "",
+    "summary": "Aged care boards face growing AI governance challenge  theageingagenda.com.au",
+    "date_first_seen": "2026-12-10",
+    "date_last_updated": "2026-12-10"
   },
   {
     "id": "news-e881306ebafd",
@@ -4237,6 +4370,25 @@
     "summary": "Global AI and Data Compliance: Why U.S. Employers Can’t Afford a U.S.-Only Lens  Ogletree",
     "date_first_seen": "2026-12-04",
     "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-c686e53e453c",
+    "title": "Editorial: The case against AI regulation is stronger than it looks - Canadian Affairs",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTUNGaV8xWFlVUGdiVTRuX2I2SDJOZWJfdmlZNTJwaFlsV1ZPOFdla2hEdlByR2lLWlNWRE1jZ3dFQWpDd0FZVkdlSHJISGs5WWI5bE13MDVlSnM1ZXBoWEJneU9MV3p3dWJvd0dWUmhxZjd5emFtMndDM2lHSFYzRW5TWHEtMVpySUIzWEtYOVJ1eDlhOGhfZzJ2YURsYzJaX1MyWTJOdjJGem52ZDAtYg?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-10-02",
+    "date_last_action": "2026-10-02",
+    "last_action_summary": "",
+    "summary": "Editorial: The case against AI regulation is stronger than it looks  Canadian Affairs",
+    "date_first_seen": "2026-12-10",
+    "date_last_updated": "2026-12-10"
   },
   {
     "id": "news-25f78fd7f06e",
