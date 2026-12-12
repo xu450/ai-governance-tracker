@@ -1,5 +1,81 @@
 [
   {
+    "id": "news-f5fa0a8e192c",
+    "title": "Poll: 53% Back Assault Weapons Ban, 62% Want AI Regulation - shattered.io",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY2JDTGlSbjh2cGRxRk1DMU9GR0szVzdwcXJxYWFxQ1dVTVlHRlA1eElmWGlaUGRVaDZCSkVXYmo3WV92UmVHc0tzZmtMTloxQk9uUU1mMU1tNHRNbFREbTBEYjRXOWduN3JwTHZvdW13aHhGSW11c21WNG5fUXNwWlZLUEVfQjdmNF9vOHE1NEM3UTNpZzdQcndzZm1obEdHVDk0cWNnbERuQlYwS1MzeW9JN1hsdEVG?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-12",
+    "date_last_action": "2026-12-12",
+    "last_action_summary": "",
+    "summary": "Poll: 53% Back Assault Weapons Ban, 62% Want AI Regulation  shattered.io",
+    "date_first_seen": "2026-12-12",
+    "date_last_updated": "2026-12-12"
+  },
+  {
+    "id": "news-e3638284d056",
+    "title": "AI Policies Lag Behind Use in National Genomics Initiatives - Bioengineer.org",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVEIyTTVqTTA2eHJFd2VMc2RXRHhhRjlyU0EtdVJiTVZhaUY5UFBxaUEtamRGbHBVcXJ5QUxSSGg1ejJnc3pGNDFWdUdKZ2xJcS1yOWNFMWVZZWt1TzR4VWMzU0hvX1NNcFN5THZ6LVNWb3QyMFRLOEM2dkxmSncxMEdCdVpJYnBFLVhmQw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-12",
+    "date_last_action": "2026-12-12",
+    "last_action_summary": "",
+    "summary": "AI Policies Lag Behind Use in National Genomics Initiatives  Bioengineer.org",
+    "date_first_seen": "2026-12-12",
+    "date_last_updated": "2026-12-12"
+  },
+  {
+    "id": "news-18e49859f8f0",
+    "title": "Stanford AI Governance Lab Policy Fellows Program 2027 (up to $115,000) - Opportunity Desk",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXlMLUZua3o3NmNBNGktSGxoWGZ6OXVhQjA3c0wwQkh6ajM4MW9pYldEYzJSemo5TElBZTUtY2YwcUl2bElzYUdGVnFXcFIwRkZfX0xtd3lLS3ZxU0NvOFhEcFpDTk9taFJaY0VGb1FQUEloUGR1SzNGbkhuRldSMTVXRmVVUXY0U05jYi12amQyY0ZQY1IwTzdB?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-12",
+    "date_last_action": "2026-12-12",
+    "last_action_summary": "",
+    "summary": "Stanford AI Governance Lab Policy Fellows Program 2027 (up to $115,000)  Opportunity Desk",
+    "date_first_seen": "2026-12-12",
+    "date_last_updated": "2026-12-12"
+  },
+  {
+    "id": "news-0d8a84f834a5",
+    "title": "Trade tensions loom over Carney’s trip to Miami for AI-focused G20 summit - National - Global News",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tNGNsZGRtVzE2ZzBPMGl3SmtheGMzM2xiTDhSMGdjMDk4MHV2VDYzNWlvdjBNSjFiMVFHVFNNSEhSbk1iX214U1ZDRmNvdnlYaW45Zk1YTEE1Y1ZPRF94NG5ZRFpfdzhUWEVEaG44SEZNRHN0?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-12",
+    "date_last_action": "2026-12-12",
+    "last_action_summary": "",
+    "summary": "Trade tensions loom over Carney’s trip to Miami for AI-focused G20 summit - National  Global News",
+    "date_first_seen": "2026-12-12",
+    "date_last_updated": "2026-12-12"
+  },
+  {
     "id": "news-b79b18c2f2c9",
     "title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation - California State Portal | CA.gov",
     "jurisdiction": "International",
@@ -150,6 +226,101 @@
     "summary": "The EU's AI Act Delay Is Not the Reprieve Developers Think It Is  HackerNoon",
     "date_first_seen": "2026-12-11",
     "date_last_updated": "2026-12-11"
+  },
+  {
+    "id": "news-e14f544026f8",
+    "title": "AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians - WBEZ Chicago",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTm4xS3U4Q2RSek4yQVZiV0JOd2JabmM2MlpiMmxXTkFBY0txVzhaTHFtQTJFcHBESDlIX0EwTVl0RmJlak9FbE4wX2lpRy1tWDd6aUtmaE1oU3B1dk0zZEgxWFliR082ODBETVBId0d6eWlKbWo5QnRadkpNU2V1bXk0NmlYcnRBaW1FVGphRzdCdDFxWkVTSXVwQlJxLWpOMVF5N2FmaTBEYjBiVlZLZ0hrSTdqVzVDWklXakt0M3J2aUhTTzdXNk5JbHQ3XzUwSmJhUmVPNnpGNlZVSm1yOTNSYzdvRWxDbHh3QzlCUlB1akNQLWgtV2RuVEdFTGx5?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-11",
+    "date_last_action": "2026-12-11",
+    "last_action_summary": "",
+    "summary": "AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians  WBEZ Chicago",
+    "date_first_seen": "2026-12-12",
+    "date_last_updated": "2026-12-12"
+  },
+  {
+    "id": "news-ca047c150bde",
+    "title": "AI Safety: Devon Whittle on The State of Play on AI Regulation - Superpower Daily",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWEV6UF8zQVZibHBfa1ROczhxTDA0M09nazIzZkdxOGczMlV3VW94VlhZcGM4TDVkY1Jwa2FzNm1iTDlKUGJ5ZkpDUWlVcUF6UUhOcUl6V1ZVRWdZR09aYW5NX1JBS1hjeFRSYXY2VjZXOFJGLTFjRnNhWE5aMUxzdnVyRl8xMV9qRkJjbnJIbngtM1RsTzZXUXlQTjZRNkdGQWtMV3pGZ3NVTU9vanRPQXlLeTFjdmRUcVdZbUtTZ1NoMlc2dFRyLXc1UU5Idw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-11",
+    "date_last_action": "2026-12-11",
+    "last_action_summary": "",
+    "summary": "AI Safety: Devon Whittle on The State of Play on AI Regulation  Superpower Daily",
+    "date_first_seen": "2026-12-12",
+    "date_last_updated": "2026-12-12"
+  },
+  {
+    "id": "news-8168e632472e",
+    "title": "Newsom Orders Agencies to Prepare for Proposed AI Safety Rules - Bloomberg Law News",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWk5sSGkzNmVCU3d5QVgtblhMYnI2MFdJZHJRQVpwTEJ5T2RrVDlvb1RZTzlaM08yNGxaN1MweUo5VDd2YmNxSTNUV3haUmZoSmxFYmtwRVJUMktTc19ZcmprbmNCdGxFbHNVYkFZazR0el9pMGpCSm5kVGlKRm5YTDktNHV0cjR1Y3BUc252RjQ1QjFTZHcyMjBEazJVNHU0?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-11",
+    "date_last_action": "2026-12-11",
+    "last_action_summary": "",
+    "summary": "Newsom Orders Agencies to Prepare for Proposed AI Safety Rules  Bloomberg Law News",
+    "date_first_seen": "2026-12-12",
+    "date_last_updated": "2026-12-12"
+  },
+  {
+    "id": "news-dfe9cf5fd364",
+    "title": "EU prepares AI Act proceedings against OpenAI and Anthropic, Bloomberg reports - ActuIA",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR3h5TnBZaGJkYURKMHo2MV9LUUhJSWN6akp5T0E3bkNDM2RaUzhiWlpwZ293SGdscnlmTlF1UW9DaEtrZ3VfeGdVNmJ3UzRpTUVGVW1oQUJtSnNad2d1TFRjLXBMZzBrVExWekJvRmVKV2E4M1l1bXVnOFpNQVZHSDFXOFAzVWpHV1NlczU3UmgtZzk3VXpyNTJqNHgwRFlGdWo2bGFBaEJNNXpyVHc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-11",
+    "date_last_action": "2026-12-11",
+    "last_action_summary": "",
+    "summary": "EU prepares AI Act proceedings against OpenAI and Anthropic, Bloomberg reports  ActuIA",
+    "date_first_seen": "2026-12-12",
+    "date_last_updated": "2026-12-12"
+  },
+  {
+    "id": "news-e0be99f12fbd",
+    "title": "Europe’s AI Data Proposal Splits Privacy Watchdogs and Advocates - Yahoo",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNenhLU0pNc00yYjVwakE1ajNRRmhQZXNZQ3YtUnRzQWV1M3UxM28yVVdrNGJuN09sMWQtZzNIaEhiS1dpQjFUS1JfQW9DYkpRdk1yZm1rN1Y3Zkg4TzhhaG5MblUxWUNuS0cyV1JXVUVsRmpnZHNUY2g1SHBBT2lSX0ZSNnlSRUVaR3dlQkFna18?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Privacy"
+    ],
+    "date_introduced": "2026-12-11",
+    "date_last_action": "2026-12-11",
+    "last_action_summary": "",
+    "summary": "Europe’s AI Data Proposal Splits Privacy Watchdogs and Advocates  Yahoo",
+    "date_first_seen": "2026-12-12",
+    "date_last_updated": "2026-12-12"
   },
   {
     "id": "news-c192f8c26eae",
@@ -359,6 +530,44 @@
     "summary": "Carney says AI poses existential risk that must be managed  Castanet",
     "date_first_seen": "2026-12-11",
     "date_last_updated": "2026-12-11"
+  },
+  {
+    "id": "news-6187ada72087",
+    "title": "The Frontier Model Forum Is Writing AI's Safety Rules. Who Checks Its Work? - Tech Policy Press",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQVVkM3lSQmRmMEVvZWtBenZDSE1YOWtmY2o5REdmUEJqSjVkOTNYQ3JiOTN1d0lKS3dTN2hBSmNmdGNNRXdEclJnTEZVdHYtMjFobGNyYnJMZDJuZE1Ba1pmbVJiNU1oTXZvNzBKcGlHR243OGExdzZvSnNJOWpJZjZmdmxnbmhZMERPZ0lLZk44b2pkdUx1em5peGswelRPcF9vXw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-10",
+    "date_last_action": "2026-12-10",
+    "last_action_summary": "",
+    "summary": "The Frontier Model Forum Is Writing AI's Safety Rules. Who Checks Its Work?  Tech Policy Press",
+    "date_first_seen": "2026-12-12",
+    "date_last_updated": "2026-12-12"
+  },
+  {
+    "id": "news-e9dfd4718cf2",
+    "title": "Gov. Abigail Spanberger (D-VA) Announces AI Regulation and Safety Proposals - C-SPAN",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd2VyN3k1S0hiY0NnVGJ6TF9fS3I0TVJ4QnN1cFFCajJ6MjUzamVWXzFQTmxoUzNYM2FiUkFwdDYySzFNekZrM3h1ZHFKZUVxOEM3aF9yaWFWYXk1SDNNMXdNVVZHQ002dU4tUTc4RHhPR2puM1V4MU9fRHpBZzNuckd1Q1JxZEF1d0tTVkpzcTNHYXFmUDBFUFQ4MVdIS2pQWHlBdFVhR18yQXlJVFNveVRZTWplZVJFZk8zTDRtdGlOUEdR?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-10",
+    "date_last_action": "2026-12-10",
+    "last_action_summary": "",
+    "summary": "Gov. Abigail Spanberger (D-VA) Announces AI Regulation and Safety Proposals  C-SPAN",
+    "date_first_seen": "2026-12-12",
+    "date_last_updated": "2026-12-12"
   },
   {
     "id": "news-99fa6acc119e",
@@ -1556,6 +1765,25 @@
     "summary": "Microsoft president calls for increased AI safety regulations  upi",
     "date_first_seen": "2026-12-11",
     "date_last_updated": "2026-12-11"
+  },
+  {
+    "id": "news-43d9d93ec11a",
+    "title": "AI governance starts with your data: Building the evidence the EU AI Act and new US rules expect - IAPP",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTGdCWjVPd29QVHQ4ay13YVEwWnZsaF9hZ2dQeVB2aWM1dzdjdWVlRVpBbGFDd2ZCd1ZycmVidFVpS3RLOWlKbFQtTFByUnFwNjVjVUZXeDd6ZUg2VkNwUHJ6RW5tVXdMaHFQcks1OTVJcFEweU5xalQ2VEM3YVc4ZklEOTZGNWRQOElYSllkQkhJQUV4X2VSMFNNLWg4dVNNUUNuZUxOclZnYWNmVkVtU1pXMm5zVzc5RE9Wa2U5bTEzajJDaWxEaWtn?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "AI governance starts with your data: Building the evidence the EU AI Act and new US rules expect  IAPP",
+    "date_first_seen": "2026-12-12",
+    "date_last_updated": "2026-12-12"
   },
   {
     "id": "fed-register-2026-24702",
@@ -4125,6 +4353,25 @@
     "date_last_updated": "2026-12-04"
   },
   {
+    "id": "news-34cfa211776a",
+    "title": "US President Trump rejects global AI regulation as China's Xi calls for cooperation on safety - Yahoo News Canada",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTTU03d1Z4NU41bkVaLVFGQkM4b01wMm53aUJaaHVjRDRueFBrejllNm5zUFBsUW1McmVpOVRuUUlaSjJSNEp6ZUl6OXNRYTFvUFZpZm9lZU5ZNHdXSW5MNUp3WEhsaThxR3JHMVBXZXlHQWFsWFA0dEpSQzFneFk?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-19",
+    "date_last_action": "2026-11-19",
+    "last_action_summary": "",
+    "summary": "US President Trump rejects global AI regulation as China's Xi calls for cooperation on safety  Yahoo News Canada",
+    "date_first_seen": "2026-12-12",
+    "date_last_updated": "2026-12-12"
+  },
+  {
     "id": "news-4763f9ffef73",
     "title": "Governor Newsom’s nation-leading AI safety framework is getting even stronger as California releases next steps on mandatory safety standards and oversight - California State Portal | CA.gov",
     "jurisdiction": "International",
@@ -4980,6 +5227,25 @@
     "date_last_updated": "2026-12-08"
   },
   {
+    "id": "news-c019106caf7b",
+    "title": "EU AI Act literacy changes may complicate, more than simplify, compliance - IAPP",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaUdhdFpUSFRScktuVjJNUk9PaTVTRTBKYmdGNDFBUzNIMVgweXJUeEMyLVBrd1dQM0tjQy0xZ2s0Rm5KVEVuaEl4YUcxd1g5MlRLUFZENjlyUWdpYlhIa2FaRmlzYUluVGVmUkZ6UVg5NXVIbVVLT1BqXzBIOXVhVFpxeC12NXRsVkEtLTRDclIxZXQtdk8tZDRCTQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-09-23",
+    "date_last_action": "2026-09-23",
+    "last_action_summary": "",
+    "summary": "EU AI Act literacy changes may complicate, more than simplify, compliance  IAPP",
+    "date_first_seen": "2026-12-12",
+    "date_last_updated": "2026-12-12"
+  },
+  {
     "id": "news-df1799c48eab",
     "title": "The State of AI Global Governance and Its Implications for the U.S.-China Summit - CSIS | Center for Strategic and International Studies",
     "jurisdiction": "International",
@@ -5586,6 +5852,25 @@
     "summary": "EU AI Act compliance deadline is here: What to watch  TechTarget",
     "date_first_seen": "2026-12-04",
     "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-c172af9d1e43",
+    "title": "EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes - Orrick",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPemNwcndsRzBzVW5WRDNacEhYWXZ5SUhWRXBzLWJKLWctWW5SN0ZndnYzbEJoV0xWbDc4MEduT1ZfNmtxZHpEWnZ4dDVVUy1pWUN6T3p2elV0Ukp4d19QbWNBUlBubW1NNzEtVVloclNUNmdqV3FSOExkQnJnYUZXcldHbFhXS3VTWDM2bU90a1RPR1ZGeWZNSV8xM2t4bGVuT0VXd1NsTWMzUQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-07-29",
+    "date_last_action": "2026-07-29",
+    "last_action_summary": "",
+    "summary": "EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes  Orrick",
+    "date_first_seen": "2026-12-12",
+    "date_last_updated": "2026-12-12"
   },
   {
     "id": "news-02f1f4606a78",
@@ -18168,5 +18453,43 @@
     "summary": "PE/24/2024/REV/1",
     "date_first_seen": "2026-12-11",
     "date_last_updated": "2026-12-11"
+  },
+  {
+    "id": "eurlex-40019",
+    "title": "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence and amending Regulations (EC) No 300/2008, (EU) No 167/2013, (EU) No 168/2013, (EU) 2018/858, (EU) 2018/1139 and (EU) 2019/2144 and Directives 2014/90/EU, (EU) 2016/797 and (EU) 2020/1828 (Artificial Intelligence Act) (Text with EEA relevance)",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://eur-lex.europa.eu./legal-content/AUTO/?uri=CELEX:32024R1689&qid=1797111520754&rid=9",
+    "source_name": "EUR-Lex",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "",
+    "date_last_action": "",
+    "last_action_summary": "",
+    "summary": "PE/24/2024/REV/1",
+    "date_first_seen": "2026-12-12",
+    "date_last_updated": "2026-12-12"
+  },
+  {
+    "id": "eurlex-70107",
+    "title": "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence and amending Regulations (EC) No 300/2008, (EU) No 167/2013, (EU) No 168/2013, (EU) 2018/858, (EU) 2018/1139 and (EU) 2019/2144 and Directives 2014/90/EU, (EU) 2016/797 and (EU) 2020/1828 (Artificial IntelligenceAct) (Text with EEA relevance)",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://eur-lex.europa.eu./legal-content/AUTO/?uri=CELEX:32024R1689&qid=1797111531690&rid=2",
+    "source_name": "EUR-Lex",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "",
+    "date_last_action": "",
+    "last_action_summary": "",
+    "summary": "PE/24/2024/REV/1",
+    "date_first_seen": "2026-12-12",
+    "date_last_updated": "2026-12-12"
   }
 ]
