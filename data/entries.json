@@ -1,5 +1,119 @@
 [
   {
+    "id": "news-47117f2a5607",
+    "title": "Careless AI regulation could hurt California and the nation - Orange County Register",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU0VJaWtUd3huc1M0LUJ3aW9FYXdzV3VrVllhLUp2bUkteDZCVlFBLUdmRHRyLU5aR1I3SkpjLTFRRnRXRUNDT0dBelE1UzlaLUpfV2xoWUNtWDg1cWczekxQQlBiSVM1UHVxXzNURGxsVkxNdmkxNmVDUmpyME1hTjJ2TnFfRHdJM3hjNGFKR1owajR1S3EwdjJoVkpVM28?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-13",
+    "date_last_action": "2026-12-13",
+    "last_action_summary": "",
+    "summary": "Careless AI regulation could hurt California and the nation  Orange County Register",
+    "date_first_seen": "2026-12-13",
+    "date_last_updated": "2026-12-13"
+  },
+  {
+    "id": "news-f24f81238fdc",
+    "title": "What could federal AI regulation look like? - Yahoo",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNDRtOXBMOEFmcUUxd21RRnp4Zmk3UUxSY1ZwVWVsREJ6VS1QeDNpaHd0a2lYay1QNlkxOFN4X1hfeWRUU1lTLXlZR3B4Vjl6cVdjbjZ0Y3lfelhMYng1MGk4VVZJZ0ZweFZCUm9XM3dMMmRwZXNSaXE3eFdnZnZ5Q05wdGNUUXFoTXFFUHlkN0FSSXlXT0xZ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-13",
+    "date_last_action": "2026-12-13",
+    "last_action_summary": "",
+    "summary": "What could federal AI regulation look like?  Yahoo",
+    "date_first_seen": "2026-12-13",
+    "date_last_updated": "2026-12-13"
+  },
+  {
+    "id": "news-d6de87b0dbe5",
+    "title": "What could federal AI regulation look like? - The Rochester Sentinel",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ3lXYUs3VVZpVC1Gb2hlVmktaEd0NExIQzJCQmZYb0tnUy1lMWo4cFlYQzNkUFVDZVZob2tJRVB0SWU3aXNkeFNvYjY3Um5TU3lYWlRMejFzNFRqc0dmem1vUVU1ZkFBOUVSbDFmZUVRSmVjNjhDdHdQZHRQc1dIWXl4VVIwQnVFdy1yMGFNQURjTG1QUUNhVl9nZFVDM29NX0lZUXJ0alBEZ3pSQUVINlFzRHZlRWNjTFRENDVweWpMVUlPOTkyRm9kaw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-13",
+    "date_last_action": "2026-12-13",
+    "last_action_summary": "",
+    "summary": "What could federal AI regulation look like?  The Rochester Sentinel",
+    "date_first_seen": "2026-12-13",
+    "date_last_updated": "2026-12-13"
+  },
+  {
+    "id": "news-3fb5e1ffe9d9",
+    "title": "Claude users’ biggest request is AI safety - TechCrunch",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUlXckxIYUo1SmJvb1FYaWZPUkFNaWo4U3J2YXlBWHBZcEE4VHZjcGNqTGkydmJIRHQyaURlZThTT1ZZcUhFMGlMNm5OSVcwUk9XSW5wMUR6d0ItN1Awa1kzWnhLcWV4Rk9KVFNLdm93d1NRTlUzUFhnODVMWnRpVjdR?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-13",
+    "date_last_action": "2026-12-13",
+    "last_action_summary": "",
+    "summary": "Claude users’ biggest request is AI safety  TechCrunch",
+    "date_first_seen": "2026-12-13",
+    "date_last_updated": "2026-12-13"
+  },
+  {
+    "id": "news-7323ea9dc8b6",
+    "title": "Council of Europe wants one name on every critical AI decision - PPC Land",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObldtUEx0dzBQek1pb29ZVW5RVFJJNlRLZVpGcjVEUHU0c0prRmpOempoR25FTTgxcnV5TUJyeDlsT0RmczBxM0ZiZTROazE5dXRBTDB3RzRONjhhRkJTRHUzRmRWcXdXWi1vUXZkMjFCMndHMW8wZ2phSGF4TjhJNFRKZlMteWM?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-13",
+    "date_last_action": "2026-12-13",
+    "last_action_summary": "",
+    "summary": "Council of Europe wants one name on every critical AI decision  PPC Land",
+    "date_first_seen": "2026-12-13",
+    "date_last_updated": "2026-12-13"
+  },
+  {
+    "id": "news-7fb4f723e698",
+    "title": "Tech Predictions 2027 | DSA, DFA and EU KIDS Act: Three frameworks, one compliance roadmap - Taylor Wessing",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLXZHVEpTdzJEcUFhQzZKQ205RkF4WWtlTEYtamxPcWphSTZCWEJ4THpLbHpwbjN0Ti1abVo3VTJwWXFuT3l6Tm05WjFJb3FQTFRJS2NCNm1rd2pSNmU5S2R3TTktaVFXdm52V003YXV6RUhpeXJGdEtpcEpZS3h5c2ZtQVdLWWM2WnpGZEtiM1Fxc3FKMm1xZG03LW9iTmxocnNsRTdjTDhvcmRhQkczMzdjdS02QQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-13",
+    "date_last_action": "2026-12-13",
+    "last_action_summary": "",
+    "summary": "Tech Predictions 2027 | DSA, DFA and EU KIDS Act: Three frameworks, one compliance roadmap  Taylor Wessing",
+    "date_first_seen": "2026-12-13",
+    "date_last_updated": "2026-12-13"
+  },
+  {
     "id": "news-f5fa0a8e192c",
     "title": "Poll: 53% Back Assault Weapons Ban, 62% Want AI Regulation - shattered.io",
     "jurisdiction": "International",
@@ -323,6 +437,25 @@
     "date_last_updated": "2026-12-12"
   },
   {
+    "id": "news-7029086510c3",
+    "title": "AI Policy Agenda for the 120th Congress: Affordability and Accountability - Ash Center",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQWhKQXlwQWN5UF9TT0NCS0M4RzgxY3c1ZWVqV282a093UVZVanpIQXMtRjFzbnlzWk9UXzdiV1BuV0pQRmlaSXJ0TWc5UzVCQ0g5MUt5YWMyNGNPSFlDdWVSdUxiWFd0NEdwWHU2dER5RE0yQU94WFJtWFVoTk13VWVJa3BwUUJuNGQwXzdfNkFrcXNMamt2dXY0OEZrZUEyMGpyaElTMERrQQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-11",
+    "date_last_action": "2026-12-11",
+    "last_action_summary": "",
+    "summary": "AI Policy Agenda for the 120th Congress: Affordability and Accountability  Ash Center",
+    "date_first_seen": "2026-12-13",
+    "date_last_updated": "2026-12-13"
+  },
+  {
     "id": "news-c192f8c26eae",
     "title": "Carney says AI poses existential risk that must be managed - CityNews Winnipeg",
     "jurisdiction": "International",
@@ -568,6 +701,25 @@
     "summary": "Gov. Abigail Spanberger (D-VA) Announces AI Regulation and Safety Proposals  C-SPAN",
     "date_first_seen": "2026-12-12",
     "date_last_updated": "2026-12-12"
+  },
+  {
+    "id": "news-4b0f26dc3303",
+    "title": "‘Evading human control’: Microsoft calls on feds to regulate AI - Yakima Herald-Republic",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRUE2UUxLb2o3VzFDbEdraWZvRTRtNnh3V1BCSDNyMmRHUVhKWEdLU29jLTd6SWpiNW51VUt2Yi1TeENzQzV3Wm9Wd1J3U3R0M2duTnJMX2pMc2hPX1B1ZUNJdkxGSU5la1JkTVdjLVRocE9XTHdWbFE5ekY4bUJoc2VlbGloYXdjMjczbE5zVnlSRGFkal9qZ1JSQXdzdmtRNXVqQjE2dkNEa0hubWl6eTZaVVR1NktmY094cmZoZnp0RjlIaGw5TGFVVWUtYi1NSHpjSjV30gHbAUFVX3lxTFBzRW1NbUpCcHpzQ1paNWR1NEFKOGN3Q2MwaWFjWGdhT0FRc2xHZDVKWkc3NW00THB4ZWVkYjczWFgza0xBQ3UzSHNLam5ib1c0WkQxeWFKODJaVlRXcjJMeUhxSExvaVh6TVZtaURyakppQkxYUGo1NkpuemFIaHVrYS11UVQ1c2ZDbHlMWHhVRzdQQ2NpeVVaNnIxdjZOZEp4VEg3bE0wVkZXcmY5bkNVN3NERk9CWFJTSkNlVU9aOGdxR0wzQ2c1ajQwdXA5R09XcmpSMkc0SHNzbw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-10",
+    "date_last_action": "2026-12-10",
+    "last_action_summary": "",
+    "summary": "‘Evading human control’: Microsoft calls on feds to regulate AI  Yakima Herald-Republic",
+    "date_first_seen": "2026-12-13",
+    "date_last_updated": "2026-12-13"
   },
   {
     "id": "news-99fa6acc119e",
@@ -4372,6 +4524,25 @@
     "date_last_updated": "2026-12-12"
   },
   {
+    "id": "news-7fd7b01237db",
+    "title": "Five Steps for Amended EU AI Act Compliance [Video] - The National Law Review",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSVFVVnVFdHFyTUU2T1Y3cG1Ba2lpeXJRaWs4NHRjanc1WjU2SWVNQV9TQTVfOW54WkNvQ3NwZmlqLTJxUVpfdy1Ockx0WXM5RlNYSnlMdGdHMXJGZ3daWDFKQzVrSEVOSnFyUlNwOVhQdmo2QlM3UV9wRlB6Y3dhR21LTnPSAYoBQVVfeXFMTVBfa2NGTkNOQThyYmpEQW93U0FqbFo1SUUzV00yalpDVGNlUmNOeWM0ZUVtU2pvSHJzZVpBbmd6SjZTZ0l6c2NQbkZyQ1F0NlYzSHVNYlZQZEFfRkN1UG5DM09PYWVEYTI0d3J3VDhENklMYTVGWDVCTWV4REc2a2U4cS16SERWdk1B?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-19",
+    "date_last_action": "2026-11-19",
+    "last_action_summary": "",
+    "summary": "Five Steps for Amended EU AI Act Compliance [Video]  The National Law Review",
+    "date_first_seen": "2026-12-13",
+    "date_last_updated": "2026-12-13"
+  },
+  {
     "id": "news-4763f9ffef73",
     "title": "Governor Newsom’s nation-leading AI safety framework is getting even stronger as California releases next steps on mandatory safety standards and oversight - California State Portal | CA.gov",
     "jurisdiction": "International",
@@ -5018,6 +5189,25 @@
     "date_last_updated": "2026-12-10"
   },
   {
+    "id": "news-8665929d6b1d",
+    "title": "EU AI Office’s First RFIs: What They Reveal - Cloud Security Alliance",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONzNiSlgwSlpJaEktNHVpUHF4Y0Zlcko0R1QyYlZrU2VQdWM3M2lSZ0tqeVI3VkU1cUNYM2hLYlR4OUdVN0RzSzZVVTdFWDhxazNLQUQzY3dKMTc4ZTFFTUFBZlBzVzk1S3ZuQjhYN3QyT2VPdHl6MFZHelNSUERYOVg2eWZKUzEzcUtKR0pPbHJKdFBaRlpjcnFDWXVTVm1QUmpHTUdJOFRqMmVz?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-10-01",
+    "date_last_action": "2026-10-01",
+    "last_action_summary": "",
+    "summary": "EU AI Office’s First RFIs: What They Reveal  Cloud Security Alliance",
+    "date_first_seen": "2026-12-13",
+    "date_last_updated": "2026-12-13"
+  },
+  {
     "id": "news-aa35afb5ac9a",
     "title": "Significant Data Fiduciaries Under The DPDP Act And DPDP Rules: The New Frontier Of Risk Classification, DPIAs, And Algorithmic Accountability - Legal 500",
     "jurisdiction": "International",
@@ -5377,6 +5567,25 @@
     "summary": "The Food and Drug Administration (FDA) is classifying the cardiovascular machine learning-based notification software into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the cardiovascular machine learning- based notification software. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
     "date_first_seen": "2026-12-04",
     "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-cdd918ea5f29",
+    "title": "Doing business in Canada: Artificial intelligence and data - Dentons",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZFN4alQwNGlEanViVUNYemRXdFEtSkNHeUNVQUMwZ09xWVZmQnQ5M2NmZWpabVoxUzhCemo0RmxzdHd4akJoam9GbHI4MDZEcjljRldvYldTckZFUUNESGp2ZS1idmhLT19vc3VWMktLNGlVemtpcy1Na3lUX1hKNFlFdFMycndLdHh1bUJMaWVDQS1hcWZGNmJYc0FKSS13VFg0VGhnMVVCdzlVa3k3UGZKQlFEZGgzbGV1cA?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-09-11",
+    "date_last_action": "2026-09-11",
+    "last_action_summary": "",
+    "summary": "Doing business in Canada: Artificial intelligence and data  Dentons",
+    "date_first_seen": "2026-12-13",
+    "date_last_updated": "2026-12-13"
   },
   {
     "id": "news-9975a8dd739d",
@@ -18491,5 +18700,43 @@
     "summary": "PE/24/2024/REV/1",
     "date_first_seen": "2026-12-12",
     "date_last_updated": "2026-12-12"
+  },
+  {
+    "id": "eurlex-70823",
+    "title": "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence and amending Regulations (EC) No 300/2008, (EU) No 167/2013, (EU) No 168/2013, (EU) 2018/858, (EU) 2018/1139 and (EU) 2019/2144 and Directives 2014/90/EU, (EU) 2016/797 and (EU) 2020/1828 (Artificial Intelligence Act) (Text with EEA relevance)",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://eur-lex.europa.eu./legal-content/AUTO/?uri=CELEX:32024R1689&qid=1797195476812&rid=9",
+    "source_name": "EUR-Lex",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "",
+    "date_last_action": "",
+    "last_action_summary": "",
+    "summary": "PE/24/2024/REV/1",
+    "date_first_seen": "2026-12-13",
+    "date_last_updated": "2026-12-13"
+  },
+  {
+    "id": "eurlex-95273",
+    "title": "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence and amending Regulations (EC) No 300/2008, (EU) No 167/2013, (EU) No 168/2013, (EU) 2018/858, (EU) 2018/1139 and (EU) 2019/2144 and Directives 2014/90/EU, (EU) 2016/797 and (EU) 2020/1828 (Artificial IntelligenceAct) (Text with EEA relevance)",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://eur-lex.europa.eu./legal-content/AUTO/?uri=CELEX:32024R1689&qid=1797195487924&rid=2",
+    "source_name": "EUR-Lex",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "",
+    "date_last_action": "",
+    "last_action_summary": "",
+    "summary": "PE/24/2024/REV/1",
+    "date_first_seen": "2026-12-13",
+    "date_last_updated": "2026-12-13"
   }
 ]
