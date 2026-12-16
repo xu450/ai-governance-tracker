@@ -1,5 +1,328 @@
 [
   {
+    "id": "news-0ce253f09228",
+    "title": "Exclusive: Anthropic CEO calls for stronger regulation of AI - ABC News - Breaking News, Latest News and Videos",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTnFDeXdUaGRRY3FzRWFMbVpRbFBrVXVhOHNDWDRMaFQ1T1kzclBENEtWa3R5UDBDQktzb3Z3N0FYUjJsejBwZUY5eURuejdvaFg4eXJrSndRLWdvTGtDcVdwOFdXeHZlVWo4eXJDc3ZGWlg0aTZwak1ySWwtS3hkSzNmdVR3MEhGXzdGRDRjV3dpMzVTOFhDX0o1Z3FBSDBqamfSAacBQVVfeXFMTzVVZEpXZk9NbHhzV241am1weGozclJlMUV6WFd1VFFQSnhoLXhibFlnVnNQaGRsUm5QNjFtT2F4ZXdQUk9BN0VCbHgweEUySVhkMjRHZDROSmRoem1FUGwzTXVVd2wxZWkycDdWZld1RW5JaFJJd0tQMkx2VlkwNG9wS3Z6blByVkFpLV9lbEhjMjNSTDdoQzROTDhPbnlGbTdlRHJIUE0?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-15",
+    "date_last_action": "2026-12-15",
+    "last_action_summary": "",
+    "summary": "Exclusive: Anthropic CEO calls for stronger regulation of AI  ABC News - Breaking News, Latest News and Videos",
+    "date_first_seen": "2026-12-05",
+    "date_last_updated": "2026-12-16"
+  },
+  {
+    "id": "news-22f91385df3d",
+    "title": "Federal agencies apply existing laws to corporate AI risks - CFO Dive",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZldBbl8wREw4c2kzN25WNUlGWm1zSjlFM3ZJUFgxRm45MDJKcnV0TmJEQUc0SWFGVXRqamxmaGZWLXZWTXMzYnhScmRYZ1NmSW44dTZmUndsNi1NblhORDB3U2p6M1lWZFBhWWk3TnJWVkRNeXNjR1VhRjFIaFJmS3pfRkF6cmtEN2ZOMmtzanprcjk0SUZ1ZFl3?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-15",
+    "date_last_action": "2026-12-15",
+    "last_action_summary": "",
+    "summary": "Federal agencies apply existing laws to corporate AI risks  CFO Dive",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
+    "id": "news-ae3865563ce0",
+    "title": "G20 Leaders Push for Global AI Regulation as Trump Resists New Rules - Law Commentary",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR19lMUp0bjBWbmRjVDNNZXNkVXNWYzNCUl9MeDhXbml2Q2lFWEdhd1JGc2NQeHctYUt5Y2pIcDZWTjE5RmpkLU9Nbm9VTTRmY1kyUV83Q0dFS1FaUkJ6Q04xRlpkSEZlVjdzZzI2UzJSRkpVdHlzZUMtUEJlblZMQW1jWQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-15",
+    "date_last_action": "2026-12-15",
+    "last_action_summary": "",
+    "summary": "G20 Leaders Push for Global AI Regulation as Trump Resists New Rules  Law Commentary",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
+    "id": "news-af49663b23f5",
+    "title": "Anthropic Urges Laws Requiring Embedded Independent AI Evaluators - Unite.AI",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSEdsRVBmWkwyX2tUcHdVbzd3RWF6TS12VzFLX1dLd28yWGt5U3lpZUVqUHJZbER2YjJzQ09JbEZsV0duMmg0N202WEdxUWhRbnRNQ2c0MjZERURDcFg2OC11OTBMWTB3bTdjMXJPbFhVenc4NDVRenFRMllTbGc2dVlZTDZyS0dIak1mbTN3MVo?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-15",
+    "date_last_action": "2026-12-15",
+    "last_action_summary": "",
+    "summary": "Anthropic Urges Laws Requiring Embedded Independent AI Evaluators  Unite.AI",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
+    "id": "news-69c1b61c2956",
+    "title": "Stanford AI Governance Lab Policy Fellow 2027 – Earn Up to $115,000 Annually in the United States - Global South Opportunities",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RUWVqVmRvTWwtM3dBRGducVNVbkVuUTRpWTFraTJmaTZjTmdWVk4xMngwRUlkZTBDdFhlR281VV9yQ3lBVzhMNDg3b1E1bjVUcC1wWEtCQ2w1OE9JRWVHeDV5Y3dWN25PSHZvRV80elhBdw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-15",
+    "date_last_action": "2026-12-15",
+    "last_action_summary": "",
+    "summary": "Stanford AI Governance Lab Policy Fellow 2027 – Earn Up to $115,000 Annually in the United States  Global South Opportunities",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
+    "id": "news-60e3b26683f3",
+    "title": "HFTP AI Collective Releases First Phase of Hospitality AI Governance Blueprint - Hospitality Net",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOFVJbUx5bzNCdWp6c2p0SF8tRkF5UkJRcUdsblptMFpjSjM5WG1sVFpDaXk1bTNyOFJRWUhXTmZka1pLaDh2b1EtWHpnZEpBMkE0c25oMW1La2ZzSzdSVkx2WTR3TzlhTEN0SmZ4cVRDcUhWY1RPRTVJSXFselFNT0hORkZYM0N4SkNULUdWWWlOWHAwN3hmT1FaNXowRjVRemZYSlFmYk5teERiVmJlYV9SNjFkM3ZLWEkyVVZvaw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-15",
+    "date_last_action": "2026-12-15",
+    "last_action_summary": "",
+    "summary": "HFTP AI Collective Releases First Phase of Hospitality AI Governance Blueprint  Hospitality Net",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
+    "id": "news-5a00420ed795",
+    "title": "Ten defining Antitrust and Regulatory developments for Tech - White & Case LLP",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTlRXNW9kOV9INnNIaG5SOUxibHN0MGlKaWdYc3dLSFR2dXhtdWN2bU9zX2phZGF5U3lYR08zU0k4eDhaWVF2X01wLTdyOUU3Y0J2T3B1SmpGRnRWdTlHLThock5TLUVuWlNWdDg0REhvSnhoV3ZJWmlRbkFsX2xMZGJNMm1MTEw0alp1c3pFeGFBRndhaDZPeWxzRQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-15",
+    "date_last_action": "2026-12-15",
+    "last_action_summary": "",
+    "summary": "Ten defining Antitrust and Regulatory developments for Tech  White & Case LLP",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
+    "id": "news-b405bcebaf19",
+    "title": "Altman wants safety rules to follow AI models from the start - Politico",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb3J2ZEItdVFyODlwNDl3SVdJWFk5bHVvTWFxc1FTSTZJeFJFOVJXNkF1VjkyM0c0Vi03NFJrd2pSMU9LQUMwSURBVG11M0R2WFYwZEpKLUxPd2hUNHlWTi1ZQ2F2RW5YZ0lMMEdQekFwb08tdXA2WnU0NjFrelZyOEM5WUJnbkRTd0wxZ0tSUEZZOVBrMk1WVG1EMTlZeDlOUFduZm5MbzRTWEdyVW5DWU1SN3dTT212eUJJXw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-15",
+    "date_last_action": "2026-12-15",
+    "last_action_summary": "",
+    "summary": "Altman wants safety rules to follow AI models from the start  Politico",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
+    "id": "news-a3e555431d9b",
+    "title": "Sam Altman urges U.S. federal AI regulator, new safety rules - Ticker News",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRmJ6UlNkdDNjQ2VMVmZzeVRxaklpS2NQc3RBVWZBdDRtVlg4NEEwX3ZGVDlTRlRCdzJjTENrSDBBN0NQd050NTNrWFdqcEtTT2VQZ0xUcy1zbXlVcWhIRTRId1Yyb0E5TWpsbU1MZjh5a3hKd3I0S2hVRFRldXBvci04VTJCd2xzUzNGdW82WVFoZw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-15",
+    "date_last_action": "2026-12-15",
+    "last_action_summary": "",
+    "summary": "Sam Altman urges U.S. federal AI regulator, new safety rules  Ticker News",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
+    "id": "news-2ba01ec8f96c",
+    "title": "The push is on for AI regulations and oversight. Who will it protect and who will it benefit? - Dundalk Eagle",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTDlMUFlMcW15b09iQVo4andZSGcydF9jU0w1aVdDWV92Q1FPQWplckQyUHY4WV9xOTdrVmdJU3Zhcl9BRFJHWkhFX1JjbHZmNVFJNXRFWjFfb0JYeElOZ2trNFMtM1dFZnp2WUNlakgyTk5qcTlVWTdjVjBDUS16WnV1ZE9WRTJZWVViaHNmTEtGbUhMVWJXUG1uZk9yMG1KT0s1R1hDZWpZakxHcjRJbFN2bTVEMk0wOHFDUzFINVJ1dC05Ri13MENrNmRFQ3FyT1Jzc3I5ckRHbWVqVkZ1ckxkMWtqYkZPdHltaE1nNTBESDhyUzIzXw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-15",
+    "date_last_action": "2026-12-15",
+    "last_action_summary": "",
+    "summary": "The push is on for AI regulations and oversight. Who will it protect and who will it benefit?  Dundalk Eagle",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
+    "id": "news-a7f6e0221f42",
+    "title": "Anthropic cofounder Jack Clark hits back at critics who accuse the company of ‘regulatory capture’ - Fortune",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWm85dTk0SU4ybldGLW5rQWVINTFLZGluSUQ4d3pscmdBclpqLUpVcHhfenhkLUtuakZlNWJONmVJOWUwYlJEcTl2bFU3ek5mYm9PUFVwYUVmR2tScjlaX2tiWjlBLVQ5RDNfV2pxVThkZE0yVWFmSGxnVG9VRWo1SWo4aEdzWVM5dldSTW9YYlBad1l0T0ZjV25WSl8zb1h0TTN1MS0tb2djTWJfYXBDSWx2aEJESTU5U1dVZkFJWTBKQQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-15",
+    "date_last_action": "2026-12-15",
+    "last_action_summary": "",
+    "summary": "Anthropic cofounder Jack Clark hits back at critics who accuse the company of ‘regulatory capture’  Fortune",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
+    "id": "news-b4ec86044c2b",
+    "title": "Bank of Canada’s Macklem warns of financial stability risks posed by AI - The Globe and Mail",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbHVMN0VYdDQxNk83Q0FJcUpKSjUtcWstUU53cTd2N2Y3ZzBYVWp5WkdSTURoRGxTMmVWYUVEMGsydS1CMUdRdVh6d3l6c011MTZscDNpQmVraHF3VXVfbzAtbU1BYjFiQUh5OUpnSERDdHJ1ZC1xOWdid0J5Uk1qUGVNZWRQcWRSNllKa2RwbjhIQkZRVy1vV2tTWS0zMmFtdHNGakwyTEIxd19yMWtremZuc082dXFjeERZ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Financial Services"
+    ],
+    "date_introduced": "2026-12-15",
+    "date_last_action": "2026-12-15",
+    "last_action_summary": "",
+    "summary": "Bank of Canada’s Macklem warns of financial stability risks posed by AI  The Globe and Mail",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
+    "id": "news-0964a126677c",
+    "title": "The deadline for the EU AI Act has been extended. That’s no excuse to pause compliance - TechRadar",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVmFWTy1rWWRyLVJJV21uU0RvMmViOXFTTkNxaVY4eFhhTkpMbmtMcHZkcXZPcTZleEJ3N1VPNnRjaE5aTnFUY0ZHb1FDUU1Ca2pNUXBhaXYzOVFOVHlndGFLbnQwbGVvQlAzNEdsZ3hOUVI4SWMxYVhPdFVNT2xLWjhmd1JwTVRzV3JCM0U3UmJyX0EzZ21ZRlZrbElpUURYSG9jUU1EZWFONHVBa1hUVDRWZ0Y?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-15",
+    "date_last_action": "2026-12-15",
+    "last_action_summary": "",
+    "summary": "The deadline for the EU AI Act has been extended. That’s no excuse to pause compliance  TechRadar",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
+    "id": "news-b5052d5cdd8d",
+    "title": "Building the “AI-Bridge”: German regulators offer an early view on the interplay between the GDPR and the AI Act - Freshfields",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQUo5eTZBU0pvXzNDVXJaaHp6THJvNl9tTW85a1NxTUE1a3hIanIwc3E4cnozZ0dGZHNrbjVFRm1RZVo4THZXZUZIY0xaNlp3NjQwWExwbXdHdTVvTDROTW5pNWNXemk4OWN1Mnh0NXZIdm5rLVJMYlN2Mk9HVEhmTkhNb1ZQRDExRmgyVXhlZVF3dVNOUmZxRlU5QzVsWmJDUkFhQ1lZNDF5eUk0QTM2eVlscDhlUFNSbVlIa3NISTAzM0dJN2pyQ2RJSWhwcGRjRlk3aWc4aVRRTFExYi1YaURQMXlacl9tZkE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Privacy"
+    ],
+    "date_introduced": "2026-12-15",
+    "date_last_action": "2026-12-15",
+    "last_action_summary": "",
+    "summary": "Building the “AI-Bridge”: German regulators offer an early view on the interplay between the GDPR and the AI Act  Freshfields",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
+    "id": "news-55e606951982",
+    "title": "From AI Risk to AI Readiness - Preparing Financial Crime Functions for the EU AI Act - UK Finance",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOREFjM29MeXRlb01lemxEU18wQU5fWHhTVFgyQjJRLUVkVEtwS1Q4RkFLLUdYY1dTTUZuZEJqT3R4NUk1emN0WnhocTF3UVhDaTVhMGI2ekMyeUdEcmVIdk54TVNaOFYzVWYzUXc5TG0zZk9Hd21VQjBJRDUwNG9laXo3b0hnaDFTQkJOZEdnOGZ5SEhaMlp6TklqRTNTeXRabTVjUFlSeTVVaHltQkJfQ0ZONmxUUUxm?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Financial Services"
+    ],
+    "date_introduced": "2026-12-15",
+    "date_last_action": "2026-12-15",
+    "last_action_summary": "",
+    "summary": "From AI Risk to AI Readiness - Preparing Financial Crime Functions for the EU AI Act  UK Finance",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
+    "id": "news-5ecb193fd009",
+    "title": "AI is speaking for European businesses. Who is checking what it says? - Euronews.com",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObVpvUElCd2Y1c1Y1YlgyLU1PdXkxdl9HN1VETDE2VUFvQlhUTXpwZ3B0bG9QSVVPb3JBRUpIUHRaYk1wbWNuSGxjR1ViSGZNWnN1d0pUN3lRS3JOUkRMLXB0N00za1lTZEdXcjVWMGZqVFBFMEVjQ01IR3AyR3dPVkEwcVZfU2Q4ZmlHcmI5S3pnT2lCUERHa0ltYkdBZU9VS1AtQ0p3?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-15",
+    "date_last_action": "2026-12-15",
+    "last_action_summary": "",
+    "summary": "AI is speaking for European businesses. Who is checking what it says?  Euronews.com",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
+    "id": "news-7263e5be291f",
+    "title": "What the UK National Cyber Action Plan and the EU’s AI Remediation Challenge Mean for Security Validation - Security Boulevard",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOam9JSVB0Y0wtT256M2JnMm9kUXRpNVJKX09OejZ2UmV4ckFKXzBQTi0taThwc2xrY1QxQUVuSzlzYWVGeVJnakFjamdtbC1CNURjZTY2emtxdnlqcmd5bWVyMDdzMHdiVEFFSUpmRDJ0LUtKZ29EVjhhOVp6S0xISEJhNkhKTThUZ2V2c1g2bnh1dEgtbmpabnJHdWlRTWVZLVV6c1p1YVpvdnd1cGU0TENVNmg1dHZzSTZndUhYaldQRFRJNTUwYi0yN1pRVTN0UzNKdVdtNXE5dW8?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-15",
+    "date_last_action": "2026-12-15",
+    "last_action_summary": "",
+    "summary": "What the UK National Cyber Action Plan and the EU’s AI Remediation Challenge Mean for Security Validation  Security Boulevard",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
     "id": "news-3d7ccce20a98",
     "title": "House Judiciary Panel Weighs Federal AI Regulation and State Laws - Legis1",
     "jurisdiction": "United States — Federal",
@@ -532,6 +855,83 @@
     "date_last_updated": "2026-12-15"
   },
   {
+    "id": "news-749d3c76fcac",
+    "title": "The people who really write the rules on AI - Financial Times",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQlRPNkVQTVdoUWQydWFqQThjTldZSy1rdm4zTEdNMHlIRE0yRnk2WV80Q1lnbENrbU5hNTRqdlgzN0RhSDVHWHZuZ1NDdEg4dU9fcjlpUzhFdk1fMU5aSVZpbGU4cDhBcHAxZHYtUHZFcFFtNjhCbVB3ZmhIeldGclBHR3U?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Financial Services"
+    ],
+    "date_introduced": "2026-12-14",
+    "date_last_action": "2026-12-14",
+    "last_action_summary": "",
+    "summary": "The people who really write the rules on AI  Financial Times",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
+    "id": "news-2d7e54f3c649",
+    "title": "Upcoming AI Legislative Framework In Delaware - townsquaredelaware.com",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdjlSS1JXUEEwLWhQdjJmbHFtVVYwbjFSeVEycG92UjhQUXl6YkNJNXBtYmV6TktsaWZvM3ZNZXRvS2NwRlRIU3dpRmktZ2lrV0lKZ3lZU0YzVFNQd3k3Q2VTdjlmQWVRaGJhSHVLNGJ5MDRqUEFXZU5HWEdMQlBBdmhzbw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-14",
+    "date_last_action": "2026-12-14",
+    "last_action_summary": "",
+    "summary": "Upcoming AI Legislative Framework In Delaware  townsquaredelaware.com",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
+    "id": "news-10988d404734",
+    "title": "2026 Year in Review and Previewing 2027: Technology, Data Privacy, Cybersecurity & AI - The National Law Review",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTUZZaTJzRGUwc2I2RXhjU05wUU96TmxJWlh6RXNyQ3VfVk5ncVlaZ0xzYlFPaTdVR0dBQVJmQi03cjFYUlhYR1gwNHdiSi1nMUZzZEdsVl92ak5aRjZkenduWWxUUk50Wnk5YzNXODNkUlJyWXVnc3BWU2RqN1BkRlJCRHV6dnptNlo5cTluMDhiaXhDNUJBZFl5VDdCTU1ySVQwQjMyRUEwSGVwV2pr0gG0AUFVX3lxTE9EcFBuRVQ4eWNnM2g5NWZjeWRVbFp4QUdwcFpkaDhVQ21CMjFQem9iT1RsRS1ORnZSaUlmQUYtVXRSMVpnWHUtUFQ5d1VBUkdyQW5yQmZFTEF3R1hzdEFmX3FrVUNRejZVRFQ0V3ctX1liUzIyY1hLUUZZREx3QTZBRDVDUUZoRjJMbThmYV94VU5Ub0tLYmFTNUxmRjZrWU9pT2JqRm5zNEN3eWtHeDRxbjFOLQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Privacy",
+      "Defence/National Security"
+    ],
+    "date_introduced": "2026-12-14",
+    "date_last_action": "2026-12-14",
+    "last_action_summary": "",
+    "summary": "2026 Year in Review and Previewing 2027: Technology, Data Privacy, Cybersecurity & AI  The National Law Review",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
+    "id": "news-1a343a9fe42b",
+    "title": "Guardrails Alliance Plans $600,000 Campaign for AI Safety Rules - www.tokenpost.com",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBleHA5SHJ6V1BUcWJQWkljQjI1TVhYNHpRQ2V2MXVNRDF3YnhMLVJkbmwtVFRvaHg3aERXNWU3ZnF0Y3B5WXEtZ3JxZ2lzQkd0eFNOYXFxQjE0Mms?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-14",
+    "date_last_action": "2026-12-14",
+    "last_action_summary": "",
+    "summary": "Guardrails Alliance Plans $600,000 Campaign for AI Safety Rules  www.tokenpost.com",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
     "id": "news-47117f2a5607",
     "title": "Careless AI regulation could hurt California and the nation - Orange County Register",
     "jurisdiction": "International",
@@ -758,6 +1158,25 @@
     "summary": "U.S. trade tensions loom over Carney’s trip to Miami for AI-focused G20 summit  CityNews Calgary",
     "date_first_seen": "2026-12-15",
     "date_last_updated": "2026-12-15"
+  },
+  {
+    "id": "news-ea0335af536e",
+    "title": "U.S. trade tensions loom over Carney’s trip to Miami for AI-focused G20 summit - CityNews Toronto",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS3EyYkZGRzBTLTZXVUR5VDVRSGdFWXRFMnlXazVObHZST2tqa2c2WjladjhENlFlQVJMTjVQZ1RBQXZZRVpxWUhkbDRaUlZQd0JVYzc0R2hVOElPd3VTVnNWbHRxR1lqSkYwTWd5VUFkQl8xdDFfSkt6emZuc0k4T1ZUTmhJSlFtaEJlWUR1YmxOZFhpVzUxbldfSGdBVGhWUU5xV0xBRk9lOEprYmdGczdVdWhUMGM?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-12",
+    "date_last_action": "2026-12-12",
+    "last_action_summary": "",
+    "summary": "U.S. trade tensions loom over Carney’s trip to Miami for AI-focused G20 summit  CityNews Toronto",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
   },
   {
     "id": "news-b79b18c2f2c9",
@@ -2527,6 +2946,25 @@
     "date_last_updated": "2026-12-12"
   },
   {
+    "id": "news-60537fdd900b",
+    "title": "Government AI GENAI｜Digital Agency - デジタル庁",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsY09QdW8zWlJXRUgwUko3X2xJQ1g2MENHUGx2MzhYLXVRV2xhT3FiY01BYk0wdHoycy1DY1Qwc3YwQVBCT0ZiRkpreGdwdkljQUZiaW1n?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "Government AI GENAI｜Digital Agency  デジタル庁",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
     "id": "fed-register-2026-24702",
     "title": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
     "jurisdiction": "United States — Federal",
@@ -2544,25 +2982,6 @@
     "summary": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
     "date_first_seen": "2026-12-05",
     "date_last_updated": "2026-12-05"
-  },
-  {
-    "id": "news-0ce253f09228",
-    "title": "Exclusive: Anthropic CEO calls for stronger regulation of AI - ABC News - Breaking News, Latest News and Videos",
-    "jurisdiction": "International",
-    "jurisdiction_code": "INTL",
-    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTnFDeXdUaGRRY3FzRWFMbVpRbFBrVXVhOHNDWDRMaFQ1T1kzclBENEtWa3R5UDBDQktzb3Z3N0FYUjJsejBwZUY5eURuejdvaFg4eXJrSndRLWdvTGtDcVdwOFdXeHZlVWo4eXJDc3ZGWlg0aTZwak1ySWwtS3hkSzNmdVR3MEhGXzdGRDRjV3dpMzVTOFhDX0o1Z3FBSDBqamfSAacBQVVfeXFMTzVVZEpXZk9NbHhzV241am1weGozclJlMUV6WFd1VFFQSnhoLXhibFlnVnNQaGRsUm5QNjFtT2F4ZXdQUk9BN0VCbHgweEUySVhkMjRHZDROSmRoem1FUGwzTXVVd2wxZWkycDdWZld1RW5JaFJJd0tQMkx2VlkwNG9wS3Z6blByVkFpLV9lbEhjMjNSTDdoQzROTDhPbnlGbTdlRHJIUE0?oc=5",
-    "source_name": "Google News",
-    "type": "news",
-    "status": "Proposed",
-    "domains": [
-      "General"
-    ],
-    "date_introduced": "2026-12-07",
-    "date_last_action": "2026-12-07",
-    "last_action_summary": "",
-    "summary": "Exclusive: Anthropic CEO calls for stronger regulation of AI  ABC News - Breaking News, Latest News and Videos",
-    "date_first_seen": "2026-12-05",
-    "date_last_updated": "2026-12-07"
   },
   {
     "id": "news-96b93c5e9984",
@@ -5018,6 +5437,25 @@
     "date_last_updated": "2026-12-04"
   },
   {
+    "id": "news-6accaba1e65d",
+    "title": "Governors Call for AI Action - National Governors Association",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yZXg5WDY4SmNtYnJudFV2dm9TWlExRUhZc3ZxVlo2RE0wZlVpY201d2E1SmRCZmJ0MTAweDRYVW5BXzNGc1FhaTlDY3hDOG5sN04tN245NHhOYkRKbkVFbnVxQ3Z0R3oxSkdabXdIZFpjQ3lhR21ERA?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-22",
+    "date_last_action": "2026-11-22",
+    "last_action_summary": "",
+    "summary": "Governors Call for AI Action  National Governors Association",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
     "id": "news-c65200b710a0",
     "title": "What Companies Should Expect From New York’s New AI Enforcement Unit - Regulatory Oversight",
     "jurisdiction": "International",
@@ -5662,6 +6100,25 @@
     "summary": "The Department of Homeland Security is publishing notice of the Secretary of Homeland Security's issuance of an order (1) excluding information technology products and services developed by Hangzhou DeepSeek Artificial Intelligence Co., Ltd (DeepSeek), to include affiliated entities as defined in applicable regulations, from federal civilian agency procurements; and, (2) removing all DeepSeek and DeepSeek-affiliate products, and third-party products and services developed using DeepSeek implementations, from civilian agency information technology.",
     "date_first_seen": "2026-12-04",
     "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-ca39270e6a77",
+    "title": "Can AI be regulated? Why experts say government intervention is needed — but could be tricky - CBC",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IS3E1TUdJMjZlRm11UFdUWWFRTnY0MGJ5TXJZTDFIa09zVFlEd0lBalZXR2c3ems3dWt5UHFfd2hIU0Y3dnM3aFFPUDNaMk1qMFFfM3l3WU1zQnN6Um0tZVVkMzFTTXlOUUZlcVdVbHQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-10-17",
+    "date_last_action": "2026-10-17",
+    "last_action_summary": "",
+    "summary": "Can AI be regulated? Why experts say government intervention is needed — but could be tricky  CBC",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
   },
   {
     "id": "fed-register-2026-20891",
@@ -6576,6 +7033,25 @@
     "date_last_updated": "2026-12-04"
   },
   {
+    "id": "news-679557971248",
+    "title": "EU AI Omnibus enters into force, amending the AI Act - White & Case LLP",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdnhLLWdKNEdwR3gzSGFwSTY4cHk3alFkQjFnWEp6Y1pkcmViT2E5ZXk2eXppZE1PVjh5Z0huQkUxeEJoMkVuZGF0WTBGaEM1dVZXT3dicC13VENjb2tZZWRSTHhiZzhzb1FvSzl0YXhFcm5xUkFDeFFtLWVLMDg5MWxkdmpzZ04xWVE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-08-04",
+    "date_last_action": "2026-08-04",
+    "last_action_summary": "",
+    "summary": "EU AI Omnibus enters into force, amending the AI Act  White & Case LLP",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
     "id": "news-8353ca930afa",
     "title": "EU AI Act Enforcement Phase Begins - Wilson Sonsini",
     "jurisdiction": "European Union",
@@ -6669,6 +7145,25 @@
     "summary": "EU AI Act compliance deadline is here: What to watch  TechTarget",
     "date_first_seen": "2026-12-04",
     "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-8c0058bdf821",
+    "title": "Brussels Gains New AI Act Enforcement Powers as Autonomous AI Tests Regulators - Tech Policy Press",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMVp5OVZPdFlhNURHaFB1UDRraXg4T0lZalZVb3pqbms2bl9FOUYyVXVJTWpvWEgtSkQ2Z040bmF1bVk0RlgzeVp1NEVJOV9CdkJwbHV1akE2NEVKNHo1Wjl5eE9Md3dBaFI0aUFDZXUtbFpUdmY3NG12US12VU9ieWNlSjAxYjE3R0VDWFZNMDJrYU1IMmttUExnakJ4SllxRGhNM283MEx2alN3TlE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-07-30",
+    "date_last_action": "2026-07-30",
+    "last_action_summary": "",
+    "summary": "Brussels Gains New AI Act Enforcement Powers as Autonomous AI Tests Regulators  Tech Policy Press",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
   },
   {
     "id": "news-c172af9d1e43",
@@ -7266,6 +7761,25 @@
     "date_last_updated": "2026-12-04"
   },
   {
+    "id": "news-361af0f55e3c",
+    "title": "The EU AI Act Explained: Risk Tiers, Deadlines and Compliance - Snowflake",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxON1dzTlRfNk5Ka0ZlZnZFSWpUUHI5a3NFRHNSVXcya3dtWmM1MmtvQUJxQVEzaWtqajd6a3ZjSGh2VnpGQkZuYlB2VGNzWkZQZTlRSlZ4V2JYd2V2Ml9kaXpIaG9XNE55cDE1dzhTLXlCMXFQRTc1bXpkYnF3alJNV0UtOA?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-06-14",
+    "date_last_action": "2026-06-14",
+    "last_action_summary": "",
+    "summary": "The EU AI Act Explained: Risk Tiers, Deadlines and Compliance  Snowflake",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
+  },
+  {
     "id": "news-6a456061d61e",
     "title": "Canada moves to regulate social media and AI chatbots - Jurist.org",
     "jurisdiction": "Canada — Federal",
@@ -7588,6 +8102,25 @@
     "summary": "Literacy in Future Technologies Artificial Intelligence Act or the LIFT AI ActThis bill authorizes the National Science Foundation&nbsp;to make merit-based grants to institutions of higher education, nonprofit organizations, and consortia of such entities to support artificial intelligence (AI) literacy for K-12 students and educators. Grants may be used for research and development of educational curricula, instructional material, professional development for teachers, and evaluation methods for AI literacy at the K-12 level.",
     "date_first_seen": "2026-12-04",
     "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-c5548a9ca8d9",
+    "title": "U.S. Companies Face EU AI Act's Possible August 2026 Compliance Deadline - Holland & Knight",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdFE0b2tfRXFjNE55aVhfNm5ORkl6RnBOdGNFOWNrZmQ0aXVoaVVCNXk5Um9tTW9IZ3RFdlJFbmZyMGlualhIejRIWDEwdUJ4cGJtSF8tYjByWktQTGxGZnNOWFkxVmh1eXdCZVFVT19hdmZSc3g0dWlicE5aSi1QMHMyYzhfVjFUQmVuT3ktZHQwOGhQaEl5VnVrSktzMUZEeFVLWldnVlVCS3RNdVZtMktoaWxyUXcxUU9oYjVBYlNEUQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-04-28",
+    "date_last_action": "2026-04-28",
+    "last_action_summary": "",
+    "summary": "U.S. Companies Face EU AI Act's Possible August 2026 Compliance Deadline  Holland & Knight",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
   },
   {
     "id": "news-cdbf49686a75",
@@ -16220,6 +16753,25 @@
     "summary": "Navigating the AI Employment Landscape in 2026: Considerations and Best Practices for Employers  K&L Gates",
     "date_first_seen": "2026-04-03",
     "date_last_updated": "2026-04-03"
+  },
+  {
+    "id": "news-3d98e0fe5cab",
+    "title": "Navigating the AI Employment Landscape in 2026: Considerations and Best Practices for Employers - K&L Gates",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObS1Dekt4WElER3oxaXBnX2lmV0tYUjl5LXpwRUljSEI2TlJTRFZzQUI0b0JBN2o0ZE1sTWRqWk5wN0FrSVJpMUtLMFpWOGFzaDE4NnBRc2o3VHBJSDdfeHJ5dGRveWdMUzJyYmRGR1hINDlYamlnQjBMZl82TXJmMi04V2w0M0RvVUVKTTVGZW5FOVhvcGdfRjBYLTJ3aXFQeUlPX29TLUoyLV9EelNJeWFQT2xRYThHWktzZmFFajJfanZ3Ym1YNERqT1hGS2prZnNvMURNQnB3OHRRa24w?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Employment"
+    ],
+    "date_introduced": "2026-02-03",
+    "date_last_action": "2026-02-03",
+    "last_action_summary": "",
+    "summary": "Navigating the AI Employment Landscape in 2026: Considerations and Best Practices for Employers  K&L Gates",
+    "date_first_seen": "2026-12-16",
+    "date_last_updated": "2026-12-16"
   },
   {
     "id": "news-9a59ed691a9c",
