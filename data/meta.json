@@ -1,46 +1,46 @@
 {
-  "last_run": "2026-12-16T01:59:53.204411+00:00",
-  "total_entries": 1047,
+  "last_run": "2026-12-16T16:46:21.539943+00:00",
+  "total_entries": 1071,
   "sources_status": {
     "congress_gov": {
       "status": "ok",
-      "last_run": "2026-12-16T01:56:16.580048+00:00",
-      "entries_found": 0
+      "last_run": "2026-12-16T16:45:07.063705+00:00",
+      "entries_found": 93
     },
     "federal_register": {
       "status": "ok",
-      "last_run": "2026-12-16T01:56:21.740958+00:00",
-      "entries_found": 269
+      "last_run": "2026-12-16T16:45:12.141406+00:00",
+      "entries_found": 268
     },
     "eurlex": {
       "status": "ok",
-      "last_run": "2026-12-16T01:56:32.246020+00:00",
+      "last_run": "2026-12-16T16:45:24.172624+00:00",
       "entries_found": 0
     },
     "legisinfo": {
       "status": "ok",
-      "last_run": "2026-12-16T01:56:54.104538+00:00",
+      "last_run": "2026-12-16T16:45:45.358608+00:00",
       "entries_found": 0
     },
     "canada_gazette": {
       "status": "ok",
-      "last_run": "2026-12-16T01:57:00.798764+00:00",
+      "last_run": "2026-12-16T16:45:51.897628+00:00",
       "entries_found": 0
     },
     "ontario_ola": {
       "status": "ok",
-      "last_run": "2026-12-16T01:57:06.871174+00:00",
+      "last_run": "2026-12-16T16:45:54.285785+00:00",
       "entries_found": 0
     },
     "tbs_directive": {
       "status": "ok",
-      "last_run": "2026-12-16T01:57:08.992681+00:00",
+      "last_run": "2026-12-16T16:45:56.481390+00:00",
       "entries_found": 2
     },
     "news_rss": {
       "status": "ok",
-      "last_run": "2026-12-16T01:57:19.685912+00:00",
-      "entries_found": 105
+      "last_run": "2026-12-16T16:46:07.144775+00:00",
+      "entries_found": 75
     }
   }
 }
