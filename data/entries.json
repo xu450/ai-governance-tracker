@@ -1,5 +1,100 @@
 [
   {
+    "id": "news-af90ea116364",
+    "title": "New Bill and Lawsuit Show Bipartisan AI Clampdown Coming in 2027 - Barron's",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRUFEX3VzMFhLRWk3Z3ZEUlVFUkVDNEt6Rjh3NDR3LUV2eVhXa2c5TEs1MVNPR1ZSQzZUS3E1X1o4ZHdxam84TjNNQ3Eyc2lvTmJuTFM3OGgtMjR3Z2dMN3pGcDJQbDk0eVlBNHdrVlF0dW5JWmV3clJVMGtZTXp5RA?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-18",
+    "date_last_action": "2026-12-18",
+    "last_action_summary": "",
+    "summary": "New Bill and Lawsuit Show Bipartisan AI Clampdown Coming in 2027  Barron's",
+    "date_first_seen": "2026-12-18",
+    "date_last_updated": "2026-12-18"
+  },
+  {
+    "id": "news-b60c569a7dd7",
+    "title": "What Is AI Governance and Why Does It Matter? - Nasscom",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON3FNN3VkZ1FuMjVSQl8tUnBEajZNQVBzbFFNZ0NqNjFEOUlCUzJHWFJ5cnNkZ2NPd2JiWmhCTGhhSHpyZm55eHM1U0RMR2wtSWc3dEtaSml2ckFHcnFfSlhobWNXS1VPM1Vsc3pmaU9EcDY5Wk56MHBXMHBMRVlpNEgtSmxySjNoR0x4SkhLVUREVnRqVkdr?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-18",
+    "date_last_action": "2026-12-18",
+    "last_action_summary": "",
+    "summary": "What Is AI Governance and Why Does It Matter?  Nasscom",
+    "date_first_seen": "2026-12-18",
+    "date_last_updated": "2026-12-18"
+  },
+  {
+    "id": "news-01f37c7131f1",
+    "title": "EU AI Act unpacked #35: Application in Northern Ireland – what global businesses need to know - Freshfields",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMEdmZTl1WXVmQ3pLZUN4SjFZMlkwSVhXNy0xNEtzTFJuNkdFOVpBaU1FVVBBaUlGUEJYd1ZBQ3V6ME9UcmNPUnVUYXhpQTVaODRVRnlPUldmYXVNRm96LUxEQ1VVcVdRenJxbWk5dkk5WXpUdGRsTWRJV1hVN3VrTjdvdFphRzBHQXV6bTkzQUZvaHZINkZ0Qm51WUlsOG9nZVNCcTVwaDE4ZmlFLVdCUDMyd2MtYVBnNTVyQXVtaG12T2E5bVRXc1k5NEpadGM0cE5xYjNXbUhJV3NORmhkMEdPYTZPM05mSEE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-18",
+    "date_last_action": "2026-12-18",
+    "last_action_summary": "",
+    "summary": "EU AI Act unpacked #35: Application in Northern Ireland – what global businesses need to know  Freshfields",
+    "date_first_seen": "2026-12-18",
+    "date_last_updated": "2026-12-18"
+  },
+  {
+    "id": "news-fae9bfdee968",
+    "title": "Danish parliament adopts AI law giving supervisors inspection and enforcement powers - CASRAI",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTDRGZkpDLTdCT1hwRGhkakhPQW0zaDJmcV9CUVBkU2lSR01BUVUzZXFkN2M4cUNHc3ZIekdKRm93d2ZmUzN5SWhhVHJwNHo1Z3liaExsQlNLS0htV0pQcGYybGFaR2NhbWN4NmhqWjlhdlliUXgzakpHSjdqLWRGNA?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-18",
+    "date_last_action": "2026-12-18",
+    "last_action_summary": "",
+    "summary": "Danish parliament adopts AI law giving supervisors inspection and enforcement powers  CASRAI",
+    "date_first_seen": "2026-12-18",
+    "date_last_updated": "2026-12-18"
+  },
+  {
+    "id": "news-f96f675f36e7",
+    "title": "AI safety and new security standards: The challenges facing Europe’s tech leaders in 2027 - Fortune",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCS0V5Y2ZkTFVrd3c3Z2dTVC16b0VUREpBajJUY3dwcEw2ZmQzUDMtYkQ5bTRzOERGZlhpdEtfTTd3S09mNDAwaXF1dTJEU3NsUFlGMnJTZFdjVmY0TUZQd1lyTi1kTmd4YnhkRmdDSDI?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-18",
+    "date_last_action": "2026-12-18",
+    "last_action_summary": "",
+    "summary": "AI safety and new security standards: The challenges facing Europe’s tech leaders in 2027  Fortune",
+    "date_first_seen": "2026-12-18",
+    "date_last_updated": "2026-12-18"
+  },
+  {
     "id": "fed-register-2026-25733",
     "title": "Forensic Practices in Deepfake Detection",
     "jurisdiction": "United States — Federal",
@@ -112,6 +207,291 @@
     "summary": "Labelling AI-generated content is our best defence against disinformation. Here’s why  The Conversation",
     "date_first_seen": "2026-12-17",
     "date_last_updated": "2026-12-17"
+  },
+  {
+    "id": "news-687ae3b9d6c5",
+    "title": "US House Democrats unveil AI Bill of Rights for 120th Congress - IAPP",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdndxZkg0bVpXTmpDUDh4bk5WS2tyT1lLRTBILXZZWVE3MDJhM0xteURhQ1FaME8zYmdnN1JLd0gxQkRZYzBScnU1NjFaT2JKd3NTYkN1NnVDRXIzTmJyNlRtQXQxM0VMc1hvWnRiV1cwNGFwMWVWeFRIZjhaQlFucTF1SXR5alI3VDRpRVVuSQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-17",
+    "date_last_action": "2026-12-17",
+    "last_action_summary": "",
+    "summary": "US House Democrats unveil AI Bill of Rights for 120th Congress  IAPP",
+    "date_first_seen": "2026-12-18",
+    "date_last_updated": "2026-12-18"
+  },
+  {
+    "id": "news-a4911ebb4ccc",
+    "title": "AIMX Flags Legal Gaps in Mexico’s Proposed AI Law - Mexico Business News",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVXJCRDZEWW1RSTNaZ25XZFN0clQ2allnZWpZTnVjMjZvNFg2dkxHVE1aX2ROLVRuZU9Qb0xvQ3BwSUx2b3F2QzA0cEtNLVlIY0pVYmxmcTdDSVJKRmotQ1Q4ZUFBRW0tczRKRk5zNUpEaEQwOU1EazR1OTJGWWkzZldDMjVWblVUU0ZWMFBWaENYVHFYZGc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-17",
+    "date_last_action": "2026-12-17",
+    "last_action_summary": "",
+    "summary": "AIMX Flags Legal Gaps in Mexico’s Proposed AI Law  Mexico Business News",
+    "date_first_seen": "2026-12-18",
+    "date_last_updated": "2026-12-18"
+  },
+  {
+    "id": "news-4d1c7fc7caf3",
+    "title": "STAT Health Tech: Epic's lobbying over AI laws in it's home state - STAT",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa0FYZWdaVkNXbVhTNkw1ZkNvSE1wLTFEZVl2X2V0SFhGMVBqV3RTV3FlYVlITU85MUVhVGlWMFpKa08zLVBYQlFCUG85UkdUMTdVcUd4Ri1ZVGI3anJPeE5JeDlVZC1jd3h6OWo1QUlkVkJvLW5ZcHExTFQ2Zzgtb19n?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Healthcare"
+    ],
+    "date_introduced": "2026-12-17",
+    "date_last_action": "2026-12-17",
+    "last_action_summary": "",
+    "summary": "STAT Health Tech: Epic's lobbying over AI laws in it's home state  STAT",
+    "date_first_seen": "2026-12-18",
+    "date_last_updated": "2026-12-18"
+  },
+  {
+    "id": "news-6867db0c550f",
+    "title": "Can Democrats and Trump find common ground on AI regulation? - WBFF",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTTlaeFVnSTVtcHlBTmNhTFJGVVljTGN2S3dwZDduQVhIT1ZjNmRPM0RqSnJTTnAxekdidmhhcktWcmdiTC1QaUVKdWRNZnlucUd5QnQ2TVlENWpIQVhhdTB3U2JQejdZMkpfSEF6LVRER1hDN3lwVXBWRk4yUURyU0NkeVJGYU9vS3Iwcmt0T2kzRURwQTM5NHR1eUtJaW9yNGQtZWVLWkxnV2cwRUI1VFVBVTBpa3kxQVI2bmpQbkV1YkVuNldTckRrTjk0a2NIT3g2WUhwUmZRV0JKLVhXTHdiYkJDcWNp?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-17",
+    "date_last_action": "2026-12-17",
+    "last_action_summary": "",
+    "summary": "Can Democrats and Trump find common ground on AI regulation?  WBFF",
+    "date_first_seen": "2026-12-18",
+    "date_last_updated": "2026-12-18"
+  },
+  {
+    "id": "news-10a9776cae43",
+    "title": "State AI Laws Will Require Answers From Employers on Hiring, Workplace Decisions - PYMNTS.com",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTlROMFlHTk1POUVSSGo4UFFfOXN3anRmN2tpWlpGV1J0Y3BQLXJpci03SWNXVGxhRFprOXF4UzdaLWs4Znl2ekJwV19UaW9ZaGpJcnZmcUFUU2ZoWlkzeHYwTlhwMDEzcER0YTZWUEM0WmQtTTQxT0t1QVpTNXNpNTFBY0ViMjBWc05GZ2drTEhuUllva0pOdWwtY0Z0VHdlT0dpUTdNb3F0N1dObi1hOC1WUEc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Employment"
+    ],
+    "date_introduced": "2026-12-17",
+    "date_last_action": "2026-12-17",
+    "last_action_summary": "",
+    "summary": "State AI Laws Will Require Answers From Employers on Hiring, Workplace Decisions  PYMNTS.com",
+    "date_first_seen": "2026-12-18",
+    "date_last_updated": "2026-12-18"
+  },
+  {
+    "id": "news-c3e214e2fe6e",
+    "title": "Laws to Establish Guardrails for AI Go Into Effect - Yellow Scene Magazine",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQWRwejVjX2N0UmJPUnNwRk9ydW1ldzJQZDM3WGdkbEFJRjFCSE1ReFV0V1E1MElPNUFGVGlrbG9wamhzM0x5S1dyLWk4OC1OMk9JVHg3TWM2SDAtZmNLRTEtV3d3dldDLUs3c1YxclFkRnIyQVRJUGZaVHQ0d0laRF8zUldTMXJvSElOZ0pyTQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-17",
+    "date_last_action": "2026-12-17",
+    "last_action_summary": "",
+    "summary": "Laws to Establish Guardrails for AI Go Into Effect  Yellow Scene Magazine",
+    "date_first_seen": "2026-12-18",
+    "date_last_updated": "2026-12-18"
+  },
+  {
+    "id": "news-25047d602cc2",
+    "title": "House Democrats' AI Bill of Rights Previews a Heavy-Handed Regulatory Agenda - Reason Magazine",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc09yOS1BY0lKSXFmYVBNNWtKakp6M2g5RVJfMzRRMDByZHN4cDZiUkVsQThncjdXUDNzX0VISXJac2E2NDZjMl92NVc3V3MydUdmNDZtSjFEWE9RRjFnck5oXzg5OWtWc2Uwcl9QR1dwRXdHSnE3bmRTZm5DYWxTNkdGN204OG4wbGc1NEt1ZUVUa0xKVExiTTA5am5vaXFHWkpUbUp3Tkc0UQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-17",
+    "date_last_action": "2026-12-17",
+    "last_action_summary": "",
+    "summary": "House Democrats' AI Bill of Rights Previews a Heavy-Handed Regulatory Agenda  Reason Magazine",
+    "date_first_seen": "2026-12-18",
+    "date_last_updated": "2026-12-18"
+  },
+  {
+    "id": "news-59cc89d60619",
+    "title": "House Democrats Unveil 10-Point AI Bill of Rights - Gizmodo",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zRlZ4WlVXODYxNG5pWFJjV3RtaWVVSEFmeWdtNXNWbnFkWmJKQ1FRb1FzZ0JycElTTndva2p0dldwZ3pkWFpCSFZTN1NjT01jbFQ1VmpxNjFpcmNCMFlOU2FPV2wxaWlmUzdvVlY4U3VUWGtwa1h4VVpGRHNLUQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-17",
+    "date_last_action": "2026-12-17",
+    "last_action_summary": "",
+    "summary": "House Democrats Unveil 10-Point AI Bill of Rights  Gizmodo",
+    "date_first_seen": "2026-12-18",
+    "date_last_updated": "2026-12-18"
+  },
+  {
+    "id": "news-3bf9a07cd5e0",
+    "title": "A Blueprint to Responsibly Navigate AI Use in Texas Education - Texas 2036",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVBKWWpPX1FRZjJtSXVBTExRNlRpSG5vVTdLbUZEU1JGRENzS29XdXZGaUxtQnVXc0Jyc0o5MzQycVNDZmVsTlFEZ0Y5cXhxX1pFX1ZJTU5IYU1tYl92bEtickZiTXV4TlVlWFFoVjhJOVJNNk51ZlM4RGRVVWs5aGlGalVSem9xYTBDUUYyak1kU0ZfWUpqR1RHVkIxZk0?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Education"
+    ],
+    "date_introduced": "2026-12-17",
+    "date_last_action": "2026-12-17",
+    "last_action_summary": "",
+    "summary": "A Blueprint to Responsibly Navigate AI Use in Texas Education  Texas 2036",
+    "date_first_seen": "2026-12-18",
+    "date_last_updated": "2026-12-18"
+  },
+  {
+    "id": "news-0b6d1c18bf13",
+    "title": "Can Democrats and Trump find common ground on AI regulation? - WLOS",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYzlGa1Y5YkFUSENtOUFpN3pmbk5kVE5MdEV3VVl5MEhOVDNPU2lObnQ0NmdoTndfbklRd1ctUlQ1WGZ4ckw0WW9INDZvRTVKSkxQUmE2Q0lGLS1kUVRFTHBjSEFmYTFjMlk2M19KTVdQVEZleW03M0tDQUtkTlVGY1BHXzRLeFJfeGZ1ZFJvWElZNE9hNlFDRTVBSVR5MEh6VTFmcEFFVEpvUU83cXM1VFZuVkp3cEotOFdIaTNtSnRBQ3FBSEdXMjdsOWFqbHcwSVY0ZThOOHJYZFkwU2c?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-17",
+    "date_last_action": "2026-12-17",
+    "last_action_summary": "",
+    "summary": "Can Democrats and Trump find common ground on AI regulation?  WLOS",
+    "date_first_seen": "2026-12-18",
+    "date_last_updated": "2026-12-18"
+  },
+  {
+    "id": "news-c4203b9c7611",
+    "title": "Amazon, Microsoft join Trump’s push to regulate AI safety through voluntary pact - The American Bazaar",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQTNkZkoxSFdGbDlnVDAtdTVRNzNKNHN0WEYtLWNpQnE2R0hDcWkzdTBGTjZabVlJRnQ0N29yZEpzWk1mQnM2cTVUY3dQNnFqVy1xdWJ2WjAzYVZsdzZraGhvaHdROWpzMGYtWTllM1lydm1zQ0NLaW5oOVVLSG4yREFzcEVMQ2lFZ1VxRlBhUUVvQlhwYnZwOFJ0VnQ5V2pTc2JGT3pSY24?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-17",
+    "date_last_action": "2026-12-17",
+    "last_action_summary": "",
+    "summary": "Amazon, Microsoft join Trump’s push to regulate AI safety through voluntary pact  The American Bazaar",
+    "date_first_seen": "2026-12-18",
+    "date_last_updated": "2026-12-18"
+  },
+  {
+    "id": "news-ef6e2c628fba",
+    "title": "Canada has discussed AI regulations with OpenAI and Anthropic: Carney - MobileSyrup",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeGJUWU1ubmFITzhsYTNyemZMR3hrWjN6cXZGa19xclYzVnBQQ1I1bmc1YUZKZzFCR00xVFFUbFE2dFRuOW81LWVSbHFLVmFYOTdpTGlvS2FseXVqSEpjWUZRY2hYeExvWHFRWTZfQV90MTJpYUpyTmpJVDU5WWZMM2d1WlVQVGJB?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-17",
+    "date_last_action": "2026-12-17",
+    "last_action_summary": "",
+    "summary": "Canada has discussed AI regulations with OpenAI and Anthropic: Carney  MobileSyrup",
+    "date_first_seen": "2026-12-18",
+    "date_last_updated": "2026-12-18"
+  },
+  {
+    "id": "news-e1f6aa95a2b0",
+    "title": "World leaders warn of AI 'catastrophe' within months - ABC News & Headlines – Australian Broadcasting Corporation",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ2Q2czlRZ0VmX1NvUkNBQThOWnM4NFh5SGtzRzV4NHBVNmZCZHNkRWZjNTRsQ3FwOGpWbWRKUURFZEN2dHctXzdVbWZnYUdJNVFSR1gxSHpjZVh5RzM4QlM0aWlGenhULTNqZjROMDJtUk1TdVBVSldWWFF2ZTZSYldZdFgwYVdUR2JfVm9NVFZJTUFxbHdhQXhEVnZxZkxrRFE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-17",
+    "date_last_action": "2026-12-17",
+    "last_action_summary": "",
+    "summary": "World leaders warn of AI 'catastrophe' within months  ABC News & Headlines – Australian Broadcasting Corporation",
+    "date_first_seen": "2026-12-18",
+    "date_last_updated": "2026-12-18"
+  },
+  {
+    "id": "news-db10441b7ba2",
+    "title": "The EU AI Act: Transparency Requirements for Companies Using AI - The National Law Review",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeXBWM2pxUW9Uck53eE50c0ZWRmxkSVdDdHBGNFNYd0tOc3c1LUNFNWxjYU5NUDlNYlpRWDJaOTV6RTNVcmFEWHBxYnpiNmhVS0c0cGlsX1R5VW5kbE1DdGhGUm1zR0pWejNWZVhNNjdoRHJmOE9zNHBsLTJWUlltaHVGckNVdDVGODZ4ZzJTQU3SAZYBQVVfeXFMTmNLX29tRWNCd3RHbUNlZGxEUG9kOHpzYkdCQ2MtZmF5cklNX2tRU2lMbmp0U3FicklOcldmWW5VY0ZQNTUxZ2Y5eXdFV2JNT3VIVEd2R1ltX293eWFjcWRHMnZpSlVET0p2SXc0QTl2RmdxOWpJMUE1SXpBNXN3MW40N1pmX2NLbFJTQnRoN2M1dWtBamp3?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-17",
+    "date_last_action": "2026-12-17",
+    "last_action_summary": "",
+    "summary": "The EU AI Act: Transparency Requirements for Companies Using AI  The National Law Review",
+    "date_first_seen": "2026-12-18",
+    "date_last_updated": "2026-12-18"
+  },
+  {
+    "id": "news-44e66923776e",
+    "title": "Europe’s AI Sovereignty Push: What US Technology Companies Need to Know - JD Supra",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUFUzcnd2TFd3SnU0WklZdUtQalo3NzQ3UTVjMHdVMzFsdXA0ZXdQQTJ1WmNEelRRMzhJN0FoekthYUdCS3RzTU1fUkQzbzFLa3VLaDVRbkUxYURpR3BBclB5Tk1wTF9ubm1PUVQzcVQxRlI5cnJsU2taWkc1VS1EZFRTUGd1QQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-17",
+    "date_last_action": "2026-12-17",
+    "last_action_summary": "",
+    "summary": "Europe’s AI Sovereignty Push: What US Technology Companies Need to Know  JD Supra",
+    "date_first_seen": "2026-12-18",
+    "date_last_updated": "2026-12-18"
   },
   {
     "id": "fed-register-2026-25617",
@@ -701,6 +1081,44 @@
     "summary": "AI regulations recently discussed with Anthropic and OpenAI, Carney says  Global News",
     "date_first_seen": "2026-12-17",
     "date_last_updated": "2026-12-17"
+  },
+  {
+    "id": "news-f89eabe29175",
+    "title": "Jeffries unveils Democrats’ AI ‘bill of rights’ framework - Roll Call",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdC1FN0h4OTdpMkx3WDNlYW04Q2lBN3hGVW1sbTA1bDl1bWFiNVhQaFJ1X08xQ1E4a0t5blFSUlJiLUt4X0xDREkxY1k5dEZtWWc3UEtpaVUzM0RfQmo2em5SNmhUUGRHVVk0eFRiN0lGVHdOVjlsaVZmZTdLeGYxX0hSUTNuN29PZGVYeTJaaEpvU2R2?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-16",
+    "date_last_action": "2026-12-16",
+    "last_action_summary": "",
+    "summary": "Jeffries unveils Democrats’ AI ‘bill of rights’ framework  Roll Call",
+    "date_first_seen": "2026-12-18",
+    "date_last_updated": "2026-12-18"
+  },
+  {
+    "id": "news-e05cce75e451",
+    "title": "Gartner AI Governance Survey: Who Approves Agent Changes? - eSecurity Planet",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHJ3ODN5eGZsMGo1Qm1EcVNTekNZRDBKeUVhMldJTTBzSVF5R1VHU0tVOHFBY2ZCSkI0NmFHb0U4MWNpT01uRXFheTBYbmRXZm11OFVJdnM5WVpKV055LTlWN3NvS0htQ2ZiVjJlNXRhZE9sTWowZUV5QXBRUXh1TndlYnA0dmp4S1Fra0RhUjFOUXo0Q25fNkQ4WUpPRjZrcGU5SFBwSjBua2dXeFhVdFJ0VQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-16",
+    "date_last_action": "2026-12-16",
+    "last_action_summary": "",
+    "summary": "Gartner AI Governance Survey: Who Approves Agent Changes?  eSecurity Planet",
+    "date_first_seen": "2026-12-18",
+    "date_last_updated": "2026-12-18"
   },
   {
     "id": "news-0ce253f09228",
