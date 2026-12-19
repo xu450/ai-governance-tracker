@@ -1,5 +1,43 @@
 [
   {
+    "id": "news-0bf0a1ab30ee",
+    "title": "Schumer Declares AI Regulation Top Agenda Item for Next Congress, Plans Guardrail Legislation Within Six Months - BigGo Finance",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CaTcxNng2NE9LNTY3UEprTEtVZEtpYlAyT1VXQ2pXaXNqWUFhbmRtRC1EWG9Cb3NvWGhWV09YOW50MVlLbFI0ZXgzc3ZUcGdwMWNRNDY0OG5zWjJ6WTd3dl9DUExic2RHQUdSQmU4eVQ2U2s3YWc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-19",
+    "date_last_action": "2026-12-19",
+    "last_action_summary": "",
+    "summary": "Schumer Declares AI Regulation Top Agenda Item for Next Congress, Plans Guardrail Legislation Within Six Months  BigGo Finance",
+    "date_first_seen": "2026-12-19",
+    "date_last_updated": "2026-12-19"
+  },
+  {
+    "id": "news-ecaed2f3667d",
+    "title": "Public AI Policy Fellowship 2027: $1,000 Honorarium for Policy Professionals in Washington, DC - Global South Opportunities",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16YkV4LVBKaUwyelRMZ2pJcTVxRFZqeEJDYzFQWkVnT3VsR3g4TlU1Vl9XckhlcHFwT3NvM2NIOS1CNW05UWF6a3ZaYnc5RktMUlV4WElpdHBvWjBJYnZUTGpNVDh4dTdVTUdzSEdQSktfUmF1RHc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-19",
+    "date_last_action": "2026-12-19",
+    "last_action_summary": "",
+    "summary": "Public AI Policy Fellowship 2027: $1,000 Honorarium for Policy Professionals in Washington, DC  Global South Opportunities",
+    "date_first_seen": "2026-12-19",
+    "date_last_updated": "2026-12-19"
+  },
+  {
     "id": "news-af90ea116364",
     "title": "New Bill and Lawsuit Show Bipartisan AI Clampdown Coming in 2027 - Barron's",
     "jurisdiction": "International",
@@ -93,6 +131,196 @@
     "summary": "AI safety and new security standards: The challenges facing Europe’s tech leaders in 2027  Fortune",
     "date_first_seen": "2026-12-18",
     "date_last_updated": "2026-12-18"
+  },
+  {
+    "id": "news-995702ca2fbd",
+    "title": "LDF Welcomes AI Bill of Rights Framework, Urges Stronger Civil Rights Protections as Principles Become Legislation - Legal Defense Fund",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaGZhTEJYX3ZfVTBoTVZBZWtoVllvckJZY19zTHRxWGlFUko1Wk53dmx2SmVaOXVoU3ZXSnRYR0drNXpGR21ZcTI5N01fVnhHOHlDdTg3cUlhNUFGbHlJcEtJZW5sZm9ORjA2MTEwN2lHTVhIcWhvU1hBR0lyZGNxR0VfSmg3czdBUnRFVUtpZTB4N2VJTEZMLXJSckJmeFAyWW5MNjh0NGt0WkJsbzBmOE9ZUUhHWHJidVFsV2toWmJvM3NVQURUbDl1alJwcTdySkVlQlNoSnZnSjk4UFhrdXJUVzZERmdR?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Defence/National Security"
+    ],
+    "date_introduced": "2026-12-18",
+    "date_last_action": "2026-12-18",
+    "last_action_summary": "",
+    "summary": "LDF Welcomes AI Bill of Rights Framework, Urges Stronger Civil Rights Protections as Principles Become Legislation  Legal Defense Fund",
+    "date_first_seen": "2026-12-19",
+    "date_last_updated": "2026-12-19"
+  },
+  {
+    "id": "news-1d14b51c8093",
+    "title": "House Judiciary Panel Weighs Federal Artificial Intelligence Rules - Legis1",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xdmhobWtYUkhfUWllVnpER1FOQXR2Sm0yQklJbzM2TVpwYm5VOUIzSm5ZNkVOVUIxdjRRcGJ5WUtweE5BMlNpMVR2U3FFUEl6N2NPclBJcTI4a2Nmam1TVGk0c2xWcThWR0dCT3FuNTRxMjV2N2I5NQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-18",
+    "date_last_action": "2026-12-18",
+    "last_action_summary": "",
+    "summary": "House Judiciary Panel Weighs Federal Artificial Intelligence Rules  Legis1",
+    "date_first_seen": "2026-12-19",
+    "date_last_updated": "2026-12-19"
+  },
+  {
+    "id": "news-43f8fdaa8069",
+    "title": "California Voice: Careless AI regulation could hurt state, nation - Marin Independent Journal",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTl91SUUtNkJmem94NFdMQUt1QzRjN3lTREw4Yl9EcTZaNk5mSGJlbUw1Q1ptbnhGT1NGYnptZFl6TjIwVVcwcm95WXROZTB2MnEyYW9zOHZmUlhrQmVudnk5SHJsRWVXeWVhcUpVZklocnR2NlUwZjZkSEZ6bTlTQXhxVXk4UTZRc1JWUzl4aUR3S1JuSFZ6eXE0MA?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-18",
+    "date_last_action": "2026-12-18",
+    "last_action_summary": "",
+    "summary": "California Voice: Careless AI regulation could hurt state, nation  Marin Independent Journal",
+    "date_first_seen": "2026-12-19",
+    "date_last_updated": "2026-12-19"
+  },
+  {
+    "id": "news-374dbdb3e5f0",
+    "title": "Global Nursing AI Alliance Advances Nursing Representation in United Nations AI Governance Discussions - The Detroit News",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUEg1MndybVN3UzJFaGJDbjJrc2pPMXFkZmlGSUtMQWR3N3RNR0dyVlNJMUtraUh1MDY4R1FUbXJjZFFCMUlsR05OdzFJQ3JSQVdjTjBwSHNYZFZzSVJuM2NvSi1HWHREZE5GX1pCUkZKakxmWk1hTHVJdW5XYWNpWERsZG1GR0JLeVBoMzFDSlVuVm5XM2gzNEk2TEZ0MHNnZndxSENHbl80Y0wtRU82Mkt3V1hCbGZ3NUxpRW5OWUJ2Vkg2ZGpLbWQyeW1XbHI2WW5DcTg0ckFlbmZkdEZCQ1o5aWdWY0VlTnBKQXA5aw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-18",
+    "date_last_action": "2026-12-18",
+    "last_action_summary": "",
+    "summary": "Global Nursing AI Alliance Advances Nursing Representation in United Nations AI Governance Discussions  The Detroit News",
+    "date_first_seen": "2026-12-19",
+    "date_last_updated": "2026-12-19"
+  },
+  {
+    "id": "news-70203a4a9bbe",
+    "title": "Healthcare AI Governance in Asia: Risk and Accountability - Asian Hospital & Healthcare Management",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GVUNVZVcwbDlfenhPN2tMNTdrZGNENlE3dmhkem9rYTJ6b3RzcENEMFFwbFRDS3VsTFloQ1hwdnBHUFJ5N211TzRYelJfSy1GbHE0RENVUXVldU1Nc0JiX2JTSE5yUXJnU01LRFRWeHA?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Healthcare"
+    ],
+    "date_introduced": "2026-12-18",
+    "date_last_action": "2026-12-18",
+    "last_action_summary": "",
+    "summary": "Healthcare AI Governance in Asia: Risk and Accountability  Asian Hospital & Healthcare Management",
+    "date_first_seen": "2026-12-19",
+    "date_last_updated": "2026-12-19"
+  },
+  {
+    "id": "news-56e8db901ad8",
+    "title": "New Jersey governor unveils AI safety framework with focus on emergency shutdowns, accountability - StateScoop",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVXNKNy1RRWtReldZczdXRHJUZkxSU2dCdmwyN3dtSWtkOEhFWXBaRlhWa1VMN3kwa2pzdkQwc3VuSk4zNTdTTlFWUERQTUlhUU9hcHYtcnREWS03YmUzMzBFQmNNY1E3Z28zT3VoSlVMOWNvM3E2eVlsSGttZThDU0tSN1RJaGZ5QnlETFVGM1FFd3JfeEZIcFYwdGFjb21ZMkhmUjQtaGEzWDRGT1QwdjJTYjloTnJCbU9fVg?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-18",
+    "date_last_action": "2026-12-18",
+    "last_action_summary": "",
+    "summary": "New Jersey governor unveils AI safety framework with focus on emergency shutdowns, accountability  StateScoop",
+    "date_first_seen": "2026-12-19",
+    "date_last_updated": "2026-12-19"
+  },
+  {
+    "id": "news-c9119f2cf464",
+    "title": "Illinois SB 315: Pioneering AI Safety Regulations And The Future Of Responsible AI Governance - Legal 500",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZlFZbnllWEtLRnFYY2dmT0kxdVpwS0ctdEFDT2hZX1U4b1A1OG9LdXNQQ1JDWVdjREF1cTZ1Q2h4SFR2VjRia1R6dW1ndmxWQlcxdXd5bjNfQWpFV1J6NDlSSTViTjF1S2FGLXoyUk93RkZ1TkZ4cU1PYXpoVTlNc3hzSTNwUE1jR1J4MlJ3cDdlTXZEZG5GOVlPWVU4VFh5Ul9Dek1jc1NJdHppazdGMTVKMWNrNnh5TEJId0U1cDdZWFNmNXZnLTBEUG42cHpIejk2clppRDhONjdQbHRaWWVzR0hJZzBuNmhj?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-18",
+    "date_last_action": "2026-12-18",
+    "last_action_summary": "",
+    "summary": "Illinois SB 315: Pioneering AI Safety Regulations And The Future Of Responsible AI Governance  Legal 500",
+    "date_first_seen": "2026-12-19",
+    "date_last_updated": "2026-12-19"
+  },
+  {
+    "id": "news-1ec9fd3175ca",
+    "title": "Can the EU’s New AI Marking Rules Deliver Reliable Detection of AI Content? - Tech Policy Press",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVk9tTkFGNktzZFJSMl9XSE1kNlhtdndCd3Vpb0RzaTRUdFAwY1RqSzYzLU5UY09PWHVxQzRLNWhCLTNSSjdkdGFHb3hSM2M3SEZzeHFZLWFNdlVEb0F2c3RBc1RYWUcxNF9rMGxVanp3aW9GZTNsSkVfcjlxaExaQ3dSSlYxOWZscDB3bTVsU0VYRnFWZ3JIN183S0kwQW5xYWQxN193?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-18",
+    "date_last_action": "2026-12-18",
+    "last_action_summary": "",
+    "summary": "Can the EU’s New AI Marking Rules Deliver Reliable Detection of AI Content?  Tech Policy Press",
+    "date_first_seen": "2026-12-19",
+    "date_last_updated": "2026-12-19"
+  },
+  {
+    "id": "news-61b0bbe5ed5d",
+    "title": "EU AI experts urge a global deal to prevent self-improving AI - MLQ.ai",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRFNtSFgzQlAyZ0NiTlJEWHNoY1VxNUlMWk1MMWZTb0NhQTZBRTIxVU5IOU1yMXBmU0t3NGNLdVQxd2RyUlJyQmtQREJYdE9CVUVHb2sxaW8wRlo0R3dNVHhFa2UzcWpnWE9OQV9CTEV3ZEprWTdnOEttQi0zUnNZb1FNWmVsS2ZMTlE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-18",
+    "date_last_action": "2026-12-18",
+    "last_action_summary": "",
+    "summary": "EU AI experts urge a global deal to prevent self-improving AI  MLQ.ai",
+    "date_first_seen": "2026-12-19",
+    "date_last_updated": "2026-12-19"
+  },
+  {
+    "id": "news-ea6e96824e54",
+    "title": "EU expert panel calls for global agreement to prevent AI Recursive Self-Improvement - INSIGHT EU MONITORING",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZi15Zm5IV25DRUtkcGdnc2lIZGkyM1luS0sxMWNWd1c4Q0VGRzRfcFpfTjZnbFV5NDFualp6RnNUM2FxTVJIT2I5dVBxcWdTS1lsVlhfM3pIS01PZWREYXZ6Ti1TTFd6TzB3eUg0c3ZqWHFScnFsR0Zvb1czN0RwYkdIZTdhZXNDclM1WHNWNUZSM2FfTHNEdFNEV2lOWXc2eHdNdTh3cDdOLUR2MGhPSldCeU9EX3JXWXkzc0o2c1pIZ1RGZGdUYkZfNENxSm1YLUhBMjJFV0VCT3VraURtSmlyTUY2bG52cUU5dnJn?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-18",
+    "date_last_action": "2026-12-18",
+    "last_action_summary": "",
+    "summary": "EU expert panel calls for global agreement to prevent AI Recursive Self-Improvement  INSIGHT EU MONITORING",
+    "date_first_seen": "2026-12-19",
+    "date_last_updated": "2026-12-19"
   },
   {
     "id": "fed-register-2026-25733",
@@ -1119,6 +1347,25 @@
     "summary": "Gartner AI Governance Survey: Who Approves Agent Changes?  eSecurity Planet",
     "date_first_seen": "2026-12-18",
     "date_last_updated": "2026-12-18"
+  },
+  {
+    "id": "news-ff865271f303",
+    "title": "House Democrats release principles for regulating AI - Politico",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWDZ6LUE2UUJ5R05tYlctUi1RR0hIclRwTXFCN2VDc205YzYxc054a2hVV2EwaGduNVJlQmtNc0l4MG5iemYtd2h3QXU0MS1NaEtSQlVsakRoLWpHRHlPTGFWRTZGV3dOTTlnZVI3UW4xM0VvWEgzSFhhQndUVm5tZWp3TVVOR2lCYVNFcjZvVXJlakttczN2MDJ0UnBBdVdZVWlKMw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-16",
+    "date_last_action": "2026-12-16",
+    "last_action_summary": "",
+    "summary": "House Democrats release principles for regulating AI  Politico",
+    "date_first_seen": "2026-12-19",
+    "date_last_updated": "2026-12-19"
   },
   {
     "id": "news-0ce253f09228",
@@ -5265,6 +5512,25 @@
     "date_last_updated": "2026-12-17"
   },
   {
+    "id": "news-f95318441312",
+    "title": "Rogue Agents: How Canada Can Hold Developers Liable for Autonomous Hacking - Centre for International Governance Innovation",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRjczTkdpODBlUDlOR3dsYS12S3FlaU5oUGZyY2ZaU0duWnp2aHBZLXBRaDhTVGszQnZ1WGZsQ0NyYzJSOHk0R3dvRmZzc09QZmNVd3dyYlZWRmFIMDZvT1gtak5BTUpzUmRaZkFtcC1ZbDV0cmNDc2JXT09iOFpCcnJZMV8zcEtaY3pIbDg1SjN5QmdKdUg4MXh1emhvQXk5cjlGVGNfR2NtcC1yZjJXRjFHejk?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-04",
+    "date_last_action": "2026-12-04",
+    "last_action_summary": "",
+    "summary": "Rogue Agents: How Canada Can Hold Developers Liable for Autonomous Hacking  Centre for International Governance Innovation",
+    "date_first_seen": "2026-12-19",
+    "date_last_updated": "2026-12-19"
+  },
+  {
     "id": "news-b09643f0d8aa",
     "title": "Would a special session speed up AI guardrails legislation in California? - Sacramento Bee",
     "jurisdiction": "International",
@@ -7563,6 +7829,25 @@
     "summary": "EU’s AI rules face first enforcement test over lab incidents  Euronews.com",
     "date_first_seen": "2026-12-04",
     "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-1463a0d83165",
+    "title": "EU Announces First AI Act Enforcement Actions After AI Agent Incidents - Unite.AI",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT2dOazNmSjloN2w0TkRIWkdvQW1EV2RpZ1J6RnJkQ1d5cjBpX2U5ZE8wM0lVUk9SRG9maVk4cTlyUFg3ZlJQUWNHNXQtSk1iT3FRQ3NjTFRDYktmbnl6ZG82bU1ZZ2tWZ2VYVGUySFJ5eUZtRmtPT0xaNmlhNW5qel81dldyRFpOSkw3Vk9SZW5ka3Q3b2Rj?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-10-14",
+    "date_last_action": "2026-10-14",
+    "last_action_summary": "",
+    "summary": "EU Announces First AI Act Enforcement Actions After AI Agent Incidents  Unite.AI",
+    "date_first_seen": "2026-12-19",
+    "date_last_updated": "2026-12-19"
   },
   {
     "id": "news-21bf912b4fbe",
