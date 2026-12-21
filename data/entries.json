@@ -1,5 +1,177 @@
 [
   {
+    "id": "news-fb0001671184",
+    "title": "AI regulations, consumer measures among new 2027 laws - Capitol News Illinois",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjhuREJLYXpHMEZGUXRFcWJyWDVBTVlQbG8tR3hGV1lzblNNMmZWZ3Nycm54TVRxQUh3Um9CY29jdXlCUldsTXJOMWpJS09OV2I1UHI4VGM3ZTFLbDl5UTVSUWFHTkU2LWIzXzVmaGJRTlB6ZEp4cFF3Tm1xd1hEbElpSXY1eGRuc2kyQzlYdFMxOVBo?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-21",
+    "date_last_action": "2026-12-21",
+    "last_action_summary": "",
+    "summary": "AI regulations, consumer measures among new 2027 laws  Capitol News Illinois",
+    "date_first_seen": "2026-12-21",
+    "date_last_updated": "2026-12-21"
+  },
+  {
+    "id": "news-47c3e8b3de2d",
+    "title": "‘The calculus changes daily’: A lawyer’s take on 2027 AI regulations - TechTarget",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ1ZvMHNzTmFYb2xQeXp2RXRiaU1OOC1xUXdvZ2doWjVyUjBBam9YNUx2Skh6SVF1aUtCNlJOWHFORUdELTZDMWlfSG5ULTl0cllwYXJkSTRWX0dMbURJbGlvSEdWT1Z2ZjFPaGhrZXJPSGZjMWRYNlZkeDhUcXA2WnI4eVc1NFBhX2VGczJyaFRzdjN5Z09IeFN0OUJhNjBpb29qaWJQZw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-21",
+    "date_last_action": "2026-12-21",
+    "last_action_summary": "",
+    "summary": "‘The calculus changes daily’: A lawyer’s take on 2027 AI regulations  TechTarget",
+    "date_first_seen": "2026-12-21",
+    "date_last_updated": "2026-12-21"
+  },
+  {
+    "id": "news-0cd795b6dd85",
+    "title": "Rep. Valerie Foushee has become a leading Democratic voice on AI regulation - Axios",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUHAwbmxXNVRxelZsNWt6NkNTZTk2SHhHUlZwMW91bFZwUE9xWUVZODdmWE9wM2JDSno2bWR3QlZORURwbFNtTW96WVFaRHdjc09oX293NGtha1cyY2NYOGdJTWN1R2l1QjlNd2ZjeU9XMGN0cG5KMGQ4MFlZYnJ3aUY4LU9MQ3FSNl9jZ3FaREY1NElfdkVJ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-21",
+    "date_last_action": "2026-12-21",
+    "last_action_summary": "",
+    "summary": "Rep. Valerie Foushee has become a leading Democratic voice on AI regulation  Axios",
+    "date_first_seen": "2026-12-21",
+    "date_last_updated": "2026-12-21"
+  },
+  {
+    "id": "news-f093843439e4",
+    "title": "HKPC study finds 20% meet cybersecurity governance rules - Vietnam Investment Review - VIR",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYWFweFdqeHQ3WXprcGs3VTV4eGhGd2wwZHlZc2QtNV9IbDIxS0VFUGhYWWFKbzJWbXdwLVRkcWV5Q3FSS1BOZlhWR0VwQnhUd1lnTXc2UkxjdWg2YzFrNk9jLU5Eb2VveXN3eUE3TWRMSmMtWmpOZzJTNnhVdmJkc0ViV2wtYWhOOUN5N2tzbw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Financial Services",
+      "Defence/National Security"
+    ],
+    "date_introduced": "2026-12-21",
+    "date_last_action": "2026-12-21",
+    "last_action_summary": "",
+    "summary": "HKPC study finds 20% meet cybersecurity governance rules  Vietnam Investment Review - VIR",
+    "date_first_seen": "2026-12-21",
+    "date_last_updated": "2026-12-21"
+  },
+  {
+    "id": "news-dc54fb7a5bc0",
+    "title": "Global legislation on AI risk control: Tightening AI regulation in public agencies. - Vietnam.vn",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM0gyaEpiRVNWVnM2RUl2azM3dmhiR1FlMjFQTEY4OVkyMmVXT1dPamM2aFlOX3BpZzdqZG9VSm85UFBYU1BuM2F5SVBJLTgzQWpmWGs2VFVvTXNtWm1qQ1BKcjNCVUFmMl9LZjFSYXI1SktrNVBFcEZ0WkU1WkYxNGVLN2ZBRENVRGNmRlFYYWJWRXdaS3pDSHlUc2ZFMHRLQkFtdXFCeHpNWURraUoxNl9iYldaWWc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-21",
+    "date_last_action": "2026-12-21",
+    "last_action_summary": "",
+    "summary": "Global legislation on AI risk control: Tightening AI regulation in public agencies.  Vietnam.vn",
+    "date_first_seen": "2026-12-21",
+    "date_last_updated": "2026-12-21"
+  },
+  {
+    "id": "news-049d8fb4e3b4",
+    "title": "More time for EU AI compliance, but enterprises shouldn’t wait - Diginomica",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRlU4V1F0M21FU3VaZVZfR0t4MGVhSmtFOWUzbmgtQU5GNjlVcjJzdDBXaU4tZzhPMVllLTlGN3FUa2VuNmEwQ1ViLVl1V0NFZEhqSHFrUjdNQmlUY0pVNUh5Vi1xbFA1N1dpbDY1WF9TX3RjRVFPUWEtaTlwSzRDcg?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-21",
+    "date_last_action": "2026-12-21",
+    "last_action_summary": "",
+    "summary": "More time for EU AI compliance, but enterprises shouldn’t wait  Diginomica",
+    "date_first_seen": "2026-12-21",
+    "date_last_updated": "2026-12-21"
+  },
+  {
+    "id": "news-f4a15461378f",
+    "title": "Human Rights Day Conference: Human Rights & AI co-hosted by the EU Delegation to the Republic of Korea, Embassy of Canada and Seoul National University AI Policy Initiative - EEAS",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdDJ0MjBFU0RQZHVGaVZTT3ZfbmlmS2hzTG8zelRKaV8zUmo5My1IVUtmY0NMQ05ybmg2Mm51VHpKOHhHeDdoMkEwa0pjTkY4eUxudjdnTVFRNDNTc0ZoTFhNUW92SDF3Zk0yWXZ2YUI4VzJld2tWc0F0OXFFcVVibXhfOWR2V2xLZVI4eFFNTC1QNmZ0Zl9rQTNZOWhoRXRIWGtsUUJZc1p1aWZwVmNqR2U1QUNEVGtzLXF2S0RlQXpQWEcxU2syLVhUeDVVTzRlWktfZHdFX2kxRGg3Ullkc2g1STF2UQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Education"
+    ],
+    "date_introduced": "2026-12-21",
+    "date_last_action": "2026-12-21",
+    "last_action_summary": "",
+    "summary": "Human Rights Day Conference: Human Rights & AI co-hosted by the EU Delegation to the Republic of Korea, Embassy of Canada and Seoul National University AI Policy Initiative  EEAS",
+    "date_first_seen": "2026-12-21",
+    "date_last_updated": "2026-12-21"
+  },
+  {
+    "id": "news-b830af19d12e",
+    "title": "Germany Facial Recognition Law Clears, Letting Spy Agencies Use Providers Outside EU - Tech Times",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVVRCUWc2QzdhSktXb3l5SjF1akhoMFgzN3ZBeUk0czIzTFFQQlRIODdNSzh1ZERFeVlfQ3pDUGZXME5iZldhNEhMU2E3OEkyUHB4aFNpRWNXd3RKdk5aWG1rb2pfNXpkUmNMSW5yWi1FZS1PNTdNeWZ6NzhKSzMxNDFramduRUdyaDEtZnotdGVkejNEdWViMlhFTUVGV0FHNjROZ1JjejZVdUF5Tk4yZjk0S2FoeUNVcDY5UU5QNkFFNGdjbkVGOVFwWGwwOW4yZjJTeQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-21",
+    "date_last_action": "2026-12-21",
+    "last_action_summary": "",
+    "summary": "Germany Facial Recognition Law Clears, Letting Spy Agencies Use Providers Outside EU  Tech Times",
+    "date_first_seen": "2026-12-21",
+    "date_last_updated": "2026-12-21"
+  },
+  {
+    "id": "news-0cbcfb1d919e",
+    "title": "EU Moves to Stop Algorithms From Firing Workers and Give Employees the Right to Disconnect - Fair Play Talks",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmlrX0RpMnBmTEFNTXUtWVR1SlYyTURqVGdWVXNrcUtOaEFldWd1ZE8xSUF4SlVvNkdBOEtib0FjZUhJaDl6LWNoYTZQLWlOSjJrbVpBbHR2N2Uwa3FQM3RzS0dIYU11ZHhsaGZScUVadlB0bWpaZE1JWG5lM2NHSkJWVjZPdUVtNGdvN3ZUelhqYmxsVVRMS3ZLRjRHOTVjVzdNekNmQi0yTlVvdkZzVWU0eVJBS0V0dDhLNG8wWWl0ZFJQZVgwZnB3RWI?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-21",
+    "date_last_action": "2026-12-21",
+    "last_action_summary": "",
+    "summary": "EU Moves to Stop Algorithms From Firing Workers and Give Employees the Right to Disconnect  Fair Play Talks",
+    "date_first_seen": "2026-12-21",
+    "date_last_updated": "2026-12-21"
+  },
+  {
     "id": "news-88b86227779b",
     "title": "Democrats Retake Congress, US AI Regulation Shifts: The End of Big Tech's Self-Regulation Era - BigGo Finance",
     "jurisdiction": "United States — Federal",
@@ -74,6 +246,63 @@
     "summary": "J.D. Tuccille: U.S. looks to shoot itself in the foot with AI regulation, ‘soft nationalization’  Yahoo News Canada",
     "date_first_seen": "2026-12-20",
     "date_last_updated": "2026-12-20"
+  },
+  {
+    "id": "news-b46e2967a71d",
+    "title": "Legal eagles forecast 5 ‘likely’ developments in healthcare AI regulation, legislation in 2027 - Health Exec",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWJuN05GNVhCWjh4TmNPMWZaQnJqTnZseS14UlBTdFNyN1ktbU5hdDlUNGstU1lvSnlMdDVoRHlHYmludXhmUU1FRVBjVjc1cHkzd3RVaGp1YW1ScWs2SE50a1lMWmZoT1c5SmtnTUh3c1MtUmJsSm0yVURlQlY5c3Naa3JvS3J4ZzRGX3RaVFA0ZDJoWlRkaEViSXdaaW9hakxleHFUODY?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Healthcare"
+    ],
+    "date_introduced": "2026-12-20",
+    "date_last_action": "2026-12-20",
+    "last_action_summary": "",
+    "summary": "Legal eagles forecast 5 ‘likely’ developments in healthcare AI regulation, legislation in 2027  Health Exec",
+    "date_first_seen": "2026-12-21",
+    "date_last_updated": "2026-12-21"
+  },
+  {
+    "id": "news-e9bf510b596d",
+    "title": "WAICO goes operational in Shanghai for inclusive AI governance - Global Times",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QTGtmZXZWUU9MdGk0QWZIMlNHdE9PLUw0bzZrb0gyXzlxQ0piOXNIRkFIU1VWakJodTRzdEFzYkJGOC1jQzJOQzU0bWVNUlBheThKTXpGSzlJRXJwV19FRnF3?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-20",
+    "date_last_action": "2026-12-20",
+    "last_action_summary": "",
+    "summary": "WAICO goes operational in Shanghai for inclusive AI governance  Global Times",
+    "date_first_seen": "2026-12-21",
+    "date_last_updated": "2026-12-21"
+  },
+  {
+    "id": "news-197f39ed55fe",
+    "title": "J.D. Tuccille: U.S. looks to shoot itself in the foot with AI regulation, ‘soft nationalization’ - National Post",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3JTN3d4em5JNnhQWC1CVzF1UmpVbmcxT18zQkt3TW5BTDFoNHY4RjZHVkJLQk9xXy04c2dDMk5zeTVHaV9pY19pLTFZd3hiVUlWNld3d3VWM3QtZTZ1MVphQVpWMEJjOW5FOWJmejhxN2k0Mm1MenJ5VEpBbE5LZXMzSVRCdXlsU01acFJ2SC1GSVJ6T2ZIWlNtbDczMWhRc1FmWVlVeE9jQ2RmcWRoWg?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-20",
+    "date_last_action": "2026-12-20",
+    "last_action_summary": "",
+    "summary": "J.D. Tuccille: U.S. looks to shoot itself in the foot with AI regulation, ‘soft nationalization’  National Post",
+    "date_first_seen": "2026-12-21",
+    "date_last_updated": "2026-12-21"
   },
   {
     "id": "news-0bf0a1ab30ee",
@@ -435,6 +664,44 @@
     "summary": "EU expert panel calls for global agreement to prevent AI Recursive Self-Improvement  INSIGHT EU MONITORING",
     "date_first_seen": "2026-12-19",
     "date_last_updated": "2026-12-19"
+  },
+  {
+    "id": "news-014781833b00",
+    "title": "AI governance and reimbursement will be major health policy issues in 2027 - Radiology Business",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdm1XV1BmaDUxNnk5MGhtZjl4MXlPOWJzLWJtTUVHeUMtZVdJcjBkd2NIWXJtSWJmV2VJSm5zWkZSRXR1ZDUzQk5EQUoyZHM3czVXMHk3VlV2UzZLRWQwdVlrVHh1cDNpYlVIQXZRd1dEcEdMcHVyWHA3V2VZV2NSZEZZRllJbmtfdFZ1eVhEcXlBSlBLTEhyWk5odWlMRlNwcWdTWDVZWUxMWDMwbExzOUFIeXZ1VUkzNUhrUGxiZHB5VHJSdmRNdTNPUU00S3I5dkZnbERQRE43eGJSZjJEdEhETEdxYzEzbGQw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Healthcare"
+    ],
+    "date_introduced": "2026-12-18",
+    "date_last_action": "2026-12-18",
+    "last_action_summary": "",
+    "summary": "AI governance and reimbursement will be major health policy issues in 2027  Radiology Business",
+    "date_first_seen": "2026-12-21",
+    "date_last_updated": "2026-12-21"
+  },
+  {
+    "id": "news-1110d9b12028",
+    "title": "China Is Writing the AI Rulebook - Foreign Policy",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPajREb0E3TXNqT0s5MHp0UHBTUm5lVnJTeXVRQWo2ZG5Fc1MzNzdjR18yRVNqLXEyNTZkSHFhSzJGSWhiTE94b2x0NExtTWRtYXFGWVFmOGd0VGFNT3Bvc1VLTjloVGdZTjI5MnpUSmpTNGZ5cW11cTNDTEotTTl5dmxmOGd4UQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-18",
+    "date_last_action": "2026-12-18",
+    "last_action_summary": "",
+    "summary": "China Is Writing the AI Rulebook  Foreign Policy",
+    "date_first_seen": "2026-12-21",
+    "date_last_updated": "2026-12-21"
   },
   {
     "id": "fed-register-2026-25733",
@@ -5664,6 +5931,25 @@
     "date_last_updated": "2026-12-19"
   },
   {
+    "id": "news-aa04676c39b6",
+    "title": "Bill Gates wants new Congress to make AI a top priority, pass sweeping AI laws - Axios",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN2JTVi1MTjlhR0VQTlV6eDJEYUN5ZWFvdzNKNGxEUV9tdlF1N09kXzg5dmN0bVhHSlEyNmFxeWVaTHVKcGtNUDcwUHZzVl9LQ3hpY19xSzl1MGdFcDZLLWJzM2R1aUtrOXNseWpPb0htSXdScnBjSWhaMjNKNVN0WEpjaFpBZw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-04",
+    "date_last_action": "2026-12-04",
+    "last_action_summary": "",
+    "summary": "Bill Gates wants new Congress to make AI a top priority, pass sweeping AI laws  Axios",
+    "date_first_seen": "2026-12-21",
+    "date_last_updated": "2026-12-21"
+  },
+  {
     "id": "news-b09643f0d8aa",
     "title": "Would a special session speed up AI guardrails legislation in California? - Sacramento Bee",
     "jurisdiction": "International",
@@ -7793,6 +8079,63 @@
     "date_last_updated": "2026-12-17"
   },
   {
+    "id": "news-c885dbb3af71",
+    "title": "The AI Governance Paradox - MIT Sloan Management Review",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0Y1VET3N4WmlYaXU2RVJQZGxITWJiMnpkeU03SldQZXpwMkhoU19QdllVbkIycjg1WjdFLUtJX09HakhhNDdudlh4QzBHTDczbVdxVDQyVnl3c2hUN3QyWVJRTHJnQ1h0ZGg0b0FSbw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-11-02",
+    "date_last_action": "2026-11-02",
+    "last_action_summary": "",
+    "summary": "The AI Governance Paradox  MIT Sloan Management Review",
+    "date_first_seen": "2026-12-21",
+    "date_last_updated": "2026-12-21"
+  },
+  {
+    "id": "news-414638c71455",
+    "title": "A Roadmap For AI Regulation In Canada: Key Takeaways From ISED's Companion Document For The Artificial Intelligence And Data Act (AIDA) - Legal 500",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPVFFrSVJHM0RuSDJjanBDb1VyY1hIeEdPVUgxeHJCRmtvLTktWlRXS1U4QjVpdXgyX0daVjR0clBEcE9FM2lhMWR1S0J4SHZ5VUtnMUEtS2JlZ2xhTXVra09QVFozRnQ0ZVJQOGV6RU5ib1hCOXhEaS11RllTZ0UxMWpiY20xRkxIUnNaZW9jYVYxa2p1QlhEVEk4NE8xU3lvNDAtWHo1NnR6N3oyYkFDVmxOaTFuWlJ1dkRadGY3RFN5eGM2RE0tNWNjQkIwcVI5S2dFeXR6WjUxUGhQMWE4eUNTcmdIS0VVRFFrY2dISHNUT3prYV8tcTEyVGpKR1ZyQTRIaGtSVlRzWlJnRlpfMnp2OUhONnc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-10-30",
+    "date_last_action": "2026-10-30",
+    "last_action_summary": "",
+    "summary": "A Roadmap For AI Regulation In Canada: Key Takeaways From ISED's Companion Document For The Artificial Intelligence And Data Act (AIDA)  Legal 500",
+    "date_first_seen": "2026-12-21",
+    "date_last_updated": "2026-12-21"
+  },
+  {
+    "id": "news-59ec6b246645",
+    "title": "Sen. Gounardes Proposes Major New AI Safety and Transparency Regulations - The New York State Senate (.gov)",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUGdlUVRUQ1YzdUI4YTd6bFJaRWhZTGJWU25TTjBqbFU4MTkzUk1CQWZ4dkVKcHdyOXo1dlZJaGlYZTBheTlmZzhMVnFvUHFra2pybE5IR2JLWXhKWmRCd3g2UDRoc0RLVWo2NnU5VVBPbFlpR3oxajNxbjZKNUlYZGtfX01jY2c1Y3dvTmVVdXE4d1BhaVFTdjRzb0ZMQ2xLaTVfeUN0MEkxRFBya1FJMG1qS3JYaTNh?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-10-29",
+    "date_last_action": "2026-10-29",
+    "last_action_summary": "",
+    "summary": "Sen. Gounardes Proposes Major New AI Safety and Transparency Regulations  The New York State Senate (.gov)",
+    "date_first_seen": "2026-12-21",
+    "date_last_updated": "2026-12-21"
+  },
+  {
     "id": "news-b6d3e4e40a60",
     "title": "Clio acquires Canadian AI-powered regulatory horizon scanning platform Page - The Global Legal Post",
     "jurisdiction": "Canada — Federal",
@@ -7829,6 +8172,25 @@
     "summary": "AI laws update: what now after Artificial Intelligence and Data Act?  Lexpert",
     "date_first_seen": "2026-12-17",
     "date_last_updated": "2026-12-17"
+  },
+  {
+    "id": "news-c17934a43774",
+    "title": "EU AI Act: The AI Office sends its first requests for information to leading AI providers - Reed Smith LLP",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQWFuQ1RRRVZzbzRjSEQtejMxOXJ1WVU3TjlCQTVSNmZ2Y3R1Y0lfbDJ5dU80RVZSUzNCT1IxZm1uNXdLeGYycHpYb2lRLTRyZll0WXI3bUR5cUh0UGlIRXQyUGtqM2E2U1NKb21FeWo5NWRsM0ItV0pCUldVX3MwU3kzUHR0d1UtMGpZbTBvQTJIeTdaNWl4QmlzTVotRlE1b0RSQ2F2X0tZNHFFaUd1LXVCWHYwcHVRdmU2eWJZUkg4bzRwR2t3SEFCMlc2cG1EWExyNE9tTTRQU2VTbG5CUGxvQ0VsT1N1WDd0TQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-10-26",
+    "date_last_action": "2026-10-26",
+    "last_action_summary": "",
+    "summary": "EU AI Act: The AI Office sends its first requests for information to leading AI providers  Reed Smith LLP",
+    "date_first_seen": "2026-12-21",
+    "date_last_updated": "2026-12-21"
   },
   {
     "id": "fed-register-2026-21710",
