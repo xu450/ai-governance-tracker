@@ -1,5 +1,119 @@
 [
   {
+    "id": "news-eb0e32506a23",
+    "title": "AI giants seek to shape US rules ahead of Democratic takeover of Congress - Reuters",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUzhVZzJVSTZ5ZXZYelRkOFZ5bUJ1ZHhpdGkwM2txRXhKU0s0MmZyREFLMHpOTTc4X2hiQjJJZmhYdnd5RlB1Z3Z2dGhRTUgyZWRGdmhJbWU3RjBWR2lhNks5UzExYldvRV9hTlE4WGs3Zy1aN0NQTUhlbENobmc1RVU5V25HQkhxTE5aaG5lc091WDhja0EwYy1zakVvZ0RnQzUycUE3elVRS0w5aU9iUlh3UjNVcE1Q?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-22",
+    "date_last_action": "2026-12-22",
+    "last_action_summary": "",
+    "summary": "AI giants seek to shape US rules ahead of Democratic takeover of Congress  Reuters",
+    "date_first_seen": "2026-12-22",
+    "date_last_updated": "2026-12-22"
+  },
+  {
+    "id": "news-031b2d219747",
+    "title": "Government & Regulatory Affairs Semi-Annual Update - JD Supra",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTXRMNGhwWkl4MHFwSEdYQmxHXy1hcl9yVWpPRDh4NHBQQWNPLWFXc0h6Z2FsemQxSkJpNVNGQnRJQlBNQ1hqUVVSMl83YWxaTkpFQmZRQlZKcUtYTmlEaC0tU1JNV0ZSZUp4TlRwcHVHNmUyelpGSzJkb2R2cDhFWFdmQQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-22",
+    "date_last_action": "2026-12-22",
+    "last_action_summary": "",
+    "summary": "Government & Regulatory Affairs Semi-Annual Update  JD Supra",
+    "date_first_seen": "2026-12-22",
+    "date_last_updated": "2026-12-22"
+  },
+  {
+    "id": "news-ff890af442e1",
+    "title": "Illinois sets AI safety rules for the largest developers, starting Jan. 1 - Mahomet Daily",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbkFTVHRJTmxUV2lCbDhKUnZFVWhmTVE0NkJKRWxDWDJKMmRfaHNxN0JpcDJCSUg3eG94Y3FEdmhyNzM4emxLSGQzdDhqVlZsYkZXcEdrTjhXRXMwQU1UTG0xOHpNMGk0VmJNQ1ZDWWYySlpwR3V5WUIzeW9sc0xqcGxXcE1kNVQxZ3BnNThsVUFQcU0yTF9aSnNlZ3hMQQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-22",
+    "date_last_action": "2026-12-22",
+    "last_action_summary": "",
+    "summary": "Illinois sets AI safety rules for the largest developers, starting Jan. 1  Mahomet Daily",
+    "date_first_seen": "2026-12-22",
+    "date_last_updated": "2026-12-22"
+  },
+  {
+    "id": "news-f5bd71beebfe",
+    "title": "Anthropic: \"AI Safety Can't Be Left to Corporate Self-Regulation… Government Regulation Needed\" - BigGo Finance",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HaFZjY0gtZTRHV1dDZF9ZM01rSEhqRjJ3eDF2NWZIQkNUd21lTEdROGRzY3ZWSTgxRlJHb3BMTWQ1TUMyVmRRczNmTVg4TThtQ2trbVhfV3RNS1hXVWdoU0ZYdWhESjRhTWhVTVNtTVQ2SHZfb2c?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-22",
+    "date_last_action": "2026-12-22",
+    "last_action_summary": "",
+    "summary": "Anthropic: \"AI Safety Can't Be Left to Corporate Self-Regulation… Government Regulation Needed\"  BigGo Finance",
+    "date_first_seen": "2026-12-22",
+    "date_last_updated": "2026-12-22"
+  },
+  {
+    "id": "news-0994d94bed37",
+    "title": "OpenAI Wedding: Who Is Legally Responsible When AI Agents Go Off Task? - Diplomacy and Law",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xSldIWkdUR05NdVo2UWlGYXMyY2lreE04MVh1Nmtvai1QT3R2Q0tnQ1FmMzhzUEdBeWpNcGdGeTFjNnhRdURHVWhMQlJrUVNabUVyTGZTbTJwNUtHeHc5ag?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-22",
+    "date_last_action": "2026-12-22",
+    "last_action_summary": "",
+    "summary": "OpenAI Wedding: Who Is Legally Responsible When AI Agents Go Off Task?  Diplomacy and Law",
+    "date_first_seen": "2026-12-22",
+    "date_last_updated": "2026-12-22"
+  },
+  {
+    "id": "news-b4303111b0d3",
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal - BBC",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-22",
+    "date_last_action": "2026-12-22",
+    "last_action_summary": "",
+    "summary": "US Congress passes AI chip export restrictions in wake of Nvidia scandal  BBC",
+    "date_first_seen": "2026-12-22",
+    "date_last_updated": "2026-12-22"
+  },
+  {
     "id": "news-fb0001671184",
     "title": "AI regulations, consumer measures among new 2027 laws - Capitol News Illinois",
     "jurisdiction": "International",
@@ -170,6 +284,196 @@
     "summary": "EU Moves to Stop Algorithms From Firing Workers and Give Employees the Right to Disconnect  Fair Play Talks",
     "date_first_seen": "2026-12-21",
     "date_last_updated": "2026-12-21"
+  },
+  {
+    "id": "news-c7f866446b5b",
+    "title": "In 2026, Leaders in AI Started Asking What’s Next - GovTech",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaGc4UTdmZHVhM2pOMGx3RFNzU1ZnNU1aMy1pZGFTakFqMmtSZllVclNsdklXMXJYUE9kRjlvTF9NdzYyODlmRjhLUnhJLXFfOUYxRGRSVlpGVnFIY1RTVEpNNHlkU0gtdjhsX1lKZGJDVTRXUkJxN0ROS0UwbzJyWmQ1aHdUUldmRlBCT3lIZHo5SXJ0d3B1OGE0Yw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-21",
+    "date_last_action": "2026-12-21",
+    "last_action_summary": "",
+    "summary": "In 2026, Leaders in AI Started Asking What’s Next  GovTech",
+    "date_first_seen": "2026-12-22",
+    "date_last_updated": "2026-12-22"
+  },
+  {
+    "id": "news-5d52cf072681",
+    "title": "AI regulations, consumer measures among new 2027 laws in Illinois - KHQA",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUWtORWo5YkgwSUV5SlZ0NzNud0RYbkozMTdZLUZRcDJWVVY2RE5mR0M5T2Fpc0FGbGRyZWpLLWNFS1gwQU5GY2RzV24tTHBDMF93WktEeVpKekk4YnB3VTQ4blY1Y1RvX0lIb21jVTVvVktHaFZLNkQ2UGpwdE5TTWdyYzdjeEQxMm5nSUc4ejd6dHM5UXV0ZzRrZTZ2ZTJjQ2dDcjctXzVlOFpYNzR2U01jNzU4ZVB6c3ZyN29yMjZUMFFiOWJWR2NtbTRiX3VFQmFzancxTl9SX1liMnp3?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-21",
+    "date_last_action": "2026-12-21",
+    "last_action_summary": "",
+    "summary": "AI regulations, consumer measures among new 2027 laws in Illinois  KHQA",
+    "date_first_seen": "2026-12-22",
+    "date_last_updated": "2026-12-22"
+  },
+  {
+    "id": "news-a09615a813b0",
+    "title": "America's AI Deployer Council Hires Avōq to Lobby on Regulation - Legis1",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ySW9Sb0RlMF9CUWVCekwxQ3hldkhXNmRkRk9OZkMxU1BfS3FCVFhKdndqbjdLVV9fUjFqRVlzMl9zYWhzc3BNTWRYNGRtcV9Kc1l1aVpRM2YwLTB5bU1EUXBIQnZaU3FLM2tMTGdSZi16Z2xmTFE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-21",
+    "date_last_action": "2026-12-21",
+    "last_action_summary": "",
+    "summary": "America's AI Deployer Council Hires Avōq to Lobby on Regulation  Legis1",
+    "date_first_seen": "2026-12-22",
+    "date_last_updated": "2026-12-22"
+  },
+  {
+    "id": "news-2c052b5a77be",
+    "title": "China’s top legislature to review a draft AI law at its 28–31 December session - CASRAI",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CZF92VVZQRkRXbXMzLWM5ZzFkVGdQYldDaElxeG9KVjUwcEczWWNMMDF1aDVveUVldWkxVmxxRmFWMDdDRUlIUUxPUDJRejhFVmI2YkNaN2xKekRCZHJFOEJhMXVReV9TUXI0ZUdhdw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-21",
+    "date_last_action": "2026-12-21",
+    "last_action_summary": "",
+    "summary": "China’s top legislature to review a draft AI law at its 28–31 December session  CASRAI",
+    "date_first_seen": "2026-12-22",
+    "date_last_updated": "2026-12-22"
+  },
+  {
+    "id": "news-a5556ff8be20",
+    "title": "AI Auditors Training to Find Governance Proof - Dark Reading",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORV9EVUNRSW9BUm9LbmRPSHVHN21haUJ0N1FvTmN1X2x4ZUZXWW5XN0J2dHhYNDllREMtckpCSDRCa01pX2MwRm1CaFRzZTRsTEt2TURLd0hTaGE4bnlnZ1B1Z3U2cXg5VnpZMHV3ZWV4bjdrRzFicTFWNjRRbEpWRUxBZ2Q2c2xSMFdkS0xKbzVoMWZV?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-21",
+    "date_last_action": "2026-12-21",
+    "last_action_summary": "",
+    "summary": "AI Auditors Training to Find Governance Proof  Dark Reading",
+    "date_first_seen": "2026-12-22",
+    "date_last_updated": "2026-12-22"
+  },
+  {
+    "id": "news-599e8b84e80a",
+    "title": "UN General Assembly adopts resolution on AI governance - Digital Watch Observatory",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43UjJmUWpYUVpOam1iVUVPa2hzb2Z2TXRXN0ZBS0JfZjFLT0o2OFVvZkNMYzhUZkdMWFRyQnppZ1VQSExudC0xaVlMUmFhbjV6ZUdpcVB5TFZOcEtBMmh1UUh3Q2xNSUtBVERwXzdLZEFjQ0tMS3BsRE13?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-21",
+    "date_last_action": "2026-12-21",
+    "last_action_summary": "",
+    "summary": "UN General Assembly adopts resolution on AI governance  Digital Watch Observatory",
+    "date_first_seen": "2026-12-22",
+    "date_last_updated": "2026-12-22"
+  },
+  {
+    "id": "news-aa64b13ed08d",
+    "title": "AI regulations, consumer measures among new 2027 laws - WGEM",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU0NTRFp4REQ1MWltbVV3M3JGVXJMYTRzMEtjcXRsdkhKeGh1X1NmMlBYTklHQS0zSi12NzVhQ3MwOF96WHV4RnRkMmFRMzBEMVlFR3ZLRDlfMndCZURqd3dhU0tqdl9FT0RQN2o3cTRGMzU3ZERUTW9iWFl0Y1N3XzFUa1ByejlXSXJ1Q21n?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-21",
+    "date_last_action": "2026-12-21",
+    "last_action_summary": "",
+    "summary": "AI regulations, consumer measures among new 2027 laws  WGEM",
+    "date_first_seen": "2026-12-22",
+    "date_last_updated": "2026-12-22"
+  },
+  {
+    "id": "news-91e3e4763751",
+    "title": "How Should Congress Regulate AI? - Mother Jones",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd3JjMlJPaXBYMUhvT1ZTd2FhRzd5akFlLXVsR1NKTHotSmhGTzYwMjVRQTl1dy1fNkFHS1pVR2F2VWhNWXdvT2Zlb1dWZFJNU0RpX3ctNGg1M2ZzRmxYWFRUVmJ1aTEwc2wtOUQtZ2x6WE0zbTYtSTZiaDNHY2ZZZ3A3VTJSV3lXNE5WVldzRVdBeEU?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-21",
+    "date_last_action": "2026-12-21",
+    "last_action_summary": "",
+    "summary": "How Should Congress Regulate AI?  Mother Jones",
+    "date_first_seen": "2026-12-22",
+    "date_last_updated": "2026-12-22"
+  },
+  {
+    "id": "news-7e225c2bbe57",
+    "title": "Regulating Artificial Intelligence In Canadian Healthcare: The Case For A Sector-specific Approach - Legal 500",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRFZJeFlJaGxwRmtMWVNiLW5mYkJQMVF4NUVFSGMzTk1VTVJuVFJOWEdTa25idUI3akt6c2MxMHVEVDRhRWFEaktMYVlrYTlaRU1CWEV0cUhlNTFrSjFKU2FMVlVTLWUxVWFGZVpERkhSbmhlOXFzODRUdlRta1h6amdTLXZ5VWpRb05yOE4tVUkxVUNET0s2Ym15eFNndG5DVVBQTlJrNDF1ODJwMm83LUwxMl9iNFlOWVVNenNPUzAtNzRNcTd6ODVXLWF6dFdiTEkyZ2RpWHk1aThCaXYyTG02QzNpVEt2RTNxRUZ0RzhfdDBoYlNkQmNWM2pJb0hwdkJrQ0NrU21VZw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-21",
+    "date_last_action": "2026-12-21",
+    "last_action_summary": "",
+    "summary": "Regulating Artificial Intelligence In Canadian Healthcare: The Case For A Sector-specific Approach  Legal 500",
+    "date_first_seen": "2026-12-22",
+    "date_last_updated": "2026-12-22"
+  },
+  {
+    "id": "news-922dcb6f4067",
+    "title": "The EU AI Act: What it really means for organisations on the ground - hrnews.co.uk",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSl9lSXFhYnlna05VeWNrV3o0TDRiM3BtSWM5T0VkWWVBODZEWTlDMFZJTnBhcWNSZDlzeXh1cjE4V19QQkJxSU1Rd3BOd0lQV0xpNXFiak54Q1pqY0liRE5BRkYxR09NeFJUbU1lMTNvdnd6bUc4RktETkNtQms3Wk1rWlFlZW1SUWVKZzYzWmY1Zw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-21",
+    "date_last_action": "2026-12-21",
+    "last_action_summary": "",
+    "summary": "The EU AI Act: What it really means for organisations on the ground  hrnews.co.uk",
+    "date_first_seen": "2026-12-22",
+    "date_last_updated": "2026-12-22"
   },
   {
     "id": "news-88b86227779b",
@@ -379,6 +683,25 @@
     "summary": "European Commission Published Draft FRIA Template Under The EU AI Act  Legal 500",
     "date_first_seen": "2026-12-20",
     "date_last_updated": "2026-12-20"
+  },
+  {
+    "id": "news-76fe845e71da",
+    "title": "We’re Finally Seeing a Desire for National AI Regulation - WSJ",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TdGVFY2l3Yml4MHU1d1VmMlN0UXZKX0Y1R2xxQWZuMXpCaDBiUTB4SzdHWmRyWU5LdEJOU3hoRlp3WjNSQWRsLVlhUEFXckhPblRRNWVqY1NkQXA3YlpDTUFjY21qaXlVdzVrYUhHUmJGRTNBa2Nz?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-19",
+    "date_last_action": "2026-12-19",
+    "last_action_summary": "",
+    "summary": "We’re Finally Seeing a Desire for National AI Regulation  WSJ",
+    "date_first_seen": "2026-12-22",
+    "date_last_updated": "2026-12-22"
   },
   {
     "id": "news-af90ea116364",
@@ -8780,6 +9103,25 @@
     "summary": "The Algorithmic Accountability Act: What the Federal Bill Would Require  CASRAI",
     "date_first_seen": "2026-12-04",
     "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-793569787635",
+    "title": "Why AI safety requires more than industry self-regulation - Brookings",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUWVfTkFVanFSdW93b1RGZnJPTVZYbkIzcHc3RE1xUzBtR3hIcGhPS1ZCTVJQYnpYTDh6RzQ5QXkwb2hhbGRtVTEyT0d2NnhTakFsUnJBTllacmZfQ2Z2WTRNWnB1SDYycWFVb0ZBZDFjSmZfa3lON3VlOU9Ib2l6REhUdDJkcWtFeHF3NkhNeG1naUpRM0hZQg?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-09-16",
+    "date_last_action": "2026-09-16",
+    "last_action_summary": "",
+    "summary": "Why AI safety requires more than industry self-regulation  Brookings",
+    "date_first_seen": "2026-12-22",
+    "date_last_updated": "2026-12-22"
   },
   {
     "id": "news-035cc6086f2d",
