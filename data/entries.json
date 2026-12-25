@@ -1,5 +1,43 @@
 [
   {
+    "id": "news-3d5d1c4b0d64",
+    "title": "China AI Law Heads to Lawmakers: Generative AI Penalties Still Lean on Other Statutes - Tech Times",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc3p3c2hIRVAtSkZCbG1UQTNRR3JxMTJXemQ3SmJtRnR6M0UyaTd1SzdjOFhyWU80V29ELXZsUkdDM19USURMT292SXFNQWU5WUl3NlNMLXpoaUpOOGJMTXhNRVl4QnRCQmV6Q1JZdTRJNGJENHotUjdiTng4a0hqRmZiWFNRZUFZRDQ1Uk05MlE2SU1yU0NVZWxCZ1BkZ0F6dEc4bUdOU2NHS21MUl9zZVk2cUFDRFZkRHpXM3ZpNUpfdDBvZXk0azhLeWFvQQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-25",
+    "date_last_action": "2026-12-25",
+    "last_action_summary": "",
+    "summary": "China AI Law Heads to Lawmakers: Generative AI Penalties Still Lean on Other Statutes  Tech Times",
+    "date_first_seen": "2026-12-25",
+    "date_last_updated": "2026-12-25"
+  },
+  {
+    "id": "news-7d60c4fe12a5",
+    "title": "AI Governance Taskforce Spring 2027 Fellowship: Applications Open for Global Professionals - Global South Opportunities",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15bDBYQ1kyODYtcVdjeVNGYXctb09yS0MxbFh4emNicFBZS3JBN1ljV0hrVVpvYjdoNjJ6dkNOLUk1SXNzSzJRYWNHR1hsU3dfMzMtbTBIdnJIRUFRTjgzdGZIMmYwQUFWRVN6RGEycEkyZVRL?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-25",
+    "date_last_action": "2026-12-25",
+    "last_action_summary": "",
+    "summary": "AI Governance Taskforce Spring 2027 Fellowship: Applications Open for Global Professionals  Global South Opportunities",
+    "date_first_seen": "2026-12-25",
+    "date_last_updated": "2026-12-25"
+  },
+  {
     "id": "news-ec545f197466",
     "title": "India’s reply to parliament on an AI law leaves out the regulation paper its IT ministry is drafting - CASRAI",
     "jurisdiction": "International",
@@ -93,6 +131,25 @@
     "summary": "Open AI boss Altman asks Washington for a regulator - Europe already has one  Newswav",
     "date_first_seen": "2026-12-24",
     "date_last_updated": "2026-12-24"
+  },
+  {
+    "id": "news-95c5df5826fc",
+    "title": "EU Presence Launches Version 2.0, Bringing European Compliance and Business Operations Into One Platform - IndyStar",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONUprZkhSREtxT0pvaFNrNVZkZHBOVzRUWjloeVQ5b0dzVTNrT3lUdkh6S0VGVGp1Rk5QT2FPWFdYanVVM1g5SHN0Y3MzQ1ZDb1BUcFhaX1NIZWlBVkZtQ2prTi0xMDM4NVFHZG1rUGtSWWZrZkQzVVctWmdFS0U2OGNwSF9RTnphS2xQbFp2VVV4UjdmVHRJOXVqTmhNR0p3eTcwLXR0bWR6aDNLYzJRM2Nmbkh6eHMzbmZHcGtYU1RCYXNjMmdUZTZjWU1YNkRuWF9zZHdlU0JyVkplREpIT3k0R3J6bV9DRFZsTg?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-24",
+    "date_last_action": "2026-12-24",
+    "last_action_summary": "",
+    "summary": "EU Presence Launches Version 2.0, Bringing European Compliance and Business Operations Into One Platform  IndyStar",
+    "date_first_seen": "2026-12-25",
+    "date_last_updated": "2026-12-25"
   },
   {
     "id": "news-69c1b61c2956",
@@ -378,6 +435,25 @@
     "summary": "EU pushes back against new US export controls on AI chips  DW.com",
     "date_first_seen": "2026-12-24",
     "date_last_updated": "2026-12-24"
+  },
+  {
+    "id": "news-c52948e08e05",
+    "title": "Pennsylvania’s AI ad disclosure law is here. Here’s what businesses and marketing agencies need to know. - Pittsburgh's Public Source",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OY3BhMEoxemRMdUZMYUNxS24tLWxkTlNkbDNEUFJveVZuQmExRlpqMUFnY0JmTnFGX0tfWk1HNnM5NVctTTdENThySzF1eExSd1pTLUVFV2t5YnJGOWZFY2lpWjFGVlBpS3FvMDdYaVRjUFRPSVllcU13?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-23",
+    "date_last_action": "2026-12-23",
+    "last_action_summary": "",
+    "summary": "Pennsylvania’s AI ad disclosure law is here. Here’s what businesses and marketing agencies need to know.  Pittsburgh's Public Source",
+    "date_first_seen": "2026-12-25",
+    "date_last_updated": "2026-12-25"
   },
   {
     "id": "news-eb0e32506a23",
@@ -9179,6 +9255,25 @@
     "summary": "The EU AI Act and UK AI regulation: A product law perspective  Hogan Lovells Cadwalader",
     "date_first_seen": "2026-12-17",
     "date_last_updated": "2026-12-17"
+  },
+  {
+    "id": "news-c9d952c23bac",
+    "title": "The EU AI Act Mandates AI Incident Reporting—If We’re Lucky - Lawfare",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQenVtclc0YUNuT3pwOGdEVjhrc1c2VFFoS1pyV0Nob2VVMmZtSEMtVTFmZU5veEtVWWg4bkwzVDdpNEhlekVVTWFKXzFSSmtkVUU4enE0elBacXRXWTFQdy0xWTc2V3NYUVkwQzktYno1WjFrajlicUdYN0ZJSlZldUZFOHNfbmRYdnA5SnZkdzJsc1NndXVEQTU2Qm8?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-10-19",
+    "date_last_action": "2026-10-19",
+    "last_action_summary": "",
+    "summary": "The EU AI Act Mandates AI Incident Reporting—If We’re Lucky  Lawfare",
+    "date_first_seen": "2026-12-25",
+    "date_last_updated": "2026-12-25"
   },
   {
     "id": "news-ca39270e6a77",
