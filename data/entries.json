@@ -1,5 +1,62 @@
 [
   {
+    "id": "news-f8129223f14c",
+    "title": "New Illinois laws 2027: AI accountability, junk fee bans, price-gouging protection and more laws starting Jan. 1 - CBS News",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbU1VcjMyRnAxcGxKejBranl4RjRFdWdMOS1DZ01zMjVDOUFjQjA2bG80RzhPb2F5Y3FzLURMdW1DeDdCN0JtTGVkamJKZ1FnRzllWFgtSGlpZm5CcENENEwxUHAyRFlOQkxuMTF5MnZjTFZuMk85bS1iZFZPMmp4ZjZkd3Y3X1Q1emtLX0pCYmMza1RS?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-26",
+    "date_last_action": "2026-12-26",
+    "last_action_summary": "",
+    "summary": "New Illinois laws 2027: AI accountability, junk fee bans, price-gouging protection and more laws starting Jan. 1  CBS News",
+    "date_first_seen": "2026-12-26",
+    "date_last_updated": "2026-12-26"
+  },
+  {
+    "id": "news-59042469acd3",
+    "title": "EU AI Act high-risk deadline 2027 - Startup Fortune",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zcFF4Skxfb0J2TWpQQUR3QURLdkY4Y0ZKQ3RRcUJHTzdJdGdBUVJDY1JveFF4cnM5VGwyaGtRdmhCdG0zU3NuZDFaRm9Ua2RCd2JFOTZfSDdOSnFVNnpjaWtuMnNfYTI3elBLc0YyZ2d1NW8?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-26",
+    "date_last_action": "2026-12-26",
+    "last_action_summary": "",
+    "summary": "EU AI Act high-risk deadline 2027  Startup Fortune",
+    "date_first_seen": "2026-12-26",
+    "date_last_updated": "2026-12-26"
+  },
+  {
+    "id": "news-45ef642ab231",
+    "title": "EU AI Act after the Digital Omnibus, the 2026 to 2028 dates for businesses - Pasquale Pillitteri",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUzlxRkkyVy03ZkNncnViT09pVGY3b1RaT0w4ekhhaG1OUm5KajdzRk1Hck94MDliUXNZakJxNkFqU19iUkZHVjVXMndESURCUmVCd2V4U1IyYjN2Y21hMjd1ZW5jNXJVLXVJTXBidWxGNjU0UFFEZ0Y2LVJTVXRKX1VNUVVnWXRqRmFVZVZ6U2tDMUd4Z2c?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-26",
+    "date_last_action": "2026-12-26",
+    "last_action_summary": "",
+    "summary": "EU AI Act after the Digital Omnibus, the 2026 to 2028 dates for businesses  Pasquale Pillitteri",
+    "date_first_seen": "2026-12-26",
+    "date_last_updated": "2026-12-26"
+  },
+  {
     "id": "news-3d5d1c4b0d64",
     "title": "China AI Law Heads to Lawmakers: Generative AI Penalties Still Lean on Other Statutes - Tech Times",
     "jurisdiction": "International",
@@ -36,6 +93,44 @@
     "summary": "AI Governance Taskforce Spring 2027 Fellowship: Applications Open for Global Professionals  Global South Opportunities",
     "date_first_seen": "2026-12-25",
     "date_last_updated": "2026-12-25"
+  },
+  {
+    "id": "news-1e172a679040",
+    "title": "MeitY proposes AI safety institute, seeks feedback on regulation - Free Press Kashmir",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWnZBSVJVYlZweTRBbGl0OWZlbE1GSXp2QkZkVmphSmswd2FRSmdiN0xYN09JNXl1WDRneURyVkdMa2NyaEtsMzh2aGNraENub3FQTFg0Z0FaR2luZE1xVGliWDJ4ZFhGa3RfYzQyTThaUldwY3RHWEtwdDRrcjFGbVFjc1gydjdQclZ5S3FtSXNNdmltdWg4UWF6aVBUdTVkNUZOc2pyQWzSAa4BQVVfeXFMTkc2ajM3TFI4OElkR3FsbHk4X2t3WTlIaWI4RElON1doaldIbi1zdkhZSHBHa21WUnd0NmJCaTJ3ay1Pc19TVXRMTTdyOFdiR0Q2aERRWE9EdVdrdVNZakc2Y3VkR0N4WENGcHZPaXdsTU1WelJZV0VhNUJwTkFoMzVfaTRyN1lfTy1uSGtialFtSTdDUWVWS3Nwb2Y4TVdVcjBZbml6cVZPaTRmd05B?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-25",
+    "date_last_action": "2026-12-25",
+    "last_action_summary": "",
+    "summary": "MeitY proposes AI safety institute, seeks feedback on regulation  Free Press Kashmir",
+    "date_first_seen": "2026-12-26",
+    "date_last_updated": "2026-12-26"
+  },
+  {
+    "id": "news-0a617a04a466",
+    "title": "Economic Survey 2026-27 to have dedicated chapter on AI safety and regulation - Magzter",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObUotWFF4NWNjV0lJdGo4NXRfbUNVSkZkZk1LQ0tVQmpaN0pVZG95bFBhZ1ZyNmg5UnRPenp5MVN3TUowTV91dnJ3Vmx4MHZTOThaQnlXNV94Z3Z6X0swdUJtUE1rbl81X25CMTlrdk1YUXpadWx3ZUswWnVYUXNoQzVWMHV1RHAxYTVrYnZySVNqRjRvVHhBQk9tYS0ydUFtWE54YVJpQWNDVEs3UDJmVUR4NG5pT2dVLTE2WjUyNV94RTQxT2pnSEd6MmZaZjFjTGNXTkxqSQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-25",
+    "date_last_action": "2026-12-25",
+    "last_action_summary": "",
+    "summary": "Economic Survey 2026-27 to have dedicated chapter on AI safety and regulation  Magzter",
+    "date_first_seen": "2026-12-26",
+    "date_last_updated": "2026-12-26"
   },
   {
     "id": "news-ec545f197466",
@@ -150,6 +245,63 @@
     "summary": "EU Presence Launches Version 2.0, Bringing European Compliance and Business Operations Into One Platform  IndyStar",
     "date_first_seen": "2026-12-25",
     "date_last_updated": "2026-12-25"
+  },
+  {
+    "id": "news-e5e780db3468",
+    "title": "The Narrow Path to an AI Safety Deal - Hudson Institute",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95NFpuZERUSG9mZ2k2ZGpIUkcwZFB3b19lZTNtV0Z3bWZsOFRpMXJpdGlCdnctUzF5VXZfZ3hvUFppcUF6VWQyUm5uMVdPU2pYY052UUdiUlpJWU9UczdVOU9wZnR5Q3hxT3lsZQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-24",
+    "date_last_action": "2026-12-24",
+    "last_action_summary": "",
+    "summary": "The Narrow Path to an AI Safety Deal  Hudson Institute",
+    "date_first_seen": "2026-12-26",
+    "date_last_updated": "2026-12-26"
+  },
+  {
+    "id": "news-7e3e86b9952b",
+    "title": "New York Enacts Responsible AI Safety And Education Act: New Transparency, Safety, And Oversight Requirements For Frontier Model Developers - Legal 500",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQb0dBanhmeVF3X0xZSG5CYU1tcjJicVdpTEl5cG9UMXNicVloLWVUQ1RlcUFSUzFzemxnelA3RU56SDlJOTJxTmhKZ2hmeEk0QnRfTnRuS3VoRXBZMzNMNVlCLUdrdzVPYy1nQ21NQlprX1BWNjdOZE5Kc29jeHlOWUhCYV9XeW4zNU14c1dLUnI5aWJIWHlLSmNDbXRDN3hzMTlDMTNSUmEtVnVrN3FKUWFvZW5VZmVfZEZYRnR6OG1EOFVLLVFrZkNoaWF1aW13SWVUSTdhdGxTZTdTTjd4VUdHbmx4V3BjM25Ha0Rybnk2OEw4Rl9QamRMbEloX0dlaTNtd2tNQ0UwVEpjc1FzQjhpUkR4S3MzUXFhREFfZUNneEdyVWc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Education"
+    ],
+    "date_introduced": "2026-12-24",
+    "date_last_action": "2026-12-24",
+    "last_action_summary": "",
+    "summary": "New York Enacts Responsible AI Safety And Education Act: New Transparency, Safety, And Oversight Requirements For Frontier Model Developers  Legal 500",
+    "date_first_seen": "2026-12-26",
+    "date_last_updated": "2026-12-26"
+  },
+  {
+    "id": "news-6b45fa53ed17",
+    "title": "Open AI boss Altman asks Washington for a regulator - Europe already has one - Yahoo! Finance Canada",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PTFp4bWdiMUdSZFFQdjRHbWlyejhlRVZVTk4xaW1UTE1EZk1TZTNueEFkaWoyQkp5bVdSVHNZWDgtZVlrMXZmRE5xWDVQb2N4VG1rUURJWEQyYzNCMTdIZmxEcHNhdU9RcE01RzFod3NWaTJpeERIS3VTbGo3UQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-24",
+    "date_last_action": "2026-12-24",
+    "last_action_summary": "",
+    "summary": "Open AI boss Altman asks Washington for a regulator - Europe already has one  Yahoo! Finance Canada",
+    "date_first_seen": "2026-12-26",
+    "date_last_updated": "2026-12-26"
   },
   {
     "id": "news-69c1b61c2956",
@@ -454,6 +606,44 @@
     "summary": "Pennsylvania’s AI ad disclosure law is here. Here’s what businesses and marketing agencies need to know.  Pittsburgh's Public Source",
     "date_first_seen": "2026-12-25",
     "date_last_updated": "2026-12-25"
+  },
+  {
+    "id": "news-045a63d2d6fc",
+    "title": "Brazil: Major legislative advances towards rebalancing power between digital platforms and the media - RSF",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWlVLNnd2SldFU0VpM1RXcVlLTExwaUIxZ0lDXy1iZEM2WTNtcVN5UkZPemxIa3FFRmF6akNRS2lTU0dxTll6TF85UERyVUtuSVNQNzhwbDMxaVlmVUVZU3lST3c4N3hnSzFUaHFxMkRnU1VobzhsNE01ZFZYS0FZOGhIN1B2dmJhY0llRGlnSHdsWjM0Z240TUx4MkdpR21ad0U1a05DRldLVEM3cDBjd3NMWlY?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-23",
+    "date_last_action": "2026-12-23",
+    "last_action_summary": "",
+    "summary": "Brazil: Major legislative advances towards rebalancing power between digital platforms and the media  RSF",
+    "date_first_seen": "2026-12-26",
+    "date_last_updated": "2026-12-26"
+  },
+  {
+    "id": "news-1b3a741faebd",
+    "title": "SJ convenes interdepartmental meeting to take forward work on AI governance and protection of minors using social media (with photos) - www.info.gov.hk",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aVGY1U1B0TGRoa3ZSdi1TTkxsQXdRNm1ZbnBUQ2RHZ0U2SWNNczZaTmJacXB2d0xKWUtaRTdYNVdJc0pBT250ZXdhYVBMMncxMkZDZ0xXS0VXVGhaVm56X0haby1adkRQSDZwVWItVFJzZw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-23",
+    "date_last_action": "2026-12-23",
+    "last_action_summary": "",
+    "summary": "SJ convenes interdepartmental meeting to take forward work on AI governance and protection of minors using social media (with photos)  www.info.gov.hk",
+    "date_first_seen": "2026-12-26",
+    "date_last_updated": "2026-12-26"
   },
   {
     "id": "news-eb0e32506a23",
@@ -5814,6 +6004,25 @@
     "summary": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation  CNBC",
     "date_first_seen": "2026-12-17",
     "date_last_updated": "2026-12-17"
+  },
+  {
+    "id": "news-10d2f552b187",
+    "title": "What is the EU AI Act ? - EQS Group",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiTk9seHlxSmF5WTJ3NmNRS0N2ZmNhZXB6QVNodkpZM2R1YzlHdElWTEFnWGdPZVNwTzR5bTFLSTRpbVBzQjZ0eHBKZGN6VTJ1Yld3RzAtYjNTQTZWZG5XM2xSUTg5dU1zTmc5bFdoTVlQdzQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-08",
+    "date_last_action": "2026-12-08",
+    "last_action_summary": "",
+    "summary": "What is the EU AI Act ?  EQS Group",
+    "date_first_seen": "2026-12-26",
+    "date_last_updated": "2026-12-26"
   },
   {
     "id": "fed-register-2026-24702",
@@ -22750,6 +22959,25 @@
     "summary": "Algorithmic Accountability White Paper  Yale Law School",
     "date_first_seen": "2026-12-04",
     "date_last_updated": "2026-12-04"
+  },
+  {
+    "id": "news-abebf8650711",
+    "title": "Algorithmic accountability: AI-X team at Faegre Drinker providing legal guidance in new area of law - The Indiana Lawyer",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZjhzRlFKSVZjazh5S0dnOVpYOEZlc1pCQUl1RXoyQVVqMjBXWFJrRWI1cnA0eWJsNzJkWlNKVmVYbDZOeFlRWVlnQVhMMXhpWVU5LVNSRlprLXk4RzMyNVN1YlpqdVlVQ2c5alpaalJoRldUcTFpa0dQdzV6UUJsQ2NzZFRNLXpNX2hnSEhVcXNjaWh5M0U5TWdsN0hpWlhtXzZ3Tnl3dHREVEdCUTFPVWZXdkpDdnVXY3VvZGtPQ01jNVhsb0VFVjZmV1hSbmtneVcxUHhPOA?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2022-05-25",
+    "date_last_action": "2022-05-25",
+    "last_action_summary": "",
+    "summary": "Algorithmic accountability: AI-X team at Faegre Drinker providing legal guidance in new area of law  The Indiana Lawyer",
+    "date_first_seen": "2026-12-26",
+    "date_last_updated": "2026-12-26"
   },
   {
     "id": "news-e99ac53c267b",
