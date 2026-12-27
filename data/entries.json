@@ -1,5 +1,81 @@
 [
   {
+    "id": "news-ef45aee6778b",
+    "title": "IIAS AI Governance and Risk Management Training 2027: Enrol in a Self-Paced Professional Certification Programme - Global South Opportunities",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EdDFkYjVGQVRWMk9TUE5xVFFzQ0FDNnQwU2NveXVRRTVSWHhYMlkzbEcyMVREVkgxdElya2hveks0cUlreXJHT3dybmRlc3ZKVndWZjdqYjNCRTY5aGJBZ05EVHFaOTljb0UySUNCNHlUelJz?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-27",
+    "date_last_action": "2026-12-27",
+    "last_action_summary": "",
+    "summary": "IIAS AI Governance and Risk Management Training 2027: Enrol in a Self-Paced Professional Certification Programme  Global South Opportunities",
+    "date_first_seen": "2026-12-27",
+    "date_last_updated": "2026-12-27"
+  },
+  {
+    "id": "news-84b35e06b790",
+    "title": "Washington failed on AI safety all year. How Californians in Congress want to change that - Los Angeles Times",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU2ZkYnAzT0RaTGh0VXFWMlNoMXh3RG9PZ2JYbXFCRGU4T1Z2NWZxNkYwSTRmcnR1MHNrS0h1ZEY2aGdzdXpkREZmMC1aZHF3Q1QycU55eUtvR1RpUkhCZFBQaGVocmgyUWc4X2ZhbTh3Yng5M1hzcGRhU0JGcXZ6MWtNZFRNaXhPTVhJcnVqU1RuV0psTm80dm9xOU83N092aENXSGV3S0NjVjlfUkxKY0tn?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-27",
+    "date_last_action": "2026-12-27",
+    "last_action_summary": "",
+    "summary": "Washington failed on AI safety all year. How Californians in Congress want to change that  Los Angeles Times",
+    "date_first_seen": "2026-12-27",
+    "date_last_updated": "2026-12-27"
+  },
+  {
+    "id": "news-947a80a568b3",
+    "title": "AI Over-Compliance Ignores Human Commands - 조선일보",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb2hQMmtkVHYwQkd5UlRWV2dkeHpPaGQ4RDJWLTVRUFBER2Jyd2J2OHJ5VEdHNmJzWDAwVEE0OGRUbW5jVGVEZ2wtMklhemV2MXpreVhJZnJkUzJoRlBiX1pCOU1xRHRyelNhYWhIMUVBcVRZNmlwXzViZ21xc2ZrOUpHaXRuaXBV?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-27",
+    "date_last_action": "2026-12-27",
+    "last_action_summary": "",
+    "summary": "AI Over-Compliance Ignores Human Commands  조선일보",
+    "date_first_seen": "2026-12-27",
+    "date_last_updated": "2026-12-27"
+  },
+  {
+    "id": "news-9516acfda0cd",
+    "title": "EU AI Act 2027 Deadlines: 2 Dec 2027 and 2 Aug 2028 - explainx.ai",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaFd0bnEyQ2xqTUotX3B2R1JCLXN4M0xMc2FjLWJxaHJqVFNZWXNXRWpXcW1uaFJBYTBvZTFEbkNyYkJaeGJweWVINnB6VUhoZDRxUUplSVZxUDhLb3FmRmJSZ1A5aWR2MXd0MFJDQW1LOWNadDN2Y0d6NmlIdUFwWkJJQnYxZzdwaWpYYV9RRFMtUQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-27",
+    "date_last_action": "2026-12-27",
+    "last_action_summary": "",
+    "summary": "EU AI Act 2027 Deadlines: 2 Dec 2027 and 2 Aug 2028  explainx.ai",
+    "date_first_seen": "2026-12-27",
+    "date_last_updated": "2026-12-27"
+  },
+  {
     "id": "news-f8129223f14c",
     "title": "New Illinois laws 2027: AI accountability, junk fee bans, price-gouging protection and more laws starting Jan. 1 - CBS News",
     "jurisdiction": "International",
@@ -55,6 +131,63 @@
     "summary": "EU AI Act after the Digital Omnibus, the 2026 to 2028 dates for businesses  Pasquale Pillitteri",
     "date_first_seen": "2026-12-26",
     "date_last_updated": "2026-12-26"
+  },
+  {
+    "id": "news-3992453f67d6",
+    "title": "NY law aimed at closing 'regulatory void' in AI takes effect Jan. 1 - Gothamist",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ2Jwdk5lLTEtRnNxSlZLUzZVVy00Z2M2dGZxQk9sdDlKTTFlNlRzUjZpQTYzc25MTVFrT29LYjZrTXZodUUxcU1FSHFMcXVNa3h3eGs4TlQtM1dMWXJHVkU1N1NkY0tVdXFBYnphNEdpTHVtOEljRmczMmp1RmZlT05xeEdjeFpsVnFILUdkU2YyYXlwaUE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-26",
+    "date_last_action": "2026-12-26",
+    "last_action_summary": "",
+    "summary": "NY law aimed at closing 'regulatory void' in AI takes effect Jan. 1  Gothamist",
+    "date_first_seen": "2026-12-27",
+    "date_last_updated": "2026-12-27"
+  },
+  {
+    "id": "news-79fd435bc47f",
+    "title": "New York Enacts Laws Applicable To Developers Of Artificial Intelligence - Legal 500",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOEEtejlUbHJIYnVhbDZ3dm82dFBYSmlwWTdYbFRINjlTa2IxdFRvaHBnVFVjS0ZiT0ZMeFpZNWYyV0tnM0t5ZU5RaGNyRWVWZUxpV3dDc2E0eGFrNHUzWUNTb2M4RW9NMlFfVUk5N1NnR2lucUZZTldNYjVHWFUza2lPWmpLU18wdTRVM0JWSXFjWjJHd1JRcEZzQkJyZzBhcmRHYjdQT2tQOWUwRkpwcERLblVTNnNVT2UxRkIwYXBRcjhsZ0xmTi1ueGJ4QXFK?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-26",
+    "date_last_action": "2026-12-26",
+    "last_action_summary": "",
+    "summary": "New York Enacts Laws Applicable To Developers Of Artificial Intelligence  Legal 500",
+    "date_first_seen": "2026-12-27",
+    "date_last_updated": "2026-12-27"
+  },
+  {
+    "id": "news-68507fc58153",
+    "title": "A Realistic Path To AI Safety - Legal 500",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaW5Ic0hQTkx1dlM0X0RKVUktQUhpeS1Janh4Qjg3Qm1lakJmLWs1R0dUM1hlaE1xRGJOcHFuUENiVkwtUXlLTU9vSEROVllORDRfZ2EyYXJ6YktSb3VremJhcTB0bmVGaFctNmdta1JVbk9QeUVJNU40WE96Y1loQkFkNlhxZnpzdXZmLVFkaXJXTXNHWWZZ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-26",
+    "date_last_action": "2026-12-26",
+    "last_action_summary": "",
+    "summary": "A Realistic Path To AI Safety  Legal 500",
+    "date_first_seen": "2026-12-27",
+    "date_last_updated": "2026-12-27"
   },
   {
     "id": "news-3d5d1c4b0d64",
@@ -302,6 +435,25 @@
     "summary": "Open AI boss Altman asks Washington for a regulator - Europe already has one  Yahoo! Finance Canada",
     "date_first_seen": "2026-12-26",
     "date_last_updated": "2026-12-26"
+  },
+  {
+    "id": "news-0e98532557bd",
+    "title": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals. - Politico",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbk5qMGo3aTFSY2NscTFKS3NtVEROWWlsWTZYdFNuTlZsSTJsLXBlR3FTZ0JRaDBnRmczVjVXblloSmNOOGZpaGlBQmV6NldLc2laM1lOM2FUZmp5N2pSYWtYSHowT2ZPaFpPNm5zTDYtd2FjZ1B1UGFhenBIeUxmZWtSRnB2M1lOQWVzRDRkaE4?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-24",
+    "date_last_action": "2026-12-24",
+    "last_action_summary": "",
+    "summary": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals.  Politico",
+    "date_first_seen": "2026-12-27",
+    "date_last_updated": "2026-12-27"
   },
   {
     "id": "news-69c1b61c2956",
@@ -9770,6 +9922,26 @@
     "date_last_updated": "2026-12-04"
   },
   {
+    "id": "news-25b53a7d1aa7",
+    "title": "Deployment of AI Recruitment Tools in the EU: Employer Obligations Under GDPR and EU AI Act - Ogletree",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZXpEZm90b2lNM3B6ZDNJYTFydTRnTG5IQ0lHXy1mYVRiUHRhcndYWE9QSDJFYjIybjF1eTYwOUV6WTdMazAxa21WdjVfUEVlcVdqcVE1SGhuV2hBWWN2QTVwZDk4eDVhb3NxeUIwNGdGaThQNUFZTzJ3M2V5VzRUa0tsRG1qQzJjRkhDTHJ0VG10MXNBQV9NU0JsSElzUVFaT3ZRU0NrNTk4YkI4YVZUTERNWmtFMXlwYkNHdkxWeDU4QVVZNDg2OUdJcjg0TU5KdHM4QmxZdGlVZw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Employment",
+      "Privacy"
+    ],
+    "date_introduced": "2026-09-25",
+    "date_last_action": "2026-09-25",
+    "last_action_summary": "",
+    "summary": "Deployment of AI Recruitment Tools in the EU: Employer Obligations Under GDPR and EU AI Act  Ogletree",
+    "date_first_seen": "2026-12-27",
+    "date_last_updated": "2026-12-27"
+  },
+  {
     "id": "news-b04385b35123",
     "title": "Artificial Intelligence Policy: Navigating the Future of AI Governance - Coursera",
     "jurisdiction": "International",
@@ -10587,6 +10759,25 @@
     "date_last_updated": "2026-12-16"
   },
   {
+    "id": "news-6df2b40d5830",
+    "title": "U.S. State AI laws v. EU AI Act: key differences and implications for AI agreements - Hogan Lovells Cadwalader",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQelRNcldvc1JxX3U2dHBnaUJPbGVUNmtmWjlvNHN2UDhVemt2cFVCeUZHUFVRVTA0OVFQeV9FRGlFNUhsMkR5SmNhbTZ3V0VyR0lNRjdfbnZvOVlpSWtuclFtTWJHMV90dXd2a2NjTWhQYmk4SGxLNWh5WUtLVlNuSENXT0VIZFZfNnd2b0V4YjlaZ3VXZVN3RUl5ZGxsS1h4M05SU0xoVldJUURMbGt6WXFvaGFpUQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-08-03",
+    "date_last_action": "2026-08-03",
+    "last_action_summary": "",
+    "summary": "U.S. State AI laws v. EU AI Act: key differences and implications for AI agreements  Hogan Lovells Cadwalader",
+    "date_first_seen": "2026-12-27",
+    "date_last_updated": "2026-12-27"
+  },
+  {
     "id": "news-1b7c1d883638",
     "title": "Safer and more transparent AI - European Commission",
     "jurisdiction": "European Union",
@@ -11332,6 +11523,25 @@
     "summary": "4 steps for businesses to establish an AI governance policy  Financial Management magazine",
     "date_first_seen": "2026-12-07",
     "date_last_updated": "2026-12-07"
+  },
+  {
+    "id": "news-23d8e978551c",
+    "title": "The EU Artificial Intelligence Act: A tl;dr - wiz.io",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MTGhjel81eUNqb2k0RlN2TUo3c2ZoLVhTVnZ2Zkl1Y0Q2dnJnMF83SnlQakNpa0dqWDZ2ODluazBLMGJuY1UzS1JhbkM2Wkt1ZlNjampXVjB5WXpRWHVnVnlNaUtZdkRIem5aWk93a1NLWG9JSExkVg?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-06-05",
+    "date_last_action": "2026-06-05",
+    "last_action_summary": "",
+    "summary": "The EU Artificial Intelligence Act: A tl;dr  wiz.io",
+    "date_first_seen": "2026-03-29",
+    "date_last_updated": "2026-12-27"
   },
   {
     "id": "news-9917486738eb",
@@ -19449,25 +19659,6 @@
     "date_last_action": "2026-02-27",
     "last_action_summary": "",
     "summary": "Who really sets AI guardrails? How CIOs can shape AI governance policy&nbsp;&nbsp;InformationWeek",
-    "date_first_seen": "2026-03-29",
-    "date_last_updated": "2026-03-29"
-  },
-  {
-    "id": "news-23d8e978551c",
-    "title": "The EU Artificial Intelligence Act: A tl;dr - wiz.io",
-    "jurisdiction": "European Union",
-    "jurisdiction_code": "EU",
-    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MTGhjel81eUNqb2k0RlN2TUo3c2ZoLVhTVnZ2Zkl1Y0Q2dnJnMF83SnlQakNpa0dqWDZ2ODluazBLMGJuY1UzS1JhbkM2Wkt1ZlNjampXVjB5WXpRWHVnVnlNaUtZdkRIem5aWk93a1NLWG9JSExkVg?oc=5",
-    "source_name": "Google News",
-    "type": "news",
-    "status": "Proposed",
-    "domains": [
-      "General"
-    ],
-    "date_introduced": "2026-02-27",
-    "date_last_action": "2026-02-27",
-    "last_action_summary": "",
-    "summary": "The EU Artificial Intelligence Act: A tl;dr&nbsp;&nbsp;wiz.io",
     "date_first_seen": "2026-03-29",
     "date_last_updated": "2026-03-29"
   },
