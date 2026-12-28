@@ -1,5 +1,195 @@
 [
   {
+    "id": "news-ec66c4d5eeaf",
+    "title": "Trump Refuses to Sign AI Chip Bill, Warns of War Over Taiwan - Law Commentary",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMGF5S0NJNm5BSUdaazNRV3lQSUdueFR6dlRlS2pTQ2psR1RxVG9jaWluVXRkdUFlX2FuM2tyNEg2UVVUbEdtTEJyNk5Ob0pLbEdydms4QUg3TF9TTE9zeTg0OVdsR2lvNzhGdVlyR19ySjRPR2doMDV5dnh0UG9ubjdXM3FvWnZyWXc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-28",
+    "date_last_action": "2026-12-28",
+    "last_action_summary": "",
+    "summary": "Trump Refuses to Sign AI Chip Bill, Warns of War Over Taiwan  Law Commentary",
+    "date_first_seen": "2026-12-28",
+    "date_last_updated": "2026-12-28"
+  },
+  {
+    "id": "news-0e0fbddaad82",
+    "title": "China’s Draft AI Law Gets First Reading - CASRAI",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fc3hCQzl0OE1RMnZxVGctQnR6WEdiRkFxLW12ejhmb2pUaXd5Wk1fZXNQd1VvLUdpemxTRDByYUZpZ0w2aUVydW1tZ01yekxmWXdHYVRFQWN5RHdpWXMtcXd4RWtwQzI5SWJFMl9KcTZNQy1NUDQ0dGlaN0hwUQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-28",
+    "date_last_action": "2026-12-28",
+    "last_action_summary": "",
+    "summary": "China’s Draft AI Law Gets First Reading  CASRAI",
+    "date_first_seen": "2026-12-28",
+    "date_last_updated": "2026-12-28"
+  },
+  {
+    "id": "news-067b0b3739c6",
+    "title": "State Sen. Josh Becker’s priorities: Wildfire liability reform, AI and VLF - San Mateo Daily Journal",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNc2t4SVlOUFduV1lLOFc5ZFkyUi1sdjZ1Q2d2b2lTR2ppTTZLMEtmX0Z5LXlHSjJjcW5fM1dnTEJiSlZTOUZMNUtxR1ZQZDhvUzlWcEF2eERTSHc3TnFlMld0VUViNm5vWUE4TEZvaDdnZk9UYjdUVlFsaEpHMnFYQkRfdFpKY09wa0lWQ0UtbWRYNmJPMzE4TllGdk9CUzlGd19xT056anZSWF9Bczc4RDBSdmlRMFAtMlZZNkhJdWZKNUJpeV8zQ004Qkl6dmlYbmNNVzBUckZTLU1pd1llRVJuQXFrZjJka002ZTdfYUtmUXprSUE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-28",
+    "date_last_action": "2026-12-28",
+    "last_action_summary": "",
+    "summary": "State Sen. Josh Becker’s priorities: Wildfire liability reform, AI and VLF  San Mateo Daily Journal",
+    "date_first_seen": "2026-12-28",
+    "date_last_updated": "2026-12-28"
+  },
+  {
+    "id": "news-03cec8859b62",
+    "title": "China Submits Comprehensive AI Bill for First Review - The Defiant",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMEFyWG1hTXhjalNkVTZ4ZWJXS29tZlZoblVJMjlhTjItd1RHMEZiU2Y2cUp6WWZva0xGSUxldjJqMmVubVpFUXdhVU9tRFB0dmI0OW9hZnpBVGx1R3NGOS1YYjFvRmZialVBOXR4M3ZrLTR1M1JmZWM1TTdsUjgxNGNKOVd2dVJuRlQwN2VLcjN3WVM3TWZYSldB?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-28",
+    "date_last_action": "2026-12-28",
+    "last_action_summary": "",
+    "summary": "China Submits Comprehensive AI Bill for First Review  The Defiant",
+    "date_first_seen": "2026-12-28",
+    "date_last_updated": "2026-12-28"
+  },
+  {
+    "id": "news-b6c77444ada4",
+    "title": "MeitY Seeks Public Comments on AI Regulation and Need for AI-Specific Law in India - The Bar Bulletin",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81cVFlWHZJeTBlUVM1U0lZbFJkbTZnSXdwSFg5Z2t6UjVuSWl3VTJ6bVFRNXBncmFmaGFsM2dpSHZOdVVvN3ptYU0xUXBKb05yYkN3OXNXdmtVcXNjaWR0NGp2OXpUaEhYbjlHZjZqeU55RHBKM0RSdWoxT00?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-28",
+    "date_last_action": "2026-12-28",
+    "last_action_summary": "",
+    "summary": "MeitY Seeks Public Comments on AI Regulation and Need for AI-Specific Law in India  The Bar Bulletin",
+    "date_first_seen": "2026-12-28",
+    "date_last_updated": "2026-12-28"
+  },
+  {
+    "id": "news-95486c40dccf",
+    "title": "From a dedicated AI law to AI accountability: Key takeaways from MeitY’s AI consultation paper - BMI",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObTBwQWhLSXp6aWNJNGtjRHRpYVZWY1lTSGg4R2Vja09tYXUtYzc3emhncDVySlJYdkZHR3R4TzNiSWNBeUlfa3VFQlJPU1NjR2RNT0xtRlM2QWpyQkE4b0JMcU5LaXc0dUZWOHc4QlBVOGszb282c1dCS1dPRjNQaldnNTdqNGRVS3lOZ005bUNNNU1tSXdjbTFKMk11WWdMX2ZXeHFMNWZaNDlraEczamdOZjFRV3hOTnhvckxOLTBzb2Q1SXZkcHFzQkczVmtnNjRFZGpUY2JKSW9kVmE2V0dxWFk4eEZjWmhn0gHrAUFVX3lxTE5tMHBBaEtJenppY0k0a2NEdGlhVlZjWVNIaDhHZWNrT21hdS1jNzd6aGdwNXJKUlh2RkdHdHhPM2JJY0F5SV9rdUVCUk9TU2NHZE1PTG1GUzZBanJCQThvQkxxTktpdzR1RlY4dzhCUFU4azNvbzZzV0JLV09GM1BqV2c1N2o0ZFVLeU5nTTltQ001TW1Jd2NtMUoyTXVZZ0xfZld4cUw1Zlo0OWtoRzNqZ05mMVFXeE5OeG9yTE4tMHNvZDVJdmRwcXNCRzNWa2c2NEVkalRjYkpJb2RWYTZXR3FYWTh4RmNaaGc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-28",
+    "date_last_action": "2026-12-28",
+    "last_action_summary": "",
+    "summary": "From a dedicated AI law to AI accountability: Key takeaways from MeitY’s AI consultation paper  BMI",
+    "date_first_seen": "2026-12-28",
+    "date_last_updated": "2026-12-28"
+  },
+  {
+    "id": "news-7d4e6e6aaf7e",
+    "title": "Who is responsible when AI makes a dangerous mistake? China proposes an 81-article law to regulate the te - The Times of India",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPZXdLdUtubHpvY3kzTThLVEpXbmQxLU5ZcFZWbTR5YU1ZSjI5YTU1c1BIS3lWRXo5TmlKNXo5ajJSYUxscDF4OHNHQmhUTVVCQzVud09PQ21maXF3eWZZb0Q0NjQ0M1RYYUdabFVhQUZidERqcjhKWnRnR3ZQeTNGX1lkS0pvNDgzNGdDVEkweDZvcXFib2RuLXNMMmNCMldXVEE0ckdWVkZsako4UkFHemJYZS1aXzdHWlAzOGFBb1NqejROMnlVc2N3Z2pCeG53QjMtWTZIUm0zbG4yM19uRGVTc1FCT01xTUEzZ0c4UG5WcDJfbWlacjNfWWlDOHZBM3JjaENQTWVkOGhtaVVrLVdNak9Db0xNQ1VDR3RhV3k5UWY5eXg4QUJNY1RZWERlZUFONTRJZFAyNll1cHVTNkV5WFVTbmlleC1mcGZlQ0tDa1BCZ0VvbkIxWElRMDhxbmRv0gHoAkFVX3lxTE5fMEEtWGdWSDlCRFlnU09EanQ0QkNwOS1PdUVOWFF0ZW5CUGVWOUV0bEQxUW9NZWVFLUVnWWFQdnYwVEdzTUpfb3BjekVwU1JfTEcxWWNZM1NpXy1VbU1QSVVyVUFKMlhJNzZhb21DU3NDdXU0VXFSRkd2SFRSMWIyMkE4a3Q5UllIZERXU1FSSk1JXzV2VFJ2VDJkYVhJNXFneC01bnBESzVBTFktdDM0RGN5ZnJVendjaktjU3dEVEQ1WkExMkhlZjM5TFh0dG1USHdRMHZLSFJZakpiVkFDQU5SM2c3dG44eFpZTXNLVDVWaTdDaHR1a1p1ZXRQN2hCaFJFWFF4UXVTTW1fLXlKNEpUV2xrWkpJSUJGalUtXy1ldWU4dGJJaW12TDlQTklqZldEU3BYUks4SFJfcHZLV3hCMnJhekNiQTR3WjkzYlI1cjYwREpxSjl0MU80a3k5SGNlU1JnUQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-28",
+    "date_last_action": "2026-12-28",
+    "last_action_summary": "",
+    "summary": "Who is responsible when AI makes a dangerous mistake? China proposes an 81-article law to regulate the te  The Times of India",
+    "date_first_seen": "2026-12-28",
+    "date_last_updated": "2026-12-28"
+  },
+  {
+    "id": "news-510858bdc464",
+    "title": "Sanders calls for immediate AI regulation, stresses ‘urgency of the moment’ - The Hill",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeUp5clpGR0R4dnJfSldfX29NQ0dRVmc3ckY2RDZpRUVReUNRWkJESEJwcHZnWF9mZTVROS1Ta0MzdTBVaGpNZVNMSnFadW4yZTJfcngxVmhJSmNaczQ2Ym4wbk9FaTdORVVfSjU5dVc0Vk0waTJXYzUwQWZ2ZUdxYjBLYVpLeEVsTjNz0gGQAUFVX3lxTFBSYWczaFdpR20ycnBHZVdCQmN1bnMxMFBSaXAzNlBxZVpNYzl1TVJqTld5ZHNEcmtoTEFIOU1YSFVQcE1YMlV3YTNqc0lnS2szeWFRaDZwWGdYSzhmVnEyN18xMk9uay04WTNCbmJuRERrZ3gybFZNRlNfR0FYXzFpTEhHQlVTRHJDdUxSbGFvSw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-28",
+    "date_last_action": "2026-12-28",
+    "last_action_summary": "",
+    "summary": "Sanders calls for immediate AI regulation, stresses ‘urgency of the moment’  The Hill",
+    "date_first_seen": "2026-12-28",
+    "date_last_updated": "2026-12-28"
+  },
+  {
+    "id": "news-bda7a7ba4010",
+    "title": "AI: The Apocalyptic ‘Pale Horse’ Has Become More Dangerous - Impakter",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wNU8wQnlndGRKaWVDanBVRTVYUjB1R2J3QlpvY3lUVkhqRFVKb0ZGLVBJVUtyRHNFbnhMektrSjZxU2VmWWoyQmgwcmZjUExDdXBfYUdkdDZLMnc1enZlaQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-28",
+    "date_last_action": "2026-12-28",
+    "last_action_summary": "",
+    "summary": "AI: The Apocalyptic ‘Pale Horse’ Has Become More Dangerous  Impakter",
+    "date_first_seen": "2026-12-28",
+    "date_last_updated": "2026-12-28"
+  },
+  {
+    "id": "news-4e7d039e4740",
+    "title": "[What might 2027 bring?] AI fears may push EU regulators to hit harder against Big Tech - EUobserver",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONnhQcUs4c19IbF83SG9kQVRjb3V3YjVqcHNhYUJKelBydHliNGhSRVpkNVZYUGpnWTBQbV9xMDcxd2pxSjRncHNDU1BVUFZYVzFmN0xjMlYyNTliSkVramRLcDhubFhzTEMzVGZHbjdzaloyeExYMzlIM0RNaXJIQmVnSE9vSmNzenZPRFdHOHVxb3M2elVtcWpoMGJYdHRGenYyVG10NUVYd3RQYWF1eEVNUVV2UQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-28",
+    "date_last_action": "2026-12-28",
+    "last_action_summary": "",
+    "summary": "[What might 2027 bring?] AI fears may push EU regulators to hit harder against Big Tech  EUobserver",
+    "date_first_seen": "2026-12-28",
+    "date_last_updated": "2026-12-28"
+  },
+  {
     "id": "news-ef45aee6778b",
     "title": "IIAS AI Governance and Risk Management Training 2027: Enrol in a Self-Paced Professional Certification Programme - Global South Opportunities",
     "jurisdiction": "International",
@@ -76,6 +266,25 @@
     "date_last_updated": "2026-12-27"
   },
   {
+    "id": "news-3992453f67d6",
+    "title": "NY law aimed at closing 'regulatory void' in AI takes effect Jan. 1 - Gothamist",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ2Jwdk5lLTEtRnNxSlZLUzZVVy00Z2M2dGZxQk9sdDlKTTFlNlRzUjZpQTYzc25MTVFrT29LYjZrTXZodUUxcU1FSHFMcXVNa3h3eGs4TlQtM1dMWXJHVkU1N1NkY0tVdXFBYnphNEdpTHVtOEljRmczMmp1RmZlT05xeEdjeFpsVnFILUdkU2YyYXlwaUE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-27",
+    "date_last_action": "2026-12-27",
+    "last_action_summary": "",
+    "summary": "NY law aimed at closing 'regulatory void' in AI takes effect Jan. 1  Gothamist",
+    "date_first_seen": "2026-12-27",
+    "date_last_updated": "2026-12-28"
+  },
+  {
     "id": "news-f8129223f14c",
     "title": "New Illinois laws 2027: AI accountability, junk fee bans, price-gouging protection and more laws starting Jan. 1 - CBS News",
     "jurisdiction": "International",
@@ -131,25 +340,6 @@
     "summary": "EU AI Act after the Digital Omnibus, the 2026 to 2028 dates for businesses  Pasquale Pillitteri",
     "date_first_seen": "2026-12-26",
     "date_last_updated": "2026-12-26"
-  },
-  {
-    "id": "news-3992453f67d6",
-    "title": "NY law aimed at closing 'regulatory void' in AI takes effect Jan. 1 - Gothamist",
-    "jurisdiction": "International",
-    "jurisdiction_code": "INTL",
-    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ2Jwdk5lLTEtRnNxSlZLUzZVVy00Z2M2dGZxQk9sdDlKTTFlNlRzUjZpQTYzc25MTVFrT29LYjZrTXZodUUxcU1FSHFMcXVNa3h3eGs4TlQtM1dMWXJHVkU1N1NkY0tVdXFBYnphNEdpTHVtOEljRmczMmp1RmZlT05xeEdjeFpsVnFILUdkU2YyYXlwaUE?oc=5",
-    "source_name": "Google News",
-    "type": "news",
-    "status": "Proposed",
-    "domains": [
-      "General"
-    ],
-    "date_introduced": "2026-12-26",
-    "date_last_action": "2026-12-26",
-    "last_action_summary": "",
-    "summary": "NY law aimed at closing 'regulatory void' in AI takes effect Jan. 1  Gothamist",
-    "date_first_seen": "2026-12-27",
-    "date_last_updated": "2026-12-27"
   },
   {
     "id": "news-79fd435bc47f",
@@ -796,6 +986,25 @@
     "summary": "SJ convenes interdepartmental meeting to take forward work on AI governance and protection of minors using social media (with photos)  www.info.gov.hk",
     "date_first_seen": "2026-12-26",
     "date_last_updated": "2026-12-26"
+  },
+  {
+    "id": "news-9246e5349b94",
+    "title": "Generative AI Development: Canada Releases Voluntary Code Of Conduct - Legal 500",
+    "jurisdiction": "Canada — Federal",
+    "jurisdiction_code": "CA-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeEVpXzB3aDd2c1hlcVFEVDN0eEZPVWZWdzZUclFIUlFBSnY5OUNUSVpPM2piQW1xRXRCa2doTWFZUFZUbUZ0dHZZWTZIc0ZJMXlaR2NMSGsxU3liZ0QtSkx2a3N0WUZGb3ZZSkFDUlpsVEs1VU1lUHBVMGc3U1puUUZlMUEwb3VQeTBPSU1OcWZXczZiM2JWXzRMOGFBVElDVEFMN0JYSU8wVEVGTHNOcV9zM2dVSTVoV2JpNEZMZTY?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-23",
+    "date_last_action": "2026-12-23",
+    "last_action_summary": "",
+    "summary": "Generative AI Development: Canada Releases Voluntary Code Of Conduct  Legal 500",
+    "date_first_seen": "2026-12-28",
+    "date_last_updated": "2026-12-28"
   },
   {
     "id": "news-eb0e32506a23",
@@ -9485,6 +9694,25 @@
     "date_last_updated": "2026-12-09"
   },
   {
+    "id": "news-c0745c19576e",
+    "title": "HR Leaders: You Have Implemented an AI Policy. Now What? - SHRM",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSXdvaWI3aFBTeFhqNS1BbDhQQ2VYaWxIbDhkVVROVmxZNkFXOEdRX3kwRGR4TU9rU2NDZ1AyT29UYkZCby0wVWh2NnV0TS05cl8wUzFHVG81RnBzUThKZzZPODZWT0hKVjUxTGJVLUlqejJFRE5vQmZJQTRVNjhLWDdQSVE0WFhwSlJhWWxQREVNMHpGelRva0F1OTVBczZaZEswdnRwYVQ5bVAyVWln?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-10-28",
+    "date_last_action": "2026-10-28",
+    "last_action_summary": "",
+    "summary": "HR Leaders: You Have Implemented an AI Policy. Now What?  SHRM",
+    "date_first_seen": "2026-12-28",
+    "date_last_updated": "2026-12-28"
+  },
+  {
     "id": "news-85ca772cb7bc",
     "title": "AI laws update: what now after Artificial Intelligence and Data Act? - Lexpert",
     "jurisdiction": "International",
@@ -9521,6 +9749,25 @@
     "summary": "EU AI Act: The AI Office sends its first requests for information to leading AI providers  Reed Smith LLP",
     "date_first_seen": "2026-12-21",
     "date_last_updated": "2026-12-21"
+  },
+  {
+    "id": "news-de89300f7a49",
+    "title": "Christoph Winter in Conversation With the Simon Institute: The EU AI Act and the GPAI Code of Practice - Institute for Law & AI",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV1dObkFERWZ0MnN5VmFFaUVUNmRRNzE5Ukh2T2ZmbEEzOGtsSzRULXQtblBzTzNubE1iVk5FSmVTY3dWdTJmbU83SnpsVmN6SGt4TzlPRkdSN1JBS2k4VHJ3c3RXWWJPZEQtZzZQbzdMZGo2ZDRhbkUwZ2ZuT19jQWZodw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-10-26",
+    "date_last_action": "2026-10-26",
+    "last_action_summary": "",
+    "summary": "Christoph Winter in Conversation With the Simon Institute: The EU AI Act and the GPAI Code of Practice  Institute for Law & AI",
+    "date_first_seen": "2026-12-28",
+    "date_last_updated": "2026-12-28"
   },
   {
     "id": "fed-register-2026-21710",
