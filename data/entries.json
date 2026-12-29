@@ -1,5 +1,81 @@
 [
   {
+    "id": "news-2ee2aa9254a1",
+    "title": "EU begins enforcing AI Act transparency rules - Industry Report: European Policy - Cineuropa",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JUUdHZndoYU5NQWQwQ0RDSXplbFpMR1pYemUzMGdDZHpfclNNSlA4VTFmM3pqMUhSNDhIRHE4eDhHUmRrTlNYNGlWRDRPaG51bjBaOTFfejdEcFRUR2owRFZqTDNGQQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-29",
+    "date_last_action": "2026-12-29",
+    "last_action_summary": "",
+    "summary": "EU begins enforcing AI Act transparency rules - Industry Report: European Policy  Cineuropa",
+    "date_first_seen": "2026-12-17",
+    "date_last_updated": "2026-12-29"
+  },
+  {
+    "id": "news-c19a8a306b08",
+    "title": "Kalanick Calls Out AI Labs' Regulatory Push as a Power Grab, Proposes User Bill of Rights - BigGo Finance",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9udHBwU3piUjYtRnEtM21hdDZIMG44aGNEaTF5RDN4V2VBRjVKekZSM09qenU2ZjBUUWdoWkJYWlNuM1YzdGhPWlNUUzd5cjZFelFIbUk1bm83OHQtS0x1WTZpdXZKWGZtdkxqME9ZMWdwNU5ZTVE?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-29",
+    "date_last_action": "2026-12-29",
+    "last_action_summary": "",
+    "summary": "Kalanick Calls Out AI Labs' Regulatory Push as a Power Grab, Proposes User Bill of Rights  BigGo Finance",
+    "date_first_seen": "2026-12-29",
+    "date_last_updated": "2026-12-29"
+  },
+  {
+    "id": "news-81f7d4c0a1df",
+    "title": "China unveils draft of its first artificial intelligence law - Pasquale Pillitteri",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORlVhMkN3RTJXbGJRYTh0VFUwVERieU85NngxQ29LUW1KeHZGeDE1STA4T1YxQjhnSC04RmppbDN0THpMN3hrd0Nma2sxVFp6YS14RW1jdnZ1WEE5S2tCaThPMm1HeUowUnFKS0FoMjlZeHc1OGp3QXQzdjZaSllVVVFQREpyQjZUaXhTb1ktVWpTWGtjakZVem9QenNIQVh4d1FxZDJ4UQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-29",
+    "date_last_action": "2026-12-29",
+    "last_action_summary": "",
+    "summary": "China unveils draft of its first artificial intelligence law  Pasquale Pillitteri",
+    "date_first_seen": "2026-12-29",
+    "date_last_updated": "2026-12-29"
+  },
+  {
+    "id": "news-48bc8e1aa187",
+    "title": "Uber Co-Founder Travis Kalanick Takes Aim at Anthropic, Warns AI Safety Rules Could Create ‘AI Overlord Class’ - Benzinga",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZ0dycmFwWUdZS0Y3SUpuNHFrdlM1c0Jsdkg2ZHFtc1BMQkV6NmxjMnFLLXZpOC01THpGWEEyN3FhMDlUeHlVODNON3lzWTV0aHRQRTdRbE1Jbmh2YXYzQU5HQUg0QTl5MHc0S1VfYWJJZ2huVjBGcHh0SHpTMWEtcUpSZkQwdXo0UUtncDA1amZfMnJsdmRtSDNRUy1ocGF6aDVtYzZYNTJ1eDJzMFhQZlAtQ1pldkl6VVFRdFdqTDV3ZDhUeGtVTl9BVmJpdW5acENSMTc5LWU2WjVBTy11UUpLT1JHeHdBeTlyVVBoUWJCZw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-29",
+    "date_last_action": "2026-12-29",
+    "last_action_summary": "",
+    "summary": "Uber Co-Founder Travis Kalanick Takes Aim at Anthropic, Warns AI Safety Rules Could Create ‘AI Overlord Class’  Benzinga",
+    "date_first_seen": "2026-12-29",
+    "date_last_updated": "2026-12-29"
+  },
+  {
     "id": "news-ec66c4d5eeaf",
     "title": "Trump Refuses to Sign AI Chip Bill, Warns of War Over Taiwan - Law Commentary",
     "jurisdiction": "United States — Federal",
@@ -190,6 +266,120 @@
     "date_last_updated": "2026-12-28"
   },
   {
+    "id": "news-274a026e8406",
+    "title": "Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services - Consumer Finance Monitor",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOSjlFQXA0c0xMZk9zOUZ1Q0RMS2tCV2JpWEYtTUV4R1RZWVJVU01wOVNEVVRhQnlpNHY1ZmVxMklCaDk1dlhhT1Z5d2R3SjdOUjlJNlRFejBnVnJKaUFubDhKc0N6LXNFYllsMW9IU1ozdV9ROC1RS3I4UW1CYXdKNldrdzNITzVKNUF2cXVqVXBEUnl6amRLdHVBdWRDbTRKU1lnbUU0UVVQSmpjbkdvTEs1TUs5a0JlN1VaODJhWnREbVZXdk9zYkR1SnhIdkZBWURveUJFWUlqblBCSWhMMlUzY2FFamNjSkczV1NwRUg3S0hsaVlfS1pJN1h5c0hhT2lsZGc2ampwbldqcHdPRFduMHZSVWxkazBCNXJTWHA1UQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Financial Services"
+    ],
+    "date_introduced": "2026-12-28",
+    "date_last_action": "2026-12-28",
+    "last_action_summary": "",
+    "summary": "Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services  Consumer Finance Monitor",
+    "date_first_seen": "2026-12-29",
+    "date_last_updated": "2026-12-29"
+  },
+  {
+    "id": "news-24f062a16ffd",
+    "title": "Hochul’s dissonant approach to AI regulations - City & State New York",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQkM0VFB0enlDczU0d2pYajVlQmZySHNtcWNnc0FmbExDQ2M0NGJVaDJJdExlWWZmNzdZZUVPX24zUUNFRVZOdHlKbjlUaVFaZE5xcTdrZ195WUM3UDJqcGtsUExnWEI3NlBtbktOdXdPVU5HczVwcU1FTDcxRmtlc25VQmhlRHJmRUNHUEF5V2daUnRwcUdNckctOA?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-28",
+    "date_last_action": "2026-12-28",
+    "last_action_summary": "",
+    "summary": "Hochul’s dissonant approach to AI regulations  City & State New York",
+    "date_first_seen": "2026-12-29",
+    "date_last_updated": "2026-12-29"
+  },
+  {
+    "id": "news-a51896ffc767",
+    "title": "Playbook for 2027: Expect more AI regulation as use of the technology grows - The Business Journals",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU1ljR09yMFBUWUxBTDhOVnQ1akJwX3JCZWFBeVA4VWZUbEx0aFpqTm1DdmY2c2RDV2Z1NFIzSy1qdDNIaF9YN1BhRWFiN3NibDY3bm5idWhPejBjWngyM2tGVkNIMHp2U243WWkzLUVVNU5VVTBoZUZsMXJIdWhmVkRfUDVWNC0zTXc0VXUxS0FsQm5JSV9pbFJ1bEVpSnc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-28",
+    "date_last_action": "2026-12-28",
+    "last_action_summary": "",
+    "summary": "Playbook for 2027: Expect more AI regulation as use of the technology grows  The Business Journals",
+    "date_first_seen": "2026-12-29",
+    "date_last_updated": "2026-12-29"
+  },
+  {
+    "id": "news-bec71b50ad7b",
+    "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules - Decrypt",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwazgwUFl2N0dPY0N5UTFDemhwRGp5N1RVbG5qY1dTLWhuQXNRdl9HM2o3RkxzQWxVcE9HR25VTld0Uk5RendieEZUUlpfU2pFUmYyQWRCOWFQMGpmRkNsc3d5RlpkT1B5b0JaTU5B?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-28",
+    "date_last_action": "2026-12-28",
+    "last_action_summary": "",
+    "summary": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules  Decrypt",
+    "date_first_seen": "2026-12-29",
+    "date_last_updated": "2026-12-29"
+  },
+  {
+    "id": "news-69931fae98ff",
+    "title": "California revises AI oversight rules as agencies prepare for emerging technologies - StateScoop",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSmo5WkxXbmxVVGVEeldnWGs3TTBHbGVST2thTDU1elhLVDVnNng2WkkwWGNrb2FndHpGVXpNZkRWSmlMdWxRQnRTbTI4Z2dPY3oyZGtfZEhyVkFoeVZtZHllOXBhNHV1bDd2WTNNNE1wSUdaOGtsdGsteG5hODVGS0haNWl1bFJvZ2IwVjJZbHZXTExGYkpwZkxPMDhtMnRIbFVrYzUyYlFkVTg?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-28",
+    "date_last_action": "2026-12-28",
+    "last_action_summary": "",
+    "summary": "California revises AI oversight rules as agencies prepare for emerging technologies  StateScoop",
+    "date_first_seen": "2026-12-29",
+    "date_last_updated": "2026-12-29"
+  },
+  {
+    "id": "news-4c4ca80f89e9",
+    "title": "EU AI Act Compliance Roadmap: What to Document | Kovrr - Security Boulevard",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTzhtSkVWZkF4THAwMm1ROVlCUzFvZ1ZqTnBUWkVhd0lSb2ZEcm1aVE9yX2NJOFl1bkRweTBoMGNqZWdXOUFwU0dIQlhJWndveEJldlJxQVduYkdWN1AxTnR1c1A4b3J4aURUUE9TTFhDU2lFclVwQ3dsQTBaT21jQ0hZa01kN2hDWVgwRm11eG5nSjdxSWow?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-28",
+    "date_last_action": "2026-12-28",
+    "last_action_summary": "",
+    "summary": "EU AI Act Compliance Roadmap: What to Document | Kovrr  Security Boulevard",
+    "date_first_seen": "2026-12-29",
+    "date_last_updated": "2026-12-29"
+  },
+  {
     "id": "news-ef45aee6778b",
     "title": "IIAS AI Governance and Risk Management Training 2027: Enrol in a Self-Paced Professional Certification Programme - Global South Opportunities",
     "jurisdiction": "International",
@@ -378,6 +568,25 @@
     "summary": "A Realistic Path To AI Safety  Legal 500",
     "date_first_seen": "2026-12-27",
     "date_last_updated": "2026-12-27"
+  },
+  {
+    "id": "news-854b7d9f6d90",
+    "title": "My open letter to Congress about AI | Bill Gates - Gates Notes",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-26",
+    "date_last_action": "2026-12-26",
+    "last_action_summary": "",
+    "summary": "My open letter to Congress about AI | Bill Gates  Gates Notes",
+    "date_first_seen": "2026-12-15",
+    "date_last_updated": "2026-12-29"
   },
   {
     "id": "news-3d5d1c4b0d64",
@@ -1005,6 +1214,25 @@
     "summary": "Generative AI Development: Canada Releases Voluntary Code Of Conduct  Legal 500",
     "date_first_seen": "2026-12-28",
     "date_last_updated": "2026-12-28"
+  },
+  {
+    "id": "news-aa831b2d330d",
+    "title": "AI Compliance in 2027: Definition, Standards, and Frameworks - wiz.io",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRX2hySEs2aFRQekNiMHVidHNyMzRHbVFyYmlHbzQtY0JPa214djdfVmxENmF4T2ZORWdMa1FodWJLOVF2aDN1U1owR1VZU2NXSjh2dTBCWktTUnJpVUtpeGJ3?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-23",
+    "date_last_action": "2026-12-23",
+    "last_action_summary": "",
+    "summary": "AI Compliance in 2027: Definition, Standards, and Frameworks  wiz.io",
+    "date_first_seen": "2026-12-29",
+    "date_last_updated": "2026-12-29"
   },
   {
     "id": "news-eb0e32506a23",
@@ -1671,6 +1899,25 @@
     "summary": "The EU AI Act: What it really means for organisations on the ground  hrnews.co.uk",
     "date_first_seen": "2026-12-22",
     "date_last_updated": "2026-12-22"
+  },
+  {
+    "id": "news-065af6c94f27",
+    "title": "Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act - Inside Privacy",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb1RlSF9fQkRsUEQ3eXJfLTRPSXhCWEZXQ2RxRDdubFlFYlF2ZGY2a29keEdIUkQwYmswVzRoRFhGSlhWdEtRLTdsNGtiQWVVc3ljczdiNGtNN0dPUE9qRGRGMkNlWlFvb0E2SWF4UmRodmV1a2MyMklSRkVXRnJrNlFuTnpBQVNSN2FrZEFUVTBNUmZKOThXa21ZRkxYSXlGOUlnbzdtbUpvaXpnQ09NbTVDN1AyNjVvWUc5Q01yRHNEczg?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Privacy"
+    ],
+    "date_introduced": "2026-12-21",
+    "date_last_action": "2026-12-21",
+    "last_action_summary": "",
+    "summary": "Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act  Inside Privacy",
+    "date_first_seen": "2026-12-29",
+    "date_last_updated": "2026-12-29"
   },
   {
     "id": "news-88b86227779b",
@@ -3649,25 +3896,6 @@
     "date_last_updated": "2026-12-16"
   },
   {
-    "id": "news-2ee2aa9254a1",
-    "title": "EU begins enforcing AI Act transparency rules - Industry Report: European Policy - Cineuropa",
-    "jurisdiction": "European Union",
-    "jurisdiction_code": "EU",
-    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JUUdHZndoYU5NQWQwQ0RDSXplbFpMR1pYemUzMGdDZHpfclNNSlA4VTFmM3pqMUhSNDhIRHE4eDhHUmRrTlNYNGlWRDRPaG51bjBaOTFfejdEcFRUR2owRFZqTDNGQQ?oc=5",
-    "source_name": "Google News",
-    "type": "news",
-    "status": "Proposed",
-    "domains": [
-      "General"
-    ],
-    "date_introduced": "2026-12-15",
-    "date_last_action": "2026-12-15",
-    "last_action_summary": "",
-    "summary": "EU begins enforcing AI Act transparency rules - Industry Report: European Policy  Cineuropa",
-    "date_first_seen": "2026-12-17",
-    "date_last_updated": "2026-12-17"
-  },
-  {
     "id": "news-3d7ccce20a98",
     "title": "House Judiciary Panel Weighs Federal AI Regulation and State Laws - Legis1",
     "jurisdiction": "United States — Federal",
@@ -4847,25 +5075,6 @@
     "date_last_updated": "2026-12-15"
   },
   {
-    "id": "news-854b7d9f6d90",
-    "title": "My open letter to Congress about AI | Bill Gates - Gates Notes",
-    "jurisdiction": "United States — Federal",
-    "jurisdiction_code": "US-FED",
-    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ?oc=5",
-    "source_name": "Google News",
-    "type": "news",
-    "status": "Proposed",
-    "domains": [
-      "General"
-    ],
-    "date_introduced": "2026-12-11",
-    "date_last_action": "2026-12-11",
-    "last_action_summary": "",
-    "summary": "My open letter to Congress about AI | Bill Gates  Gates Notes",
-    "date_first_seen": "2026-12-15",
-    "date_last_updated": "2026-12-15"
-  },
-  {
     "id": "news-7ebeea454db8",
     "title": "Carney says AI poses existential risk that must be managed - CTV News",
     "jurisdiction": "International",
@@ -5605,6 +5814,25 @@
     "summary": "'You're fired!' EU moves to ban algorithmic sacking  Euronews.com",
     "date_first_seen": "2026-12-11",
     "date_last_updated": "2026-12-11"
+  },
+  {
+    "id": "news-83e41f7e68eb",
+    "title": "AI has created an invisible governance crisis - Brookings",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0lFdjVMdHFneEs0djd0OTRORjFyM2JKQ01na0c3OVdHci00Qml4Qm5xdzhRTDRCLU9NQVVSQU9hcmRMdE1YUHV6OURTWHdvZXFhdXBsRTFrRmVybkxKU0JNVHZ2NzU0c2VyZEtUeG5PX1UtWXhyTHhyVzYtMHp0a3hrS0lIaTkz?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-09",
+    "date_last_action": "2026-12-09",
+    "last_action_summary": "",
+    "summary": "AI has created an invisible governance crisis  Brookings",
+    "date_first_seen": "2026-12-29",
+    "date_last_updated": "2026-12-29"
   },
   {
     "id": "news-e881306ebafd",
@@ -7049,6 +7277,25 @@
     "summary": "EU readies formal AI Act probes into Anthropic and OpenAI  Dealroom",
     "date_first_seen": "2026-12-07",
     "date_last_updated": "2026-12-07"
+  },
+  {
+    "id": "news-0dc5e6a0314a",
+    "title": "Keep AI under human control or risk extinction, Anthropic investor warns - BBC",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmxRbUxBWVBWRFRDbnNIV3hlSUNVOXpIVDAwcFdEVkg5aUZUbWlhSzE0OVpTc0ZzRjl5ZkZEX1lTaUVuOWROWkFqTjVDMTM5RkRHbHo4cHlvZWs?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-05",
+    "date_last_action": "2026-12-05",
+    "last_action_summary": "",
+    "summary": "Keep AI under human control or risk extinction, Anthropic investor warns  BBC",
+    "date_first_seen": "2026-12-29",
+    "date_last_updated": "2026-12-29"
   },
   {
     "id": "news-a112362176a2",
@@ -22765,6 +23012,25 @@
     "date_last_updated": "2026-03-28"
   },
   {
+    "id": "congress-gov-hr993-119",
+    "title": "Emerging Innovative Border Technologies Act",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/993",
+    "source_name": "Congress.gov",
+    "type": "legislation",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2025-02-05",
+    "date_last_action": "2025-03-11",
+    "last_action_summary": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+    "summary": "Emerging Innovative Border Technologies ActThis bill requires U.S. Customs and Border Protection (CBP) and the Science and Technology Directorate of the Department of Homeland Security to develop a plan to identify, integrate, and deploy emerging and innovative technologies to improve border security operations. Such technologies may incorporate artificial intelligence, machine-learning, automation, fiber-optic sensing technology, nanotechnology, optical and cognitive radar, modeling and simulation technology, hyperspectral and LIDAR sensors, and imaging, identification, and categorization systems.&nbsp;The bill authorizes CBP to establish one or more Innovation Teams to research and adapt commercial technologies that may be used by CBP.The plan must describe how the Innovation Teams have been implemented and also detailgoals and timelines for adoption of qualifying technologies,metrics and key performance parameters for determining the plan's effectiveness,which technologies used b...",
+    "date_first_seen": "2026-03-28",
+    "date_last_updated": "2026-12-29"
+  },
+  {
     "id": "congress-gov-hr1694-119",
     "title": "AI Accountability Act",
     "jurisdiction": "United States — Federal",
@@ -22952,25 +23218,6 @@
     "date_last_action": "2025-02-05",
     "last_action_summary": "Introduced in House",
     "summary": "Quashing Unwanted and Interruptive Electronic Telecommunications Act or the QUIET ActThis bill establishes a disclosure requirement for robocalls that use artificial intelligence (AI) to emulate a human being and increases forfeiture and fine amounts for certain violations of the Telephone Consumer Protection Act (TCPA). (The TCPA prohibits certain telemarketing calls made without the recipient’s consent and using specified automated technologies.)Specifically, any robocall that uses AI to emulate a human being must include a disclosure at the beginning of the message indicating that AI is being used. Under the bill, robocalls are defined as calls made or text messages sent (1) using automatic dialing technology, or (2) using an artificially generated message or an artificial or prerecorded voice. Calls or texts that are made or sent using equipment that requires substantial human intervention are excluded.&nbsp;Further, the bill doubles the maximum forfeiture penalty and criminal f...",
-    "date_first_seen": "2026-03-28",
-    "date_last_updated": "2026-03-28"
-  },
-  {
-    "id": "congress-gov-hr993-119",
-    "title": "Emerging Innovative Border Technologies Act",
-    "jurisdiction": "United States — Federal",
-    "jurisdiction_code": "US-FED",
-    "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/993",
-    "source_name": "Congress.gov",
-    "type": "legislation",
-    "status": "Proposed",
-    "domains": [
-      "General"
-    ],
-    "date_introduced": "2025-02-05",
-    "date_last_action": "2025-02-05",
-    "last_action_summary": "Introduced in House",
-    "summary": "Emerging Innovative Border Technologies ActThis bill requires U.S. Customs and Border Protection (CBP) and the Science and Technology Directorate of the Department of Homeland Security to develop a plan to identify, integrate, and deploy emerging and innovative technologies to improve border security operations. Such technologies may incorporate artificial intelligence, machine-learning, automation, fiber-optic sensing technology, nanotechnology, optical and cognitive radar, modeling and simulation technology, hyperspectral and LIDAR sensors, and imaging, identification, and categorization systems.&nbsp;The bill authorizes CBP to establish one or more Innovation Teams to research and adapt commercial technologies that may be used by CBP.The plan must describe how the Innovation Teams have been implemented and also detailgoals and timelines for adoption of qualifying technologies,metrics and key performance parameters for determining the plan's effectiveness,which technologies used b...",
     "date_first_seen": "2026-03-28",
     "date_last_updated": "2026-03-28"
   },
