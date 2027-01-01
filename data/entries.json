@@ -1,5 +1,138 @@
 [
   {
+    "id": "news-d23cc6cdd769",
+    "title": "AI giants must rapidly report safety breaches under US states’ new laws - Financial Times",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSUN1X1hrTi00aTZTUnh3ZEkzUTR1SmpybUV1bk9keHpfWGRXbkM4cEN6Y2R1cUE5MlFicnRxMFlqZng4TXZtUlcxd2JwSlBIQkxSbUJSR2Q2cnBRbXVaS3JKeGZrV2hTdFJaZjFrWWgzSWpCNVYzaHlxaE5wM1d2OWwySmo?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Financial Services"
+    ],
+    "date_introduced": "2027-01-01",
+    "date_last_action": "2027-01-01",
+    "last_action_summary": "",
+    "summary": "AI giants must rapidly report safety breaches under US states’ new laws  Financial Times",
+    "date_first_seen": "2027-01-01",
+    "date_last_updated": "2027-01-01"
+  },
+  {
+    "id": "news-5cfc265ca2d5",
+    "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 - CNBC",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2027-01-01",
+    "date_last_action": "2027-01-01",
+    "last_action_summary": "",
+    "summary": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1  CNBC",
+    "date_first_seen": "2027-01-01",
+    "date_last_updated": "2027-01-01"
+  },
+  {
+    "id": "news-61e713534fa1",
+    "title": "China proposes legal liability for AI safety failures in comprehensive draft law - Superpower Daily",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMV80aHRHeTR2RDQ1T29ucTZVUGlPMl96R0dHMjVHb29wYmN1N3B2aVF1amRTTkNydkRlYXZibVFjeGw3TDFXY0oyOElYYlJEREY3UnB2WXNFeElKa2ZRQ3B5Q0VmNndUYnBIVEpxS2MzeXFhdmNqQjlnMlJMWlhrZVFPaXpqWFdDOEMtdm1VWW4tVGdwYnNzSGg0RndzblVSMW8xV3NsTE9HY1h3ZkVnV1puM3Y?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2027-01-01",
+    "date_last_action": "2027-01-01",
+    "last_action_summary": "",
+    "summary": "China proposes legal liability for AI safety failures in comprehensive draft law  Superpower Daily",
+    "date_first_seen": "2027-01-01",
+    "date_last_updated": "2027-01-01"
+  },
+  {
+    "id": "news-608a4e69f629",
+    "title": "Building a Coordinated AI Governance Framework Across Government Institutions - DD India",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeE9lU0dXREdxVWJHWWZab3BtUWcxcGYtOHI0aElQazY4eE80OHJSWkdhM1FJOWQyVzY3eDBMcWZrdmEtTEcydDF1UjJ5VVFBbGZJei1ZV0lWd3dWWkZka0RtaHdhanpxLUFmQWxMWWJDS2lIcXdOcUtwMGE5VFdoYlJpQWtudU9lSEFpOFdPT2NVYjllZGdrbTJkUkhHNWV1WkNaVFRwVm1yMUFZ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2027-01-01",
+    "date_last_action": "2027-01-01",
+    "last_action_summary": "",
+    "summary": "Building a Coordinated AI Governance Framework Across Government Institutions  DD India",
+    "date_first_seen": "2027-01-01",
+    "date_last_updated": "2027-01-01"
+  },
+  {
+    "id": "news-83345aead862",
+    "title": "New York AI Safety Law Takes Effect With Incident Reports Exempt From Records Requests - Tech Times",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU05jakZuUEI0OUhlS29lU0pwN0thNmJZZUdPQV9zS1FXQi1hYnMxaWtpNG1tUzV5d05JNm5OZW51WkJ3WU1xRi1VUW45NFQ4SDFwdHNXT1hEZ2lYRzFBUkY3ZUNYdGRGZnlVcXFPVkNBOUJIQ3ZySzNJNmdfY0pJS084aVFsWHhMMVk2bkR1c0dTT3VqOEhzQkRpdzkxV2FXR3Q2WEc3b2Z0MDYtUk1LcWpwZk1BVFpMbmFKWDhPRFNlV1Z3NHVfNWxLdw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2027-01-01",
+    "date_last_action": "2027-01-01",
+    "last_action_summary": "",
+    "summary": "New York AI Safety Law Takes Effect With Incident Reports Exempt From Records Requests  Tech Times",
+    "date_first_seen": "2027-01-01",
+    "date_last_updated": "2027-01-01"
+  },
+  {
+    "id": "news-7896e2d8296f",
+    "title": "New York’s new AI rules make large developers’ own safety promises enforceable - Superpower Daily",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUm00aTExcC1zcEFMMUU0ZVBHNFBNQXhKc2sxN0xXZUdXWC0xM2VIdzRQRm5rblkxTHVXMG1JTlNoMEdoSkRmWEswQko4MkFDZ2tJcGdYZXN0Vjl2WG9oSFRxR1AtMWJPX1hTUUtKaHNDWGNzZWNlRGN5MFRQRDFrSGFOUWdCNlZDdzZObUF1Qng0aW9vM0pWX1R3X25jaFJ5c21qaEFxUGdrVkp5a2dvRg?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2027-01-01",
+    "date_last_action": "2027-01-01",
+    "last_action_summary": "",
+    "summary": "New York’s new AI rules make large developers’ own safety promises enforceable  Superpower Daily",
+    "date_first_seen": "2027-01-01",
+    "date_last_updated": "2027-01-01"
+  },
+  {
+    "id": "news-213b8412c67e",
+    "title": "OpenAI, Anthropic, and SpaceX face 72-hour AI safety reporting deadline under New York law - Cryptonews.net",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zb0RoWUNkcmdFQndKb3MtSFZzdlhiSnlfdmc5VmFjT2FZeDBmNmpVT1RMUm5ieXB1bnJfcGFvOGR1SWJ0MHI4WXlvMW9YZFBuZmRXVnNn?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2027-01-01",
+    "date_last_action": "2027-01-01",
+    "last_action_summary": "",
+    "summary": "OpenAI, Anthropic, and SpaceX face 72-hour AI safety reporting deadline under New York law  Cryptonews.net",
+    "date_first_seen": "2027-01-01",
+    "date_last_updated": "2027-01-01"
+  },
+  {
     "id": "news-08d8ed358cd9",
     "title": "Massachusetts AI regulations draw lobbying from Google, Microsoft - MetroWest Daily News",
     "jurisdiction": "International",
@@ -150,6 +283,121 @@
     "summary": "Artificial Intelligence On Board: Are Polish And EU Law Ready For Cloud-Free Automotive AI?  Legal 500",
     "date_first_seen": "2026-12-31",
     "date_last_updated": "2026-12-31"
+  },
+  {
+    "id": "news-46c844a7bdd7",
+    "title": "FIFTY REFEREES, ONE GAME – Data Privacy and Artificial Intelligence Law in the United States and Projections for 2027 - The National Law Review",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVVpSc2hlanRLQklmRmxmMlBzUW5JWHU4dDlBa0pFcjRFazNlYmRQTC1WWXgzQXVtTGlnWWFzU2FLZkduZjZGNFoxU0JlUXlVRzB6TXFsalFGYklkQlBBbzlKSUdhMVRFSDlNVjJFd0FQWXRXR0xWUWhCZXRteWxDc3hlUFl3ZlF0SDl1bUszV2tfbl90U1ppbTRlNzl0d1BWVUdmbl9vTDdCa3FkUzlsWFNfbUVjUdIBuwFBVV95cUxQZnNXSUFQU1VsckhQNGJsUm9iZjcyXzNfeGNIQWRtY0xNaVlSazRTWENfbDJqWi1IdVZnMmdmT1JKWWJNdzVjSFZaZUd4MktEcElNSnFOR19tZnNTR3dVZlJwTmJXTTFUTEdjUFMxUGxpcVdEU3Z0cm9PQTZkSkdPTDJob1Q3amJVR3BmeU9ZNmFZWURweVFtVDZ3X2hlN3VybnlGcnBqcHlCa21aS3AwdGVJYm1oUWUyU05B?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Privacy"
+    ],
+    "date_introduced": "2026-12-31",
+    "date_last_action": "2026-12-31",
+    "last_action_summary": "",
+    "summary": "FIFTY REFEREES, ONE GAME – Data Privacy and Artificial Intelligence Law in the United States and Projections for 2027  The National Law Review",
+    "date_first_seen": "2027-01-01",
+    "date_last_updated": "2027-01-01"
+  },
+  {
+    "id": "news-2240acf670cd",
+    "title": "Major AI companies register with New York under new state law - Times Union",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONl9JZ2tGc2dZNDAtQnVrRXptS25pMVBKVFRwc1JRcURsbVZhU3NXY0p3WjdnUmQ3czc2N3NJbWp0SDlJM1ZRVXNiZzE3aGdOenhfTVBjNmpSaHdlR2FicDFxSGZrcU5UcVo5XzAxemlfZGFLWm0tRV9ETWJ3dEdSZlZRZHNZRDRQSXNFamNiMlZydVZaMHMzZ0NJSHFadnlBMDhYYlFVVFJGQQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-31",
+    "date_last_action": "2026-12-31",
+    "last_action_summary": "",
+    "summary": "Major AI companies register with New York under new state law  Times Union",
+    "date_first_seen": "2027-01-01",
+    "date_last_updated": "2027-01-01"
+  },
+  {
+    "id": "news-689504f4e610",
+    "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators - ZDNET",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONEZrckRfZjRMZ0RHYy1XTS04WkVUS185OUFrMUtwcy1PVzd4dnRIQUV2RDNqREttSkg4V3UyUXIycG4yQkJOVU1YRmZ3eGlBYmUyWEhlTjlfQU5BUjVBdEZzSXhqeWNmZmxoRFF4cG53SVVHeWNhOEx2blhnZGdNZnp5MHJINEU5Yl9rWkVZNThYbnc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-31",
+    "date_last_action": "2026-12-31",
+    "last_action_summary": "",
+    "summary": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators  ZDNET",
+    "date_first_seen": "2027-01-01",
+    "date_last_updated": "2027-01-01"
+  },
+  {
+    "id": "news-f7d640c8ade2",
+    "title": "Five Governors Outline Policy Blueprint for AI Safety - PYMNTS.com",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY3hpcFRscnpsMlMtMWpRVEx2MG9GMk1NNElJWk1Lcy1jWjB2YncyVW1zcnJMS1J5cDA2T2d6OVFDeUtCaVZxTnVBQUpZMElkT2w2X2pQYzRuT2dwZFRkUjg1S3FZMzRlZ0RLOUFuSWpHOEFiV0M1cFREM1BwZmxzZjJRNFJ3OWlLZ3V5SExyX2RNUUVzMXVJeHpWS3RkWmI1N3RTaHpic1dGRktEUm5wMA?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-31",
+    "date_last_action": "2026-12-31",
+    "last_action_summary": "",
+    "summary": "Five Governors Outline Policy Blueprint for AI Safety  PYMNTS.com",
+    "date_first_seen": "2027-01-01",
+    "date_last_updated": "2027-01-01"
+  },
+  {
+    "id": "news-a98e9e3b8524",
+    "title": "AI in Aviation: Contractual Risk, Passenger Data, and Biometric Technology - Morgan Lewis",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ2tWMGkwUUg5NlloSFZUOHg3akxfV3gxYUxqQnJjenZfQjRsM0N3N3g5UWVfX1RYSDdxcER3dFcyZEhzcGxDSF96ei1Ob0Zoakt4SExQZ3ZvN0FJaWk3YzJySkYwM3l1ZUJ0eVlISXRKMXcxT29vT0M1aVdwTzQyc3Z1cjZERUZVV1hTYWhRdlBzTkxZRXBXdkNSMEFtSTRVanFsT0I4bXZTTDY0c0Rab05KUThUbmt0TnhuMUdoQ2prSDVTd0Q3OEJ5cEFyZ1Va?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Privacy",
+      "Transportation"
+    ],
+    "date_introduced": "2026-12-31",
+    "date_last_action": "2026-12-31",
+    "last_action_summary": "",
+    "summary": "AI in Aviation: Contractual Risk, Passenger Data, and Biometric Technology  Morgan Lewis",
+    "date_first_seen": "2027-01-01",
+    "date_last_updated": "2027-01-01"
+  },
+  {
+    "id": "news-f8f743cdb76d",
+    "title": "Colorado AI Act Effective Date: January 1, 2027 (SB26-189) - explainx.ai",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd2ZmTlQ4TFNKSlMzRUF2cUlXXzNlT1Qzd2NRb1hGNlQ1NXhLSlZsalZPSFhCTVR3M25UdDhSdDM1UC13SGt3QjJaY1FuRng2M1NINGllM3poTE1ZczY5Y1FfSzR0VmVmWWFyd3RObzJ2b1JqT3c0YUZ2ODVnS3RDYWlLaG1lMnB1elN1blZVQ1plQkhJWnA3MXUxLTVXNERvVmRiamlDTzdpZw?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-31",
+    "date_last_action": "2026-12-31",
+    "last_action_summary": "",
+    "summary": "Colorado AI Act Effective Date: January 1, 2027 (SB26-189)  explainx.ai",
+    "date_first_seen": "2027-01-01",
+    "date_last_updated": "2027-01-01"
   },
   {
     "id": "news-e2bb16a5d30e",
@@ -475,6 +723,25 @@
     "date_last_updated": "2026-12-31"
   },
   {
+    "id": "news-db6b629e13ef",
+    "title": "Responsible AI at Work: MeetYu Explains the EU AI Act for Employers and Builds Human Approval Into Enterprise AI - EIN News",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUGVQR3A5ZmoteFFtQzVWd3dWOFcxbTMtZzBnWVc5NTFFTG94UGtZcTlveC1NVnZ1WkZvSDJOUzdWRjNaX3dFellVY0ExaUJnVmprMUh1dmh0RFBJNVlrVnlEcExYenJxNVRqYmQ4RDR5OU42eUhFcTV2dGhpdEF1a3FqcGUyYjQ4V3MteUdZQU0zZTV3QWQ5aTlNVHRScmxYeFd4ZUF5MDk1VHphZEgxa0U1QVpvaV9PancxdG03TVkzd0ZxMHhzOU5sN2ZJNlYzQ0toUi00X3Jna1VkZTVWOVJBSGtnS2dW?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-30",
+    "date_last_action": "2026-12-30",
+    "last_action_summary": "",
+    "summary": "Responsible AI at Work: MeetYu Explains the EU AI Act for Employers and Builds Human Approval Into Enterprise AI  EIN News",
+    "date_first_seen": "2027-01-01",
+    "date_last_updated": "2027-01-01"
+  },
+  {
     "id": "news-2ee2aa9254a1",
     "title": "EU begins enforcing AI Act transparency rules - Industry Report: European Policy - Cineuropa",
     "jurisdiction": "European Union",
@@ -663,6 +930,25 @@
     "summary": "California's Recent And Pending AI Laws Affecting Employers: Will The Federal Government Preempt California's Laws?  Legal 500",
     "date_first_seen": "2026-12-31",
     "date_last_updated": "2026-12-31"
+  },
+  {
+    "id": "news-9e8e3a711c88",
+    "title": "BSP sets AI governance rules for banks, financial institutions - Bilyonaryo Business",
+    "jurisdiction": "International",
+    "jurisdiction_code": "INTL",
+    "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdW4yeHJMS2FjSHRlOEVWWjRlSmM5TmtSX0lJSFJHa2pKeHJKU2JUODZKMUhfbnhtZGdJMUUteFhtUzZRemdmb2pkcTlWOWVTQk1oMGcwbERnemM4cDlUYXl2c21tcV9FU1FHT2Q2Y1lORE1PSUhCeDJxZWdZeFA0elZ3b3F6ckVHQ25HamNFRS1wMEFieXlvck9WZ1ZGbTA?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "Financial Services"
+    ],
+    "date_introduced": "2026-12-29",
+    "date_last_action": "2026-12-29",
+    "last_action_summary": "",
+    "summary": "BSP sets AI governance rules for banks, financial institutions  Bilyonaryo Business",
+    "date_first_seen": "2027-01-01",
+    "date_last_updated": "2027-01-01"
   },
   {
     "id": "news-ec66c4d5eeaf",
@@ -969,6 +1255,25 @@
     "date_last_updated": "2026-12-29"
   },
   {
+    "id": "news-854b7d9f6d90",
+    "title": "My open letter to Congress about AI | Bill Gates - Gates Notes",
+    "jurisdiction": "United States — Federal",
+    "jurisdiction_code": "US-FED",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-12-28",
+    "date_last_action": "2026-12-28",
+    "last_action_summary": "",
+    "summary": "My open letter to Congress about AI | Bill Gates  Gates Notes",
+    "date_first_seen": "2026-12-15",
+    "date_last_updated": "2027-01-01"
+  },
+  {
     "id": "news-ef45aee6778b",
     "title": "IIAS AI Governance and Risk Management Training 2027: Enrol in a Self-Paced Professional Certification Programme - Global South Opportunities",
     "jurisdiction": "International",
@@ -1062,25 +1367,6 @@
     "summary": "NY law aimed at closing 'regulatory void' in AI takes effect Jan. 1  Gothamist",
     "date_first_seen": "2026-12-27",
     "date_last_updated": "2026-12-28"
-  },
-  {
-    "id": "news-854b7d9f6d90",
-    "title": "My open letter to Congress about AI | Bill Gates - Gates Notes",
-    "jurisdiction": "United States — Federal",
-    "jurisdiction_code": "US-FED",
-    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ?oc=5",
-    "source_name": "Google News",
-    "type": "news",
-    "status": "Proposed",
-    "domains": [
-      "General"
-    ],
-    "date_introduced": "2026-12-27",
-    "date_last_action": "2026-12-27",
-    "last_action_summary": "",
-    "summary": "My open letter to Congress about AI | Bill Gates  Gates Notes",
-    "date_first_seen": "2026-12-15",
-    "date_last_updated": "2026-12-30"
   },
   {
     "id": "news-f8129223f14c",
@@ -10813,6 +11099,25 @@
     "summary": "The EU AI Act Mandates AI Incident Reporting—If We’re Lucky  Lawfare",
     "date_first_seen": "2026-12-25",
     "date_last_updated": "2026-12-25"
+  },
+  {
+    "id": "news-35fe5231d2e1",
+    "title": "EU AI Office Enforcement Procedure: GPAI Provider and Customer Impact - Cloud Security Alliance (CSA)",
+    "jurisdiction": "European Union",
+    "jurisdiction_code": "EU",
+    "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZXlNQUlyUGxwWWxzekViOEc3NlY0clRBTloyVmg2VXJJeXAtMDk3T2FoM1otMGdKdXJNc0ZGZ1VOTzQ2V1ZtVDA4alJWanhtcm5FcHpIMkpFdkJScmJrb0t3ZmJ6SzlzRGk0WDAxTHlmQWhUU3U3RXFMZ2JwYjNJVFJMYkx6Wnd2d2FsWGJySnN4ZUZXYkV5UzVBQ2RpN1JIcGZHUFJSVnU5UkxjMXc?oc=5",
+    "source_name": "Google News",
+    "type": "news",
+    "status": "Proposed",
+    "domains": [
+      "General"
+    ],
+    "date_introduced": "2026-10-18",
+    "date_last_action": "2026-10-18",
+    "last_action_summary": "",
+    "summary": "EU AI Office Enforcement Procedure: GPAI Provider and Customer Impact  Cloud Security Alliance (CSA)",
+    "date_first_seen": "2027-01-01",
+    "date_last_updated": "2027-01-01"
   },
   {
     "id": "news-ca39270e6a77",
